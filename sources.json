@@ -1,0 +1,16 @@
+{
+  "kehilot": {"url": "https://kehilotcard.co.il/api/public/benefits"},
+  "yachdav": {
+    "note": "קישורי הספחים מתוך המייל האוטומטי של יחדיו. אם הם מתחלפים, מעדכנים כאן.",
+    "files": {
+      "jerusalem": "1u4EGA9KZw3k7pHEAytQ7voF7ldi5Tzhi",
+      "bneibrak": "1zPcf-NhqyQwSBkbn_SnZbjzg3QvE5GiB",
+      "beitshemesh": "1b_eW4jlDSYcQkKzm-Ixvz3_UgFjzOoeY",
+      "beitar": "1pFkO9JxX6P_cxQ1KZdEdeENSukXiBuKm",
+      "modiin": "1Gcj6lR_iEvlhpST_0r7qKlbKZwoTpjwf",
+      "center": "1VImQ-WFYGWxRMdYZk5zeOUhELZ9H4vo0",
+      "north": "1NPzfwRmTv9cpFd6bbuX82MgFktYrvdQ_",
+      "south": "1r9eJA-6s88gvKYjzo7Ult0gFp4F_Jneg"
+    }
+  }
+}

@@ -1,0 +1,705 @@
+<title>כרטיסיה</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap">
+<style>
+/* Layout: sticky search band → "my cards" wallet strip → filters rail + coupon-stub grid. RTL. */
+:root{
+  --bg:#f3f6fa; --surface:#ffffff; --surface-2:#e9eef6; --ink:#0f213b; --muted:#5a6a82; --line:#d6deea;
+  --accent:#1c56b8; --accent-ink:#ffffff; --gold:#d9951a; --gold-soft:#fdf1da; --good:#1a7f52; --warn:#b4541a;
+  --shadow:0 1px 2px rgba(15,33,59,.06),0 6px 20px rgba(15,33,59,.06);
+  --f-display:"Secular One","Assistant",Arial,sans-serif; --f-body:"Assistant",Arial,"Segoe UI",sans-serif;
+  --r:14px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1524; --surface:#132036; --surface-2:#1a2a45; --ink:#e6edf7; --muted:#9aabc4; --line:#263a5a;
+  --accent:#6b9cf0; --accent-ink:#0c1524; --gold:#f0b54a; --gold-soft:#2f2614; --good:#4cc68d; --warn:#f09a5f;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1524; --surface:#132036; --surface-2:#1a2a45; --ink:#e6edf7; --muted:#9aabc4; --line:#263a5a;
+  --accent:#6b9cf0; --accent-ink:#0c1524; --gold:#f0b54a; --gold-soft:#2f2614; --good:#4cc68d; --warn:#f09a5f;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;direction:rtl}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-wrap:balance;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a{color:var(--accent)}
+
+/* header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo-mark{width:38px;height:28px;border-radius:6px;background:var(--accent);position:relative;flex:none}
+.logo-mark::before,.logo-mark::after{content:"";position:absolute;top:50%;width:10px;height:10px;border-radius:50%;background:var(--surface);transform:translateY(-50%)}
+.logo-mark::before{right:-5px}.logo-mark::after{left:-5px}
+.logo-mark i{position:absolute;inset:6px 12px;border-inline-start:2px dashed var(--accent-ink);opacity:.7}
+.brand h1{font-size:26px;line-height:1}
+.brand small{display:block;color:var(--muted);font-size:12px}
+.search{flex:1;min-width:220px;position:relative}
+.search input{width:100%;padding:11px 42px 11px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);font-size:16px}
+.search svg{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.top-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:14px;white-space:nowrap}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.ghost{background:transparent}
+.btn[disabled]{opacity:.5;cursor:default}
+
+/* wallet */
+.wallet{padding-block:18px 6px}
+.wallet-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.wallet-head h2{font-size:20px}
+.wallet-head p{margin:0;color:var(--muted);font-size:14px}
+.toggle{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;cursor:pointer;user-select:none}
+.toggle input{appearance:none;width:38px;height:22px;border-radius:999px;background:var(--line);position:relative;transition:background .2s;margin:0;cursor:pointer}
+.toggle input::after{content:"";position:absolute;top:3px;right:3px;width:16px;height:16px;border-radius:50%;background:var(--surface);transition:right .2s}
+.toggle input:checked{background:var(--accent)}
+.toggle input:checked::after{right:19px}
+.groups{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.groups>div{min-width:0}
+.group-label{font-size:12px;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-bottom:6px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.chip{flex:none;display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:14px}
+.chip .dot{width:22px;height:16px;border-radius:4px;background:var(--c,var(--muted));flex:none;position:relative}
+.chip[aria-pressed="true"]{border-color:var(--c,var(--accent));box-shadow:inset 0 0 0 1px var(--c,var(--accent));background:var(--surface-2)}
+.chip[aria-pressed="true"] .dot::after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:800}
+.chip .n{color:var(--muted);font-weight:400;font-size:12px}
+
+/* demo banner */
+.notice{margin-block:14px 4px;padding:10px 14px;border-radius:10px;background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px}
+.notice b{color:var(--ink)}
+.notice .sp{flex:1;min-width:200px}
+
+/* main layout */
+.main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px;padding-block:14px 40px}
+@media (max-width:860px){.main{grid-template-columns:minmax(0,1fr)}.rail{display:none}.rail.open{display:block}}
+.rail{align-self:start;position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:16px}
+.rail h3{font-size:16px}
+.field{display:grid;gap:6px}
+.field label,.flabel{font-size:13px;font-weight:700;color:var(--muted)}
+.field select,.field input[type=text],.field input[type=number],.field input[type=url],.field textarea{width:100%;padding:9px 10px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2)}
+.range-row{display:flex;align-items:center;gap:10px}
+.range-row input{flex:1;accent-color:var(--accent)}
+.range-row output{font-weight:800;font-variant-numeric:tabular-nums;min-width:40px;text-align:left}
+.seg{display:flex;background:var(--surface-2);border-radius:9px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:transparent;padding:6px 4px;border-radius:7px;font-size:13px;font-weight:600;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.ad{border:1px dashed var(--line);border-radius:var(--r);padding:18px;text-align:center;color:var(--muted);font-size:13px;background:repeating-linear-gradient(-45deg,transparent 0 10px,color-mix(in srgb,var(--line) 35%,transparent) 10px 11px)}
+.ad b{display:block;font-family:var(--f-display);font-weight:400;font-size:15px;color:var(--ink)}
+
+/* toolbar */
+.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.count{font-weight:700}
+.count span{font-variant-numeric:tabular-nums;color:var(--accent)}
+.toolbar .sp{flex:1}
+.toolbar select{padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--surface)}
+.active-filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.af{display:inline-flex;align-items:center;gap:6px;padding:4px 6px 4px 10px;border-radius:999px;background:var(--surface-2);font-size:13px;font-weight:600;border:0}
+.af::after{content:"×";font-size:15px;color:var(--muted)}
+.filters-btn{display:none}
+@media (max-width:860px){.filters-btn{display:inline-flex}}
+
+/* coupon grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+@media (max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}}
+.coupon{display:grid;grid-template-columns:minmax(0,1fr) 96px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);position:relative;overflow:hidden;text-align:right;padding:0;transition:transform .15s,border-color .15s}
+.coupon:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.c-body{padding:14px 14px 12px;display:grid;gap:8px;min-width:0}
+.c-head{display:flex;gap:10px;align-items:center;min-width:0}
+.avatar{width:42px;height:42px;border-radius:10px;flex:none;display:grid;place-items:center;font-family:var(--f-display);font-size:17px;color:#fff;background:var(--c,var(--accent));overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;background:#fff}
+.c-title{min-width:0}
+.c-title h3{font-size:17px;line-height:1.25;overflow-wrap:anywhere}
+.c-meta{color:var(--muted);font-size:13px;display:flex;gap:4px 10px;flex-wrap:wrap}
+.c-terms{font-size:13.5px;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-foot{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.cardtag{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--ink);border:1px solid color-mix(in srgb,var(--c) 40%,transparent)}
+.cardtag::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
+.demo-tag{font-size:11px;font-weight:700;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px}
+.stub{border-inline-start:2px dashed var(--line);display:grid;place-content:center;text-align:center;background:var(--gold-soft);position:relative;padding:8px 4px}
+.stub::before,.stub::after{content:"";position:absolute;right:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.stub::before{top:-9px}.stub::after{bottom:-9px}
+.stub .pct{font-family:var(--f-display);font-size:30px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.stub .pct small{font-size:16px}
+.stub .kind{font-size:12px;font-weight:700;color:var(--muted);margin-top:4px}
+.fav{position:absolute;top:8px;left:104px;border:0;background:transparent;font-size:18px;line-height:1;color:var(--muted);padding:4px}
+.fav[aria-pressed="true"]{color:var(--gold)}
+
+/* table view */
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+table.list{width:100%;border-collapse:collapse;font-size:14px;min-width:820px}
+table.list th,table.list td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+table.list th{font-size:12px;color:var(--muted);letter-spacing:.04em;background:var(--surface-2);position:sticky;top:0}
+table.list td.addr{max-width:260px}
+table.list td.addr div{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+table.list td.num{font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.list tr{cursor:pointer}
+table.list tbody tr:hover{background:var(--surface-2)}
+
+.empty{padding:40px 20px;text-align:center;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+.empty h3{color:var(--ink);font-size:20px;margin-bottom:6px}
+
+/* dialog */
+dialog{border:0;border-radius:18px;padding:0;background:var(--surface);color:var(--ink);width:min(640px,calc(100vw - 32px));max-height:calc(100vh - 48px);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(8,16,30,.55)}
+.dlg-head{display:flex;gap:12px;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--surface);z-index:1}
+.dlg-head h2{font-size:22px;flex:1;min-width:0;overflow-wrap:anywhere}
+.x{border:0;background:var(--surface-2);width:34px;height:34px;border-radius:50%;font-size:18px;flex:none}
+.dlg-body{padding:18px 20px 22px;display:grid;gap:14px}
+.kv{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 12px;font-size:14.5px}
+.kv dt{color:var(--muted);font-weight:700}
+.kv dd{margin:0;overflow-wrap:anywhere}
+.terms-box{background:var(--surface-2);border-radius:10px;padding:12px 14px;font-size:14px;white-space:pre-wrap}
+.big-offer{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:12px;background:var(--gold-soft)}
+.big-offer .pct{font-family:var(--f-display);font-size:38px;color:var(--gold);line-height:1}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-grid .full{grid-column:1/-1}
+@media (max-width:520px){.form-grid{grid-template-columns:1fr}.kv{grid-template-columns:90px minmax(0,1fr)}}
+.admin-sec{border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:10px}
+.admin-sec h3{font-size:16px}
+.admin-sec p{margin:0;color:var(--muted);font-size:13.5px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:50;max-width:calc(100vw - 32px)}
+.toast.show{opacity:1;transform:translateX(-50%)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.skip{position:absolute;right:16px;top:-60px;background:var(--accent);color:var(--accent-ink);padding:8px 14px;border-radius:8px;z-index:60}
+.skip:focus{top:8px}
+.sources{margin-block:14px 4px;display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;font-size:13.5px;color:var(--muted)}
+.sources b{color:var(--ink)}
+.src-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.src-pill.soon{opacity:.7}
+.src-pill i{width:8px;height:8px;border-radius:50%;background:var(--good)}
+.src-pill.soon i{background:var(--muted)}
+.prices{margin:0;padding:0 18px 0 0;font-size:14px;display:grid;gap:2px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:20px 28px;padding-block:26px}
+@media (max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+footer h4{margin:0 0 8px;font-family:var(--f-display);font-weight:400;font-size:15px;color:var(--ink)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer .linkbtn{border:0;background:none;padding:0;color:var(--accent);font-size:13.5px;text-align:right}
+footer .linkbtn:hover{text-decoration:underline}
+.credit{display:flex;align-items:center;gap:10px;margin-top:12px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);text-decoration:none;width:max-content;max-width:100%}
+.credit img{width:30px;height:30px;border-radius:50%;flex:none;background:var(--surface-2)}
+.credit small{display:block;color:var(--muted);font-size:11.5px}
+.copy-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.copy-row code{font-family:inherit;user-select:all;background:var(--surface-2);padding:2px 8px;border-radius:6px;direction:ltr}
+.mini{padding:3px 8px;font-size:12px;border-radius:7px}
+.legal h3{font-size:17px;margin-top:6px}
+.legal p,.legal li{font-size:14.5px;line-height:1.65;margin:0}
+.legal ul{margin:0;padding-right:20px;display:grid;gap:4px}
+.legal .upd{color:var(--muted);font-size:12.5px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px 0}
+.tabs button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.ad .adlabel{display:inline-block;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-bottom:4px}
+.big-offer .pct,table.list td.num{direction:ltr;unicode-bidi:isolate}
+#pdfStage{position:fixed;left:-20000px;top:0;width:1050px;background:#fff;color:#111;direction:rtl;font-family:var(--f-body);padding:28px}
+#pdfStage h1{font-family:var(--f-display);font-size:28px;color:#1c56b8}
+#pdfStage table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+#pdfStage th,#pdfStage td{border:1px solid #c9d3e2;padding:6px 8px;text-align:right;vertical-align:top}
+#pdfStage th{background:#e9eef6}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<a class="skip" href="#results">דילוג לתוצאות</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="כרטיסיה - ראשי">
+      <span class="logo-mark"><i></i></span>
+      <span><h1>כרטיסיה</h1><small>כל ההנחות של הכרטיסים שלך, במקום אחד</small></span>
+    </a>
+    <label class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="חיפוש עסק, עיר, מוצר או כרטיס…" autocomplete="off">
+    </label>
+    <div class="top-actions">
+      <button class="btn" id="btnXlsx" type="button">ייצוא לאקסל</button>
+      <button class="btn" id="btnPdf" type="button">ייצוא ל-PDF</button>
+      <button class="btn" id="btnOffline" type="button" title="קובץ אחד שנפתח בכל דפדפן, גם בלי אינטרנט">הורדת האתר לשימוש אופליין</button>
+      <button class="btn primary" id="btnAdmin" type="button">ניהול נתונים</button>
+    </div>
+  </div>
+</header>
+
+<section class="wallet wrap" aria-labelledby="walletTitle">
+  <div class="wallet-head">
+    <div>
+      <h2 id="walletTitle">הכרטיסים שלי</h2>
+      <p>סמנו את הכרטיסים והמועדונים שיש לכם, ונציג רק הטבות שאתם זכאים להן.</p>
+    </div>
+    <label class="toggle"><input type="checkbox" id="onlyMine"> רק הטבות לכרטיסים שסימנתי</label>
+  </div>
+  <div class="groups" id="groups"></div>
+  <div class="sources" id="sources"></div>
+</section>
+
+<div class="main wrap">
+  <aside class="rail" id="rail" aria-label="סינון">
+    <h3>סינון</h3>
+    <div class="field"><label for="fCat">קטגוריה</label><select id="fCat"></select></div>
+    <div class="field"><label for="fCity">עיר</label><select id="fCity"></select></div>
+    <div class="field"><label for="fCard">כרטיס / מועדון</label><select id="fCard"></select></div>
+    <div class="field">
+      <span class="flabel">סוג הטבה</span>
+      <div class="seg" id="fType" role="group" aria-label="סוג הטבה">
+        <button type="button" data-v="" aria-pressed="true">הכל</button>
+        <button type="button" data-v="הנחה" aria-pressed="false">הנחה</button>
+        <button type="button" data-v="זיכוי" aria-pressed="false">זיכוי</button>
+        <button type="button" data-v="החזר" aria-pressed="false">החזר</button>
+      </div>
+    </div>
+    <div class="field">
+      <label for="fMin">הנחה מינימלית</label>
+      <div class="range-row"><input type="range" id="fMin" min="0" max="50" step="5" value="0"><output id="fMinOut">0%</output></div>
+    </div>
+    <label class="toggle"><input type="checkbox" id="fFav"> מועדפים בלבד</label>
+    <button class="btn ghost" type="button" id="resetF">ניקוי סינון</button>
+    <div class="ad" aria-label="שטח פרסום"><span class="adlabel">פרסומת</span><b>מקום לפרסום</b>פרסום כאן תומך בהמשך פיתוח האתר</div>
+  </aside>
+
+  <main style="min-width:0">
+    <div class="toolbar">
+      <button class="btn filters-btn" type="button" id="toggleRail">סינון</button>
+      <div class="count"><span id="cnt">0</span> הטבות</div>
+      <div class="sp"></div>
+      <label class="flabel" for="sort">מיון</label>
+      <select id="sort">
+        <option value="disc">הנחה גבוהה תחילה</option>
+        <option value="name">שם העסק (א-ת)</option>
+        <option value="city">עיר</option>
+        <option value="card">כרטיס</option>
+      </select>
+      <div class="seg" id="view" role="group" aria-label="תצוגה" style="width:150px">
+        <button type="button" data-v="grid" aria-pressed="true">כרטיסים</button>
+        <button type="button" data-v="table" aria-pressed="false">טבלה</button>
+      </div>
+    </div>
+    <div class="active-filters" id="activeF"></div>
+    <div id="results"></div>
+    <div class="ad" style="margin-top:18px" aria-label="שטח פרסום"><span class="adlabel">פרסומת</span><b>מקום לפרסום</b>באנר רחב לתמיכה באתר</div>
+  </main>
+</div>
+
+<footer><div class="wrap">
+  <div>
+    <h4>כרטיסיה</h4>
+    <p style="margin:0">ריכוז ההנחות של כרטיסי ההטבות ומועדוני הצרכנות, במקום אחד. המידע מתפרסם באישור מנפיקי הכרטיסים. יש לוודא את התנאים המעודכנים מול בית העסק או מנפיק הכרטיס לפני רכישה.</p>
+    <a class="credit" id="credit" href="#" target="_blank" rel="noopener"><img id="creditImg" alt="" width="30" height="30"><span><small>נבנה ומתוחזק על ידי</small><b id="creditName"></b></span></a>
+  </div>
+  <div>
+    <h4>יצירת קשר</h4>
+    <ul>
+      <li class="copy-row">דוא"ל: <code id="contactEmail"></code><button class="btn mini" type="button" data-copy="contactEmail">העתקה</button></li>
+      <li><button class="linkbtn" type="button" data-legal="contact">דיווח על טעות או הסרת עסק</button></li>
+      <li><button class="linkbtn" type="button" data-legal="ads">פרסום באתר</button></li>
+    </ul>
+  </div>
+  <div>
+    <h4>מידע משפטי</h4>
+    <ul>
+      <li><button class="linkbtn" type="button" data-legal="terms">תנאי שימוש</button></li>
+      <li><button class="linkbtn" type="button" data-legal="privacy">מדיניות פרטיות</button></li>
+      <li><button class="linkbtn" type="button" data-legal="a11y">הצהרת נגישות</button></li>
+      <li><button class="linkbtn" type="button" id="themeBtn">החלפת מצב תצוגה</button></li>
+    </ul>
+  </div>
+  <div style="grid-column:1/-1;font-size:12.5px" id="copyright"></div>
+</div></footer>
+
+<dialog id="legal" aria-labelledby="legalTitle">
+  <div class="dlg-head"><h2 id="legalTitle">מידע משפטי</h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div>
+  <div class="tabs" role="tablist" id="legalTabs"></div>
+  <div class="dlg-body legal" id="legalBody"></div>
+</dialog>
+
+<dialog id="dlg"><div class="dlg-head"><div class="avatar" id="dAv"></div><h2 id="dTitle"></h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div><div class="dlg-body" id="dBody"></div></dialog>
+
+<dialog id="adm">
+  <div class="dlg-head"><h2>ניהול נתונים</h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div>
+  <div class="dlg-body">
+    <div class="admin-sec">
+      <h3>טעינה מקובץ אקסל / CSV</h3>
+      <p>שורה לכל הטבה. עמודות: שם העסק, כרטיס, קטגוריה, עיר, כתובת, טלפון, אחוז הנחה, סוג הטבה, תיאור ההטבה, תנאים, קישור לתקנון, קישור למקור, לוגו.</p>
+      <div class="row">
+        <label class="btn primary" for="fileIn" style="cursor:pointer">בחירת קובץ</label>
+        <input type="file" id="fileIn" accept=".xlsx,.xls,.csv" hidden>
+        <button class="btn" type="button" id="btnTpl">הורדת תבנית ריקה</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="replaceAll"> להחליף הטבות שהוספתי בעבר</label>
+    </div>
+    <form class="admin-sec" id="addForm">
+      <h3>הוספת הטבה ידנית</h3>
+      <div class="form-grid">
+        <div class="field"><label for="a_name">שם העסק</label><input type="text" id="a_name" required></div>
+        <div class="field"><label for="a_card">כרטיס</label><select id="a_card"></select></div>
+        <div class="field"><label for="a_cat">קטגוריה</label><input type="text" id="a_cat" list="catList" required></div>
+        <div class="field"><label for="a_city">עיר</label><input type="text" id="a_city" list="cityList"></div>
+        <div class="field full"><label for="a_addr">כתובת</label><input type="text" id="a_addr"></div>
+        <div class="field"><label for="a_disc">אחוז הנחה</label><input type="number" id="a_disc" min="0" max="100"></div>
+        <div class="field"><label for="a_type">סוג הטבה</label><select id="a_type"><option>הנחה</option><option>זיכוי</option><option>החזר</option></select></div>
+        <div class="field full"><label for="a_offer">תיאור ההטבה</label><input type="text" id="a_offer" placeholder="לדוגמה: 10% הנחה על כל החנות"></div>
+        <div class="field full"><label for="a_terms">תנאים</label><textarea id="a_terms" rows="2"></textarea></div>
+        <div class="field"><label for="a_src">קישור למקור</label><input type="url" id="a_src" placeholder="https://"></div>
+        <div class="field"><label for="a_logo">קישור ללוגו</label><input type="url" id="a_logo" placeholder="https://"></div>
+      </div>
+      <div class="row"><button class="btn primary" type="submit">הוספה</button></div>
+      <datalist id="catList"></datalist><datalist id="cityList"></datalist>
+    </form>
+    <div class="admin-sec">
+      <h3>גיבוי וניקוי</h3>
+      <p>הטבות שאתם מוסיפים כאן נשמרות בדפדפן שלכם בלבד, לצד הנתונים הרשמיים. כדי לפרסם אותן לכל הגולשים, שלחו את הקובץ לעדכון האתר.</p>
+      <div class="row">
+        <button class="btn" type="button" id="btnBackup">ייצוא כל הנתונים (JSON)</button>
+        <button class="btn" type="button" id="btnClearMine">מחיקת ההטבות שהוספתי</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div id="pdfStage" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<!--DATA-->
+<!--LIBS-->
+<script>
+/* ===== הגדרות האתר: לעדכן כאן ===== */
+const SITE = {
+  name: "כרטיסיה",
+  builderName: "סטאר-קוד",            // שם המוצג בקרדיט
+  builderUrl: "",                    // קישור לחשבון הגיטהאב
+  builderLogo: "",                    // קישור ללוגו (ריק = ראשי תיבות)
+  contactEmail: "",                   // כתובת ליצירת קשר
+  a11yCoordinator: "",                // שם רכז/ת הנגישות
+  legalUpdated: "כסלו תשפ\"ז",
+};
+document.documentElement.lang="he";document.documentElement.dir="rtl";
+
+/* ===== כרטיסים ומועדונים ===== */
+const CARDS = [
+  // כרטיסי הנחה לציבור החרדי
+  {id:"yachdav", name:"יחדיו", group:"חרדי", color:"#1c56b8", url:"", contact:"info@yachdov.co.il", updated:"כסלו תשפ\"ז", sourceNote:"ספחי ההנחות הרשמיים של אגודת החסד יחדיו, לפי אזורים", issuerNotes:["ההנחות ניתנות רק בהצגת הכרטיס החדש של יחדיו, שהונפק באלול תשפ\"ה.","ההצטרפות לכרטיס היא דרך קהילות וקופות ולא לבודדים. לפרטים פנו לנציג הקהילה."]},
+  {id:"kehilot", name:"קהילות קארד", group:"חרדי", color:"#0e8a7a", url:"https://kehilotcard.co.il/", updated:"כסלו תשפ\"ז", sourceNote:"רשימת העסקים באתר קהילות קארד", issuerNotes:["הכרטיס מונפק דרך ארגונים וקהילות. להצטרפות פנו לארגון שלכם.","ברוב בתי העסק התשלום מתבצע בכסף שנטען בכרטיס."]},
+  {id:"nedarim", name:"נדרים קארד", group:"חרדי", color:"#6d3fc4", url:""},
+  {id:"kaspa", name:"כספא", group:"חרדי", color:"#c2410c", url:""},
+  {id:"gifta", name:"גיפטא", group:"חרדי", color:"#be185d", url:""},
+  {id:"avrech", name:"אברך", group:"חרדי", color:"#0f5132", url:"", contact:"avrech.card@gmail.com", updated:"אלול תשפ\"ו", sourceNote:"רשימת ההנחות הרשמית של כרטיס אברך", issuerNotes:["אין אחריות של מנפיק הכרטיס על טיב המוצרים והשירות.","במוצרי מאכל ישנם הכשרים שונים ואין אחריות על כך.","במקומות שמימוש ההנחה הוא באמצעות כרטיס אברך, יש להציג את הכרטיס במעמד התשלום בצירוף תעודה מזהה.","נתקלתם בחנות שלא מכבדת את ההנחה? עדכנו את מנפיק הכרטיס."]},
+  {id:"morasha", name:"מורשה (אברך)", group:"חרדי", color:"#3f6212", url:""},
+  {id:"daat", name:"דעת (אברך)", group:"חרדי", color:"#155e75", url:""},
+  // מועדונים כלליים
+  {id:"temura", name:"תמורה – ארגון המורים", group:"מועדון", color:"#7c3aed", url:""},
+  {id:"histmorim", name:"הסתדרות המורים", group:"מועדון", color:"#9333ea", url:""},
+  {id:"pais", name:"מנוי פיס", group:"מועדון", color:"#0369a1", url:""},
+  {id:"hever", name:"חבר", group:"מועדון", color:"#1d4ed8", url:"https://www.hvr.co.il"},
+  {id:"maccabi", name:"מכבי – מועדון הטבות", group:"מועדון", color:"#2563eb", url:""},
+  {id:"clalit", name:"כללית – מועדון הטבות", group:"מועדון", color:"#0891b2", url:""},
+  {id:"meuhedet", name:"מאוחדת – מועדון הטבות", group:"מועדון", color:"#0d9488", url:""},
+  {id:"leumit", name:"לאומית – מועדון הטבות", group:"מועדון", color:"#4f46e5", url:""},
+  // כרטיסי אשראי ומועדוני צרכנות
+  {id:"dreamcard", name:"דרימקארד (מקס)", group:"אשראי", color:"#e11d48", url:""},
+  {id:"max", name:"מקס – הטבות", group:"אשראי", color:"#db2777", url:"https://www.max.co.il"},
+  {id:"isracard", name:"ישראכרט – הטבות", group:"אשראי", color:"#0f766e", url:"https://www.isracard.co.il"},
+  {id:"cal", name:"כאל – הטבות", group:"אשראי", color:"#0284c7", url:""},
+  {id:"amex", name:"אמריקן אקספרס", group:"אשראי", color:"#1e40af", url:""},
+  // כרטיסי מתנה וזיכוי
+  {id:"buyme", name:"BuyMe", group:"מתנה", color:"#d946ef", url:"https://buyme.co.il"},
+  {id:"isragift", name:"Gift Card ישראכרט", group:"מתנה", color:"#14b8a6", url:""},
+  {id:"maxgift", name:"Max Gift", group:"מתנה", color:"#f43f5e", url:""},
+  {id:"tavhazahav", name:"תו הזהב", group:"מתנה", color:"#ca8a04", url:""},
+];
+const GROUPS = [["חרדי","כרטיסי הנחה לציבור החרדי"],["מועדון","מועדונים וארגונים"],["אשראי","כרטיסי אשראי"],["מתנה","כרטיסי מתנה וזיכוי"]];
+const cardById = Object.fromEntries(CARDS.map(c=>[c.id,c]));
+const cardByName = n => CARDS.find(c=>c.name===n || c.name.split(" (")[0]===n || c.name.split(" –")[0]===n);
+
+/* ===== נתונים רשמיים מוטמעים ===== */
+const OFFICIAL = [];
+document.querySelectorAll('script[id^="data-"]').forEach(s=>{try{JSON.parse(s.textContent).forEach(o=>OFFICIAL.push(o))}catch{}});
+
+/* ===== state ===== */
+const LS = {get(k,d){try{const v=localStorage.getItem("kartisiya:"+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem("kartisiya:"+k,JSON.stringify(v))}catch{}}};
+let EXTRA = LS.get("extra", []);
+let DATA = OFFICIAL.concat(EXTRA);
+try{localStorage.removeItem("kartisiya:data")}catch{}
+let mine = new Set(LS.get("mine", []));
+let favs = new Set(LS.get("favs", []));
+const F = {q:"",cat:"",city:"",card:"",type:"",min:0,fav:false,onlyMine:LS.get("onlyMine",false),sort:"disc",view:LS.get("view","grid")};
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const saveData = ()=>{EXTRA=DATA.filter(d=>d.user);LS.set("extra",EXTRA)};
+const toast = m=>{const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),2600)};
+
+/* ===== wallet ===== */
+function renderWallet(){
+  const counts={};DATA.forEach(d=>counts[d.card]=(counts[d.card]||0)+1);
+  $("#groups").innerHTML = GROUPS.map(([g,label])=>`<div><div class="group-label">${label}</div><div class="chips">${
+    CARDS.filter(c=>c.group===g).map(c=>`<button type="button" class="chip" style="--c:${c.color}" data-card="${c.id}" aria-pressed="${mine.has(c.id)}"><span class="dot"></span>${esc(c.name)}${counts[c.id]?`<span class="n">${counts[c.id]}</span>`:""}</button>`).join("")
+  }</div></div>`).join("");
+}
+$("#groups").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const id=b.dataset.card;mine.has(id)?mine.delete(id):mine.add(id);LS.set("mine",[...mine]);b.setAttribute("aria-pressed",mine.has(id));if(mine.size&&!F.onlyMine&&mine.size===1){F.onlyMine=true;$("#onlyMine").checked=true;LS.set("onlyMine",true)}render()});
+$("#onlyMine").checked=F.onlyMine;
+$("#onlyMine").addEventListener("change",e=>{F.onlyMine=e.target.checked;LS.set("onlyMine",F.onlyMine);render()});
+
+/* ===== filters ===== */
+function fillSelect(sel,vals,all){const cur=sel.value;sel.innerHTML=`<option value="">${all}</option>`+vals.map(v=>Array.isArray(v)?`<option value="${esc(v[0])}">${esc(v[1])}</option>`:`<option>${esc(v)}</option>`).join("");sel.value=vals.some(v=>(Array.isArray(v)?v[0]:v)===cur)?cur:""}
+const uniq = k=>[...new Set(DATA.flatMap(d=>k==="city"?(d.cities&&d.cities.length?d.cities:[d.city]):[d[k]]).filter(v=>v&&!String(v).startsWith("רשת ·")))].sort((a,b)=>a.localeCompare(b,"he"));
+function fillFilters(){
+  fillSelect($("#fCat"),uniq("category"),"כל הקטגוריות");
+  fillSelect($("#fCity"),uniq("city"),"כל הערים");
+  fillSelect($("#fCard"),CARDS.map(c=>[c.id,c.name]),"כל הכרטיסים");
+  $("#a_card").innerHTML=CARDS.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
+  $("#catList").innerHTML=uniq("category").map(v=>`<option value="${esc(v)}">`).join("");
+  $("#cityList").innerHTML=uniq("city").map(v=>`<option value="${esc(v)}">`).join("");
+}
+$("#q").addEventListener("input",e=>{F.q=e.target.value.trim();render()});
+$("#fCat").addEventListener("change",e=>{F.cat=e.target.value;render()});
+$("#fCity").addEventListener("change",e=>{F.city=e.target.value;render()});
+$("#fCard").addEventListener("change",e=>{F.card=e.target.value;render()});
+$("#fMin").addEventListener("input",e=>{F.min=+e.target.value;$("#fMinOut").textContent=F.min+"%";render()});
+$("#fFav").addEventListener("change",e=>{F.fav=e.target.checked;render()});
+$("#sort").addEventListener("change",e=>{F.sort=e.target.value;render()});
+function seg(el,key,persist){el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F[key]=b.dataset.v;el.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(persist)LS.set(key,F[key]);render()})}
+seg($("#fType"),"type");seg($("#view"),"view",true);
+$("#view").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===F.view));
+$("#resetF").addEventListener("click",resetFilters);
+function resetFilters(){Object.assign(F,{q:"",cat:"",city:"",card:"",type:"",min:0,fav:false});$("#q").value="";$("#fCat").value="";$("#fCity").value="";$("#fCard").value="";$("#fMin").value=0;$("#fMinOut").textContent="0%";$("#fFav").checked=false;$("#fType").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===""));render()}
+$("#toggleRail").addEventListener("click",()=>$("#rail").classList.toggle("open"));
+
+function filtered(){
+  const q=F.q.toLowerCase();
+  let r=DATA.filter(d=>{
+    if(F.onlyMine&&mine.size&&!mine.has(d.card))return false;
+    if(F.cat&&d.category!==F.cat)return false;
+    if(F.city&&d.city!==F.city&&!(d.cities||[]).includes(F.city))return false;
+    if(F.card&&d.card!==F.card)return false;
+    if(F.type&&d.type!==F.type)return false;
+    if(F.min&&(+d.discount||0)<F.min)return false;
+    if(F.fav&&!favs.has(d.id))return false;
+    if(q){const hay=[d.name,d.category,d.subcategory,d.city,(d.cities||[]).join(" "),d.region,d.address,d.offer,d.terms,cardById[d.card]?.name].join(" ").toLowerCase();if(!q.split(/\s+/).every(w=>hay.includes(w)))return false}
+    return true});
+  const cn=d=>cardById[d.card]?.name||"";
+  const s={disc:(a,b)=>(+b.discount||0)-(+a.discount||0),name:(a,b)=>a.name.localeCompare(b.name,"he"),city:(a,b)=>(a.city||"").localeCompare(b.city||"","he"),card:(a,b)=>cn(a).localeCompare(cn(b),"he")}[F.sort];
+  return r.sort(s);
+}
+
+/* ===== render ===== */
+const initials = n=>n.replace(/[()״"']/g,"").trim().split(/\s+/).slice(0,2).map(w=>w[0]).join("");
+const avatar = (d,c)=>d.logo?`<img src="${esc(d.logo)}" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${esc(initials(d.name))}'))">`:esc(initials(d.name));
+const pctHtml = d=>(+d.discount)>0?(d.discountText&&d.discountText.includes("–")?`<small style="font-size:13px;display:block">עד</small>${+d.discount}<small>%</small>`:`${+d.discount}<small>%</small>`):"✓";
+function render(){
+  const list=filtered();
+  $("#cnt").textContent=list.length;
+  // active filter pills
+  const pills=[];
+  if(F.onlyMine&&mine.size)pills.push(["onlyMine","הכרטיסים שלי ("+mine.size+")"]);
+  if(F.cat)pills.push(["cat",F.cat]);if(F.city)pills.push(["city",F.city]);if(F.card)pills.push(["card",cardById[F.card]?.name]);
+  if(F.type)pills.push(["type",F.type]);if(F.min)pills.push(["min","מעל "+F.min+"%"]);if(F.fav)pills.push(["fav","מועדפים"]);if(F.q)pills.push(["q","“"+F.q+"”"]);
+  $("#activeF").innerHTML=pills.map(([k,l])=>`<button type="button" class="af" data-k="${k}">${esc(l)}</button>`).join("");
+  const R=$("#results");
+  if(!list.length){R.innerHTML=`<div class="empty"><h3>לא נמצאו הטבות</h3>${F.onlyMine&&mine.size?"נסו לבטל את הסינון לפי הכרטיסים שלכם, או ":"נסו "}לשנות את הסינון.<div style="margin-top:12px"><button class="btn" type="button" onclick="resetFilters()">ניקוי סינון</button></div></div>`;return}
+  if(F.view==="table"){
+    R.innerHTML=`<div class="tablewrap"><table class="list"><thead><tr><th>עסק</th><th>כרטיס</th><th>הטבה</th><th>אחוז</th><th>קטגוריה</th><th>עיר</th><th>כתובת</th><th>תנאים</th></tr></thead><tbody>${
+      list.map(d=>{const c=cardById[d.card]||{};return`<tr data-id="${d.id}"><td><b>${esc(d.name)}</b>${d.demo?' <span class="demo-tag">דוגמה</span>':""}</td><td><span class="cardtag" style="--c:${c.color}">${esc(c.name||d.card)}</span></td><td>${esc(d.offer)}</td><td class="num">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"—")}</td><td>${esc(d.category)}</td><td>${esc(d.city)}</td><td class="addr"><div>${esc(d.address)}</div></td><td>${esc(d.terms)}</td></tr>`}).join("")}</tbody></table></div>`;
+  } else {
+    R.innerHTML=`<div class="grid">${list.map(d=>{const c=cardById[d.card]||{color:"#888",name:d.card};return`
+      <article class="coupon" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)} – ${esc(d.offer)}">
+        <div class="c-body">
+          <div class="c-head"><div class="avatar" style="--c:${c.color}">${avatar(d)}</div>
+            <div class="c-title"><h3>${esc(d.name)}</h3><div class="c-meta"><span>${esc(d.subcategory||d.category)}</span>${d.city?`<span>· ${esc(d.city)}</span>`:""}</div></div></div>
+          <div class="c-terms">${esc(d.offer||d.terms)}</div>
+          <div class="c-foot"><span class="cardtag" style="--c:${c.color}">${esc(c.name)}</span>${d.demo?'<span class="demo-tag">דוגמה</span>':""}</div>
+        </div>
+        <div class="stub"><div class="pct">${pctHtml(d)}</div><div class="kind">${esc(d.type||"הנחה")}</div></div>
+        <button type="button" class="fav" data-fav="${d.id}" aria-pressed="${favs.has(d.id)}" aria-label="הוספה למועדפים">${favs.has(d.id)?"★":"☆"}</button>
+      </article>`}).join("")}</div>`;
+  }
+}
+$("#activeF").addEventListener("click",e=>{const b=e.target.closest(".af");if(!b)return;const k=b.dataset.k;
+  if(k==="onlyMine"){F.onlyMine=false;$("#onlyMine").checked=false;LS.set("onlyMine",false)}
+  else if(k==="min"){F.min=0;$("#fMin").value=0;$("#fMinOut").textContent="0%"}
+  else if(k==="fav"){F.fav=false;$("#fFav").checked=false}
+  else if(k==="q"){F.q="";$("#q").value=""}
+  else if(k==="type"){F.type="";$("#fType").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===""))}
+  else{F[k]="";$({cat:"#fCat",city:"#fCity",card:"#fCard"}[k]).value=""}
+  render()});
+$("#results").addEventListener("click",e=>{
+  const f=e.target.closest("[data-fav]");
+  if(f){e.stopPropagation();const id=f.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);LS.set("favs",[...favs]);f.setAttribute("aria-pressed",favs.has(id));f.textContent=favs.has(id)?"★":"☆";return}
+  const it=e.target.closest("[data-id]");if(it)openDetail(it.dataset.id)});
+$("#results").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".coupon")){e.preventDefault();openDetail(e.target.dataset.id)}});
+
+/* ===== detail ===== */
+function openDetail(id){
+  const d=DATA.find(x=>x.id===id);if(!d)return;const c=cardById[d.card]||{color:"#888",name:d.card};
+  const av=$("#dAv");av.style.setProperty("--c",c.color);av.innerHTML=avatar(d);
+  $("#dTitle").textContent=d.name;
+  const link=(u,l)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`:"—";
+  $("#dBody").innerHTML=`
+    <div class="big-offer"><div class="pct">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"✓")}</div><div><b>${esc(d.offer||d.type)}</b><div class="c-meta">${esc(d.type||"הנחה")} · <span class="cardtag" style="--c:${c.color}">${esc(c.name)}</span></div></div></div>
+    <dl class="kv">
+      <dt>תחום</dt><dd>${esc(d.subcategory||d.category)||"—"}</dd>
+      <dt>עיר</dt><dd>${d.cities&&d.cities.length>1?esc(d.cities.join(", ")):(esc(d.city)||"—")}</dd>
+      ${d.region?`<dt>אזור</dt><dd>${esc(d.region)}</dd>`:""}
+      <dt>${d.cities&&d.cities.length>1?"סניפים":"כתובת"}</dt><dd>${esc(d.address)||"—"}</dd>
+      <dt>טלפון</dt><dd style="user-select:all">${esc(d.phone)||"—"}</dd>
+      ${d.email?`<dt>דוא"ל</dt><dd style="user-select:all;direction:ltr;text-align:right">${esc(d.email)}</dd>`:""}
+      <dt>אופן מימוש</dt><dd>${esc(d.method)||"הצגת הכרטיס בקופה"}</dd>
+      <dt>תקנון</dt><dd>${link(d.regulations,"לתקנון המלא")}</dd>
+      <dt>מקור</dt><dd>${d.source||c.url?link(d.source||c.url,"לאתר "+esc(c.name)):esc(c.sourceNote||"—")}${c.updated?` · עודכן ${esc(c.updated)}`:""}</dd>
+    </dl>
+    ${d.terms?`<div><div class="flabel" style="margin-bottom:6px">תנאים</div><div class="terms-box">${esc(d.terms)}</div></div>`:""}
+    ${d.prices?`<div><div class="flabel" style="margin-bottom:6px">מחירים למחזיקי הכרטיס</div><ul class="prices">${d.prices.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+    ${c.issuerNotes?`<div><div class="flabel" style="margin-bottom:6px">הערות מנפיק הכרטיס</div><ul class="prices">${c.issuerNotes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+    <div class="row"><button class="btn" type="button" data-favd="${d.id}">${favs.has(d.id)?"★ במועדפים":"☆ הוספה למועדפים"}</button><button class="btn ghost" type="button" data-report="${d.id}">דיווח על טעות</button>${d.user?`<button class="btn ghost" type="button" data-del="${d.id}">מחיקה</button>`:""}</div>`;
+  $("#dlg").showModal();
+}
+$("#dBody").addEventListener("click",e=>{
+  const f=e.target.closest("[data-favd]");if(f){const id=f.dataset.favd;favs.has(id)?favs.delete(id):favs.add(id);LS.set("favs",[...favs]);f.textContent=favs.has(id)?"★ במועדפים":"☆ הוספה למועדפים";render();return}
+  const rp=e.target.closest("[data-report]");if(rp){$("#dlg").close();openLegal("contact");return}
+  const del=e.target.closest("[data-del]");if(del){if(del.dataset.confirm){DATA=DATA.filter(x=>x.id!==del.dataset.del);saveData();$("#dlg").close();refreshAll();toast("ההטבה נמחקה")}else{del.dataset.confirm=1;del.textContent="ללחוץ שוב לאישור המחיקה"}}});
+document.querySelectorAll("dialog").forEach(dl=>dl.addEventListener("click",e=>{if(e.target===dl||e.target.closest("[data-close]"))dl.close()}));
+
+/* ===== export helpers ===== */
+const COLS=[["name","שם העסק"],["card","כרטיס"],["category","קטגוריה"],["subcategory","תחום"],["city","עיר"],["region","אזור"],["address","כתובת"],["phone","טלפון"],["email","דוא\"ל"],["discount","אחוז הנחה"],["discountText","גובה ההנחה"],["type","סוג הטבה"],["offer","תיאור ההטבה"],["terms","תנאים"],["method","אופן מימוש"],["regulations","קישור לתקנון"],["source","קישור למקור"],["logo","לוגו"]];
+const rowOut=d=>Object.fromEntries(COLS.map(([k,h])=>[h,k==="card"?(cardById[d.card]?.name||d.card):k==="discount"?((+d.discount)||""):k==="city"&&d.cities&&d.cities.length>1?d.cities.join(", "):(d[k]||"")]));
+let dlNS; const dlReady=(window.claude?.use?window.claude.use("downloads"):Promise.resolve(null)).then(n=>dlNS=n).catch(()=>null);
+async function saveFile(filename,data){
+  await Promise.race([dlReady,new Promise(r=>setTimeout(r,1500))]);
+  if(dlNS){try{await dlNS.save({filename,data});toast("הקובץ נשמר");}catch(err){toast(err?.code==="declined"?"השמירה בוטלה":"לא ניתן לשמור קובץ בתצוגה זו")}return}
+  try{const blob=data instanceof Blob?data:new Blob([data]);const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}catch{toast("לא ניתן לשמור קובץ בתצוגה זו")}
+}
+const stamp=()=>new Date().toISOString().slice(0,10);
+function makeXlsx(rows,sheet){const ws=XLSX.utils.json_to_sheet(rows,{header:COLS.map(c=>c[1])});ws["!cols"]=COLS.map(([k])=>({wch:["terms","offer"].includes(k)?40:["source","regulations","logo","address"].includes(k)?28:14}));const wb=XLSX.utils.book_new();wb.Workbook={Views:[{RTL:true}]};XLSX.utils.book_append_sheet(wb,ws,sheet);return new Blob([XLSX.write(wb,{type:"array",bookType:"xlsx"})],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"})}
+$("#btnXlsx").addEventListener("click",()=>{const l=filtered();if(!l.length)return toast("אין הטבות לייצוא");if(!window.XLSX)return toast("ספריית האקסל לא נטענה");saveFile(`כרטיסיה-הטבות-${stamp()}.xlsx`,makeXlsx(l.map(rowOut),"הטבות"))});
+$("#btnTpl").addEventListener("click",()=>{if(!window.XLSX)return toast("ספריית האקסל לא נטענה");saveFile("כרטיסיה-תבנית.xlsx",makeXlsx([Object.fromEntries(COLS.map(c=>[c[1],""]))],"הטבות"))});
+$("#btnBackup").addEventListener("click",()=>saveFile(`כרטיסיה-גיבוי-${stamp()}.json`,JSON.stringify(DATA,null,1)));
+
+$("#btnPdf").addEventListener("click",async()=>{
+  const l=filtered();if(!l.length)return toast("אין הטבות לייצוא");
+  if(!window.html2canvas||!window.jspdf)return toast("ספריית ה-PDF לא נטענה");
+  const btn=$("#btnPdf");btn.disabled=true;btn.textContent="מכין PDF…";
+  try{
+    const st=$("#pdfStage"),per=26,{jsPDF}=window.jspdf,pdf=new jsPDF({orientation:"landscape",unit:"pt",format:"a4"});
+    const W=pdf.internal.pageSize.getWidth(),H=pdf.internal.pageSize.getHeight();
+    const filt=[F.cat,F.city,F.card&&cardById[F.card]?.name,F.type,F.min?"מעל "+F.min+"%":""].filter(Boolean).join(" · ");
+    for(let p=0;p*per<l.length;p++){
+      const chunk=l.slice(p*per,(p+1)*per);
+      st.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:baseline"><h1>כרטיסיה</h1><span>${esc(SITE.builderName?"נבנה ע\"י "+SITE.builderName+" · ":"")}${stamp()} · עמוד ${p+1} מתוך ${Math.ceil(l.length/per)}</span></div>${filt?`<div>סינון: ${esc(filt)}</div>`:""}
+      <table><thead><tr><th>עסק</th><th>כרטיס</th><th>הטבה</th><th>%</th><th>קטגוריה</th><th>עיר</th><th>כתובת</th><th>תנאים</th></tr></thead><tbody>${chunk.map(d=>`<tr><td><b>${esc(d.name)}</b></td><td>${esc(cardById[d.card]?.name||d.card)}</td><td>${esc(d.offer)}</td><td>${esc(d.discountText)||((+d.discount)||"")}</td><td>${esc(d.category)}</td><td>${esc(d.city)}</td><td>${esc(d.address)}</td><td>${esc(d.terms)}</td></tr>`).join("")}</tbody></table>`;
+      btn.textContent=`מכין PDF… ${p+1}/${Math.ceil(l.length/per)}`;
+      const cv=await html2canvas(st,{scale:1.5,backgroundColor:"#ffffff",logging:false});
+      if(p)pdf.addPage();const ratio=Math.min(W/cv.width,H/cv.height);pdf.addImage(cv.toDataURL("image/jpeg",.85),"JPEG",(W-cv.width*ratio)/2,0,cv.width*ratio,cv.height*ratio);
+    }
+    st.innerHTML="";await saveFile(`כרטיסיה-הטבות-${stamp()}.pdf`,pdf.output("blob"));
+  }catch(err){toast("יצירת ה-PDF נכשלה")}
+  btn.disabled=false;btn.textContent="ייצוא ל-PDF";
+});
+
+/* ===== offline copy ===== */
+const IS_OFFLINE = !!window.KARTISIYA_OFFLINE;
+if(IS_OFFLINE){$("#btnOffline").textContent="גרסה שמורה · "+(window.KARTISIYA_BUILT||"");$("#btnOffline").disabled=true}
+$("#btnOffline").addEventListener("click",async()=>{
+  if(IS_OFFLINE)return;
+  const name="kartisiya-offline.html";
+  try{const r=await fetch(name,{cache:"no-store"});if(!r.ok)throw 0;await saveFile(`כרטיסיה-אופליין-${stamp()}.html`,await r.blob())}
+  catch{toast("לא ניתן להוריד כרגע. נסו שוב מאוחר יותר")}
+});
+
+/* ===== admin ===== */
+const openAdmin=()=>$("#adm").showModal();
+$("#btnAdmin").addEventListener("click",openAdmin);
+const H2K=Object.fromEntries(COLS.map(([k,h])=>[h,k]));Object.assign(H2K,{"שם":"name","חנות":"name","שם החנות":"name","הנחה":"discount","אחוז":"discount","תיאור":"offer","הטבה":"offer","תקנון":"regulations","קישור":"source","אתר":"source"});
+$("#fileIn").addEventListener("change",async e=>{
+  const file=e.target.files[0];if(!file)return;if(!window.XLSX)return toast("ספריית האקסל לא נטענה");
+  try{
+    const wb=XLSX.read(await file.arrayBuffer());const rows=XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{defval:""});
+    const out=rows.map((r,i)=>{const o={id:"u"+Date.now().toString(36)+i,user:true};for(const[h,v]of Object.entries(r)){const k=H2K[String(h).trim()];if(k)o[k]=String(v).trim()}
+      if(o.card){const c=cardById[o.card]||cardByName(o.card);if(c)o.card=c.id;else{const nid="c_"+o.card;if(!cardById[nid]){const nc={id:nid,name:o.card,group:"חרדי",color:"#64748b",url:""};CARDS.push(nc);cardById[nid]=nc}o.card=nid}}
+      o.discount=parseFloat(String(o.discount||"").replace(/[^\d.]/g,""))||0;o.type=o.type||"הנחה";return o}).filter(o=>o.name);
+    if(!out.length)return toast("לא נמצאו שורות עם שם עסק");
+    DATA=($("#replaceAll").checked?OFFICIAL.slice():DATA).concat(out);saveData();refreshAll();$("#adm").close();toast(`נטענו ${out.length} הטבות`);
+  }catch{toast("לא הצלחנו לקרוא את הקובץ. בדקו שזה קובץ אקסל או CSV")}
+  e.target.value="";
+});
+$("#addForm").addEventListener("submit",e=>{e.preventDefault();const v=id=>$("#"+id).value.trim();
+  DATA.push({id:"m"+Date.now().toString(36),user:true,name:v("a_name"),card:v("a_card"),category:v("a_cat"),city:v("a_city"),address:v("a_addr"),phone:"",discount:+v("a_disc")||0,type:v("a_type"),offer:v("a_offer"),terms:v("a_terms"),regulations:"",source:v("a_src"),logo:v("a_logo")});
+  saveData();refreshAll();e.target.reset();toast("ההטבה נוספה")});
+$("#btnClearMine").addEventListener("click",()=>{DATA=OFFICIAL.slice();saveData();refreshAll();toast("ההטבות שהוספתם נמחקו")});
+
+/* theme */
+$("#themeBtn").addEventListener("click",()=>{const r=document.documentElement,cur=r.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");r.dataset.theme=cur==="dark"?"light":"dark";LS.set("theme",r.dataset.theme)});
+{const t=LS.get("theme",null);if(t)document.documentElement.dataset.theme=t}
+
+/* ===== קרדיט, יצירת קשר ומידע משפטי ===== */
+function renderSite(){
+  const cr=$("#credit");$("#creditName").textContent=SITE.builderName||"";cr.href=SITE.builderUrl||"#";cr.hidden=!SITE.builderName;
+  const img=$("#creditImg");if(SITE.builderLogo){img.src=SITE.builderLogo;img.hidden=false}else img.hidden=true;
+  $("#contactEmail").textContent=SITE.contactEmail||"תתעדכן בקרוב";
+  $("#copyright").textContent=`© ${new Date().getFullYear()} ${SITE.name}${SITE.builderName?" · "+SITE.builderName:""}. שמות הכרטיסים ובתי העסק שייכים לבעליהם.`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=$("#"+b.dataset.copy).textContent;
+  (navigator.clipboard?.writeText(t)||Promise.reject()).then(()=>toast("הועתק")).catch(()=>{const r=document.createRange();r.selectNodeContents($("#"+b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);toast("הכתובת סומנה, אפשר להעתיק")})});
+const mail=()=>SITE.contactEmail?`<code style="user-select:all;direction:ltr">${esc(SITE.contactEmail)}</code>`:"כתובת הדוא\"ל המופיעה בתחתית האתר";
+const LEGAL={
+ terms:["תנאי שימוש",()=>`
+  <p class="upd">עדכון אחרון: ${esc(SITE.legalUpdated)}</p>
+  <h3>כללי</h3><p>האתר "${esc(SITE.name)}" מרכז מידע על הנחות והטבות שמעניקים בתי עסק למחזיקי כרטיסי הטבות, מועדונים וכרטיסי מתנה. השימוש באתר חינם ומהווה הסכמה לתנאים אלה.</p>
+  <h3>מקור המידע ואחריות</h3><ul>
+   <li>המידע מבוסס על רשימות שפרסמו מנפיקי הכרטיסים ומתפרסם באישורם. האתר אינו מנפיק כרטיסים ואינו צד לעסקה בינך לבין בית העסק.</li>
+   <li>ההנחות, התנאים והמחירים נקבעים על ידי בתי העסק ומנפיקי הכרטיסים ועשויים להשתנות בכל עת וללא הודעה. יש לוודא את התנאים מול בית העסק לפני הרכישה.</li>
+   <li>המידע מוגש כפי שהוא (AS IS). לא תחול על מפעילי האתר אחריות לכל נזק, הפסד או הוצאה שנגרמו מהסתמכות על המידע, לרבות טעות, השמטה, אי כיבוד הנחה או שינוי בתנאים.</li>
+   <li>אין באתר המלצה על בית עסק, מוצר או שירות, ואין אחריות על טיב המוצרים, השירות או הכשרות.</li></ul>
+  <h3>קניין רוחני</h3><p>שמות הכרטיסים, בתי העסק וסימני המסחר שייכים לבעליהם ומוצגים לצורך זיהוי בלבד. עיצוב האתר וקוד האתר שייכים למפעילי האתר. אין להעתיק את מאגר המידע, כולו או חלקו, לשימוש מסחרי ללא אישור בכתב.</p>
+  <h3>שימוש מותר</h3><p>אין לבצע באתר שימוש מסחרי, איסוף אוטומטי של נתונים או פעולה הפוגעת בפעילות האתר. ייצוא לאקסל ול-PDF מיועד לשימוש אישי.</p>
+  <h3>פרסומות</h3><p>תכנים שיווקיים באתר מסומנים במילה "פרסומת". מפעילי האתר אינם אחראים לתוכן המודעות או למוצרים המפורסמים בהן.</p>
+  <h3>תיקונים והסרה</h3><p>בית עסק או מנפיק כרטיס המבקשים לתקן פרט או להסיר מידע יכולים לפנות אלינו ב${mail()}. נטפל בבקשה בהקדם.</p>
+  <h3>דין וסמכות שיפוט</h3><p>על השימוש באתר יחולו דיני מדינת ישראל.</p>`],
+ privacy:["מדיניות פרטיות",()=>`
+  <p class="upd">עדכון אחרון: ${esc(SITE.legalUpdated)}</p>
+  <ul>
+   <li>האתר אינו מבקש הרשמה ואינו אוסף שם, טלפון, כתובת או פרטי תשלום.</li>
+   <li>הכרטיסים שסימנתם, המועדפים, הסינון ומצב התצוגה נשמרים רק בדפדפן שלכם (אחסון מקומי). הם אינם נשלחים אלינו ואינם מועברים לאחרים. אפשר למחוק אותם בכל עת דרך ניקוי נתוני האתר בדפדפן.</li>
+   <li>קבצים שאתם טוענים בעמוד "ניהול נתונים" נקראים בדפדפן בלבד ואינם נשלחים לשרת.</li>
+   <li>האתר טוען גופנים וספריות קוד משרתי צד שלישי (Google Fonts ו-cdnjs). שרתים אלה עשויים לקבל את כתובת ה-IP של הדפדפן, כמקובל בגלישה.</li>
+   <li>אם נוסיף בעתיד פרסומות, מדידת תנועה או טופס פנייה, נעדכן מדיניות זו לפני ההפעלה ונפרט איזה מידע נאסף ולאיזו מטרה.</li>
+   <li>פנייה בדוא"ל אלינו תשמש רק למענה עליה. לשאלות בנושא פרטיות: ${mail()}.</li></ul>`],
+ a11y:["הצהרת נגישות",()=>`
+  <p class="upd">עדכון אחרון: ${esc(SITE.legalUpdated)}</p>
+  <p>אנו פועלים להנגיש את האתר לכלל הציבור, לרבות אנשים עם מוגבלות, ברוח תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, ותקן ישראלי 5568 (המבוסס על הנחיות WCAG 2.0 ברמה AA).</p>
+  <h3>מה נעשה באתר</h3><ul>
+   <li>ניווט מלא במקלדת, סימון מוקד ברור וקישור "דילוג לתוצאות".</li>
+   <li>מבנה כותרות תקין, שפת עמוד וכיוון קריאה מוגדרים לעברית.</li>
+   <li>ניגודיות צבעים מותאמת, מצב כהה, והתאמה לטלפון ולהגדלת טקסט בדפדפן.</li>
+   <li>תוויות לשדות ולכפתורים עבור קוראי מסך.</li>
+   <li>התחשבות בהגדרת "הפחתת תנועה" של מערכת ההפעלה.</li></ul>
+  <h3>מגבלות ידועות</h3><p>קובצי ה-PDF המיוצאים הם תמונה של הטבלה ואינם נגישים לקוראי מסך. לגרסה נגישה מומלץ להשתמש בייצוא לאקסל.</p>
+  <h3>פנייה בנושא נגישות</h3><p>נתקלתם בקושי? נשמח לשמוע ולתקן.${SITE.a11yCoordinator?` רכז/ת הנגישות: ${esc(SITE.a11yCoordinator)}.`:""} דוא"ל: ${mail()}.</p>`],
+ ads:["פרסום באתר",()=>`
+  <p>הפרסום באתר מאפשר להמשיך לפתח ולעדכן אותו ללא תשלום מהגולשים.</p><ul>
+   <li>כל מודעה מסומנת בבירור במילה "פרסומת" ומופרדת מתוכן ההטבות.</li>
+   <li>הצגת בית עסק ברשימת ההטבות אינה תלויה בתשלום, והפרסום אינו משפיע על סדר התוצאות.</li>
+   <li>נקבל רק פרסומות ההולמות את אופי האתר והציבור שלו.</li></ul>
+  <p>לפרטים: ${mail()}.</p>`],
+ contact:["יצירת קשר",()=>`
+  <p>מצאתם טעות, הנחה שלא כובדה או בית עסק שנסגר? בעלי עסק או מנפיקי כרטיס המבקשים לעדכן או להסיר מידע?</p>
+  <p>כתבו לנו ל${mail()} וציינו את שם העסק, הכרטיס ומה צריך לתקן.</p>
+  <p>על אי כיבוד הנחה כדאי לעדכן גם את מנפיק הכרטיס.${cardById.avrech?.contact?` כרטיס אברך: <code style="user-select:all;direction:ltr">${esc(cardById.avrech.contact)}</code>.`:""}</p>`]
+};
+function openLegal(k){
+  $("#legalTabs").innerHTML=Object.entries(LEGAL).map(([id,[t]])=>`<button type="button" role="tab" data-tab="${id}" aria-selected="${id===k}">${t}</button>`).join("");
+  $("#legalTitle").textContent=LEGAL[k][0];$("#legalBody").innerHTML=LEGAL[k][1]();
+  if(!$("#legal").open)$("#legal").showModal();
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-legal],[data-tab]");if(b)openLegal(b.dataset.legal||b.dataset.tab)});
+renderSite();
+
+function renderSources(){
+  const by={};OFFICIAL.forEach(d=>by[d.card]=(by[d.card]||0)+1);
+  const live=Object.keys(by).map(id=>`<span class="src-pill"><i></i>${esc(cardById[id]?.name||id)} · ${by[id]} הטבות${cardById[id]?.updated?` · עודכן ${esc(cardById[id].updated)}`:""}</span>`).join("");
+  const soon=["yachdav","kehilot","nedarim","kaspa","gifta","dreamcard"].filter(id=>!by[id]).map(id=>`<span class="src-pill soon"><i></i>${esc(cardById[id].name)} · בקרוב</span>`).join("");
+  $("#sources").innerHTML=`<b>מקורות הנתונים:</b>${live}${soon}`;
+}
+function refreshAll(){renderWallet();fillFilters();renderSources();render()}
+refreshAll();
+</script>
