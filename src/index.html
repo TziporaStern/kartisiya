@@ -249,6 +249,7 @@ footer .linkbtn:hover{text-decoration:underline}
         <button type="button" data-v="הנחה" aria-pressed="false">הנחה</button>
         <button type="button" data-v="זיכוי" aria-pressed="false">זיכוי</button>
         <button type="button" data-v="החזר" aria-pressed="false">החזר</button>
+        <button type="button" data-v="מכבד" aria-pressed="false">מכבד</button>
       </div>
     </div>
     <div class="field">
@@ -263,7 +264,7 @@ footer .linkbtn:hover{text-decoration:underline}
   <main style="min-width:0">
     <div class="toolbar">
       <button class="btn filters-btn" type="button" id="toggleRail">סינון</button>
-      <div class="count"><span id="cnt">0</span> הטבות</div>
+      <div class="count"><span id="cnt">0</span> חנויות</div>
       <div class="sp"></div>
       <label class="flabel" for="sort">מיון</label>
       <select id="sort">
@@ -382,12 +383,14 @@ const CARDS = [
   // כרטיסי הנחה לציבור החרדי
   {id:"yachdav", name:"יחדיו", group:"חרדי", color:"#1c56b8", url:"", contact:"info@yachdov.co.il", updated:"כסלו תשפ\"ז", sourceNote:"ספחי ההנחות הרשמיים של אגודת החסד יחדיו, לפי אזורים", issuerNotes:["ההנחות ניתנות רק בהצגת הכרטיס החדש של יחדיו, שהונפק באלול תשפ\"ה.","ההצטרפות לכרטיס היא דרך קהילות וקופות ולא לבודדים. לפרטים פנו לנציג הקהילה."]},
   {id:"kehilot", name:"קהילות קארד", group:"חרדי", color:"#0e8a7a", url:"https://kehilotcard.co.il/", updated:"כסלו תשפ\"ז", sourceNote:"רשימת העסקים באתר קהילות קארד", issuerNotes:["הכרטיס מונפק דרך ארגונים וקהילות. להצטרפות פנו לארגון שלכם.","ברוב בתי העסק התשלום מתבצע בכסף שנטען בכרטיס."]},
-  {id:"nedarim", name:"נדרים קארד", group:"חרדי", color:"#6d3fc4", url:""},
-  {id:"kaspa", name:"כספא", group:"חרדי", color:"#c2410c", url:""},
-  {id:"gifta", name:"גיפטא", group:"חרדי", color:"#be185d", url:""},
-  {id:"avrech", name:"אברך", group:"חרדי", color:"#0f5132", url:"", contact:"avrech.card@gmail.com", updated:"אלול תשפ\"ו", sourceNote:"רשימת ההנחות הרשמית של כרטיס אברך", issuerNotes:["אין אחריות של מנפיק הכרטיס על טיב המוצרים והשירות.","במוצרי מאכל ישנם הכשרים שונים ואין אחריות על כך.","במקומות שמימוש ההנחה הוא באמצעות כרטיס אברך, יש להציג את הכרטיס במעמד התשלום בצירוף תעודה מזהה.","נתקלתם בחנות שלא מכבדת את ההנחה? עדכנו את מנפיק הכרטיס."]},
-  {id:"morasha", name:"מורשה (אברך)", group:"חרדי", color:"#3f6212", url:""},
-  {id:"daat", name:"דעת (אברך)", group:"חרדי", color:"#155e75", url:""},
+  {id:"nedarim", name:"נדרים קארד", group:"מתנה-חרדי", color:"#6d3fc4", url:"https://www.matara.pro/NedarimCard.html", contact:"office@nedar.im", sourceNote:"נדרים פלוס"},
+  {id:"kaspa", name:"כספא", group:"חרדי", color:"#c2410c", url:"https://tomcheitora.org.il/kaspa", updated:"כסלו תשפ\"ז", sourceNote:"כרטיס אשראי של ישראכרט, בשיתוף עמותת תומכי תורה", issuerNotes:["כרטיס אשראי של ישראכרט בשיתוף עמותת תומכי תורה.","משלמים בקופה את הסכום המלא, וההנחה יורדת אוטומטית בחיוב החודשי.","ההנחה ניתנת גם על מבצעים קיימים ברשת."]},
+  {id:"gifta", name:"גיפטא", group:"מתנה-חרדי", color:"#be185d", url:"https://gifta.co.il/", contact:"info@gifta.co.il", updated:"כסלו תשפ\"ז", sourceNote:"רשימת הרשתות המכבדות באתר גיפטא", issuerNotes:["כרטיס מתנה נטען. הרשתות מכבדות אותו כאמצעי תשלום."]},
+  {id:"goldcard", name:"גולד קארד", group:"מתנה-חרדי", color:"#b8860b", url:"https://goldcard-gift.com/", updated:"כסלו תשפ\"ז", sourceNote:"רשימת הרשתות המכבדות באתר גולד קארד", issuerNotes:["כרטיס מתנה דיגיטלי. ניתן להשתמש במלוא שוויו, כולל במבצעים."]},
+  {id:"cardshop", name:"כארד-שופ", group:"מתנה-חרדי", color:"#0369a1", url:"https://card-shop.co.il/", updated:"כסלו תשפ\"ז", sourceNote:"רשימת העסקים באתר כארד-שופ", issuerNotes:["כרטיס קנייה נטען שמונפק דרך ארגונים ועמותות."]},
+  {id:"chaluka", name:"חלוקא דרבנן (קופת העיר)", group:"חרדי", color:"#7c2d12", url:""},
+  {id:"tovauvracha", name:"קרן טובה וברכה", group:"חרדי", color:"#166534", url:""},
+  {id:"avrech", name:"אברך (כולל מורשה ודעת)", group:"חרדי", color:"#0f5132", url:"", contact:"avrech.card@gmail.com", updated:"אלול תשפ\"ו", sourceNote:"רשימת ההנחות הרשמית של כרטיס אברך, שמנפיק כולל מורשה ודעת", issuerNotes:["אין אחריות של מנפיק הכרטיס על טיב המוצרים והשירות.","במוצרי מאכל ישנם הכשרים שונים ואין אחריות על כך.","במקומות שמימוש ההנחה הוא באמצעות כרטיס אברך, יש להציג את הכרטיס במעמד התשלום בצירוף תעודה מזהה.","נתקלתם בחנות שלא מכבדת את ההנחה? עדכנו את מנפיק הכרטיס."]},
   // מועדונים כלליים
   {id:"temura", name:"תמורה – ארגון המורים", group:"מועדון", color:"#7c3aed", url:""},
   {id:"histmorim", name:"הסתדרות המורים", group:"מועדון", color:"#9333ea", url:""},
@@ -409,7 +412,7 @@ const CARDS = [
   {id:"maxgift", name:"Max Gift", group:"מתנה", color:"#f43f5e", url:""},
   {id:"tavhazahav", name:"תו הזהב", group:"מתנה", color:"#ca8a04", url:""},
 ];
-const GROUPS = [["חרדי","כרטיסי הנחה לציבור החרדי"],["מועדון","מועדונים וארגונים"],["אשראי","כרטיסי אשראי"],["מתנה","כרטיסי מתנה וזיכוי"]];
+const GROUPS = [["חרדי","כרטיסי הנחה לציבור החרדי"],["מתנה-חרדי","כרטיסי מתנה וקנייה בציבור החרדי"],["מועדון","מועדונים וארגונים"],["אשראי","כרטיסי אשראי"],["מתנה","כרטיסי מתנה וזיכוי"]];
 const cardById = Object.fromEntries(CARDS.map(c=>[c.id,c]));
 const cardByName = n => CARDS.find(c=>c.name===n || c.name.split(" (")[0]===n || c.name.split(" –")[0]===n);
 
@@ -466,6 +469,9 @@ $("#resetF").addEventListener("click",resetFilters);
 function resetFilters(){Object.assign(F,{q:"",cat:"",city:"",card:"",type:"",min:0,fav:false});$("#q").value="";$("#fCat").value="";$("#fCity").value="";$("#fCard").value="";$("#fMin").value=0;$("#fMinOut").textContent="0%";$("#fFav").checked=false;$("#fType").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===""));render()}
 $("#toggleRail").addEventListener("click",()=>$("#rail").classList.toggle("open"));
 
+const gkey=n=>String(n||"").toLowerCase().replace(/["'״׳`\-–—.,()|/&+!]/g,"").replace(/\s+/g,"");
+let GROUP={};function buildGroups(){GROUP={};DATA.forEach(d=>{(GROUP[gkey(d.name)]||(GROUP[gkey(d.name)]=[])).push(d)})}
+const badge=d=>d.type==="מכבד"?"מכבד":(d.discountText||((+d.discount)>0?(+d.discount)+"%":"הטבה"));
 function filtered(){
   const q=F.q.toLowerCase();
   let r=DATA.filter(d=>{
@@ -489,7 +495,8 @@ const avatar = (d,c)=>d.logo?`<img src="${esc(d.logo)}" alt="" loading="lazy" on
 const pctHtml = d=>(+d.discount)>0?(d.discountText&&d.discountText.includes("–")?`<small style="font-size:13px;display:block">עד</small>${+d.discount}<small>%</small>`:`${+d.discount}<small>%</small>`):"✓";
 function render(){
   const list=filtered();
-  $("#cnt").textContent=list.length;
+  const groups=[];const seenG={};list.forEach(d=>{const k=gkey(d.name);if(!seenG[k]){seenG[k]={k,offers:[]};groups.push(seenG[k])}seenG[k].offers.push(d)});
+  $("#cnt").textContent=groups.length;
   // active filter pills
   const pills=[];
   if(F.onlyMine&&mine.size)pills.push(["onlyMine","הכרטיסים שלי ("+mine.size+")"]);
@@ -502,15 +509,18 @@ function render(){
     R.innerHTML=`<div class="tablewrap"><table class="list"><thead><tr><th>עסק</th><th>כרטיס</th><th>הטבה</th><th>אחוז</th><th>קטגוריה</th><th>עיר</th><th>כתובת</th><th>תנאים</th></tr></thead><tbody>${
       list.map(d=>{const c=cardById[d.card]||{};return`<tr data-id="${d.id}"><td><b>${esc(d.name)}</b>${d.demo?' <span class="demo-tag">דוגמה</span>':""}</td><td><span class="cardtag" style="--c:${c.color}">${esc(c.name||d.card)}</span></td><td>${esc(d.offer)}</td><td class="num">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"—")}</td><td>${esc(d.category)}</td><td>${esc(d.city)}</td><td class="addr"><div>${esc(d.address)}</div></td><td>${esc(d.terms)}</td></tr>`}).join("")}</tbody></table></div>`;
   } else {
-    R.innerHTML=`<div class="grid">${list.map(d=>{const c=cardById[d.card]||{color:"#888",name:d.card};return`
-      <article class="coupon" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)} – ${esc(d.offer)}">
+    R.innerHTML=`<div class="grid">${groups.map(g=>{const all=GROUP[g.k]||g.offers;const d=g.offers.slice().sort((a,b)=>(+b.discount||0)-(+a.discount||0))[0];const c=cardById[d.card]||{color:"#888",name:d.card};
+      const cats=[...new Set(all.map(x=>x.subcategory||x.category).filter(x=>x&&!/^(כללי|רשתות מכבדות)$/.test(x)))];
+      const cities=[...new Set(all.flatMap(x=>x.cities&&x.cities.length?x.cities:[x.city]).filter(x=>x&&!String(x).startsWith("רשת")))];
+      const logoSrc=all.find(x=>x.logo);
+      return`
+      <article class="coupon" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)}">
         <div class="c-body">
-          <div class="c-head"><div class="avatar" style="--c:${c.color}">${avatar(d)}</div>
-            <div class="c-title"><h3>${esc(d.name)}</h3><div class="c-meta"><span>${esc(d.subcategory||d.category)}</span>${d.city?`<span>· ${esc(d.city)}</span>`:""}</div></div></div>
-          <div class="c-terms">${esc(d.offer||d.terms)}</div>
-          <div class="c-foot"><span class="cardtag" style="--c:${c.color}">${esc(c.name)}</span>${d.demo?'<span class="demo-tag">דוגמה</span>':""}</div>
+          <div class="c-head"><div class="avatar" style="--c:${c.color}">${avatar(logoSrc||d)}</div>
+            <div class="c-title"><h3>${esc(d.name)}</h3><div class="c-meta"><span>${esc(cats[0]||d.category||"")}</span>${cities.length?`<span>· ${cities.length>2?cities.length+" ערים":esc(cities.join(", "))}</span>`:""}</div></div></div>
+          <div class="c-foot">${all.map(x=>{const cc=cardById[x.card]||{color:"#888",name:x.card};return`<span class="cardtag" style="--c:${cc.color}" title="${esc(x.offer||"")}">${esc(cc.name.split(" (")[0])} · ${esc(badge(x))}</span>`}).filter((v,i,a)=>a.indexOf(v)===i).join("")}</div>
         </div>
-        <div class="stub"><div class="pct">${pctHtml(d)}</div><div class="kind">${esc(d.type||"הנחה")}</div></div>
+        <div class="stub"><div class="pct">${(+d.discount)>0?pctHtml(d):"✓"}</div><div class="kind">${(+d.discount)>0?"עד הנחה":"מכבד"}</div></div>
         <button type="button" class="fav" data-fav="${d.id}" aria-pressed="${favs.has(d.id)}" aria-label="הוספה למועדפים">${favs.has(d.id)?"★":"☆"}</button>
       </article>`}).join("")}</div>`;
   }
@@ -552,17 +562,20 @@ function openDetail(id){
     ${d.prices?`<div><div class="flabel" style="margin-bottom:6px">מחירים למחזיקי הכרטיס</div><ul class="prices">${d.prices.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
     ${c.issuerNotes?`<div><div class="flabel" style="margin-bottom:6px">הערות מנפיק הכרטיס</div><ul class="prices">${c.issuerNotes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
     <div class="row"><button class="btn" type="button" data-favd="${d.id}">${favs.has(d.id)?"★ במועדפים":"☆ הוספה למועדפים"}</button><button class="btn ghost" type="button" data-report="${d.id}">דיווח על טעות</button>${d.user?`<button class="btn ghost" type="button" data-del="${d.id}">מחיקה</button>`:""}</div>`;
+  const others=(GROUP[gkey(d.name)]||[]).filter(x=>x.id!==d.id);
+  if(others.length){$("#dBody").insertAdjacentHTML("afterbegin",`<div><div class="flabel" style="margin-bottom:6px">הכרטיסים שהחנות מכבדת</div><div class="c-foot">${[d,...others].map(x=>{const cc=cardById[x.card]||{color:"#888",name:x.card};return`<button type="button" class="cardtag" style="--c:${cc.color};cursor:pointer" data-open="${x.id}">${esc(cc.name)} · ${esc(badge(x))}</button>`}).join("")}</div></div>`)}
   $("#dlg").showModal();
 }
 $("#dBody").addEventListener("click",e=>{
   const f=e.target.closest("[data-favd]");if(f){const id=f.dataset.favd;favs.has(id)?favs.delete(id):favs.add(id);LS.set("favs",[...favs]);f.textContent=favs.has(id)?"★ במועדפים":"☆ הוספה למועדפים";render();return}
+  const op=e.target.closest("[data-open]");if(op){openDetail(op.dataset.open);return}
   const rp=e.target.closest("[data-report]");if(rp){$("#dlg").close();openLegal("contact");return}
   const del=e.target.closest("[data-del]");if(del){if(del.dataset.confirm){DATA=DATA.filter(x=>x.id!==del.dataset.del);saveData();$("#dlg").close();refreshAll();toast("ההטבה נמחקה")}else{del.dataset.confirm=1;del.textContent="ללחוץ שוב לאישור המחיקה"}}});
 document.querySelectorAll("dialog").forEach(dl=>dl.addEventListener("click",e=>{if(e.target===dl||e.target.closest("[data-close]"))dl.close()}));
 
 /* ===== export helpers ===== */
 const COLS=[["name","שם העסק"],["card","כרטיס"],["category","קטגוריה"],["subcategory","תחום"],["city","עיר"],["region","אזור"],["address","כתובת"],["phone","טלפון"],["email","דוא\"ל"],["discount","אחוז הנחה"],["discountText","גובה ההנחה"],["type","סוג הטבה"],["offer","תיאור ההטבה"],["terms","תנאים"],["method","אופן מימוש"],["regulations","קישור לתקנון"],["source","קישור למקור"],["logo","לוגו"]];
-const rowOut=d=>Object.fromEntries(COLS.map(([k,h])=>[h,k==="card"?(cardById[d.card]?.name||d.card):k==="discount"?((+d.discount)||""):k==="city"&&d.cities&&d.cities.length>1?d.cities.join(", "):(d[k]||"")]));
+const rowOut=d=>Object.assign(Object.fromEntries(COLS.map(([k,h])=>[h,k==="card"?(cardById[d.card]?.name||d.card):k==="discount"?((+d.discount)||""):k==="city"&&d.cities&&d.cities.length>1?d.cities.join(", "):(d[k]||"")])),{"כרטיסים נוספים בחנות":(GROUP[gkey(d.name)]||[]).filter(x=>x.card!==d.card).map(x=>(cardById[x.card]?.name||x.card)+" "+badge(x)).join(" · ")});
 let dlNS; const dlReady=(window.claude?.use?window.claude.use("downloads"):Promise.resolve(null)).then(n=>dlNS=n).catch(()=>null);
 async function saveFile(filename,data){
   await Promise.race([dlReady,new Promise(r=>setTimeout(r,1500))]);
@@ -697,9 +710,9 @@ renderSite();
 function renderSources(){
   const by={};OFFICIAL.forEach(d=>by[d.card]=(by[d.card]||0)+1);
   const live=Object.keys(by).map(id=>`<span class="src-pill"><i></i>${esc(cardById[id]?.name||id)} · ${by[id]} הטבות${cardById[id]?.updated?` · עודכן ${esc(cardById[id].updated)}`:""}</span>`).join("");
-  const soon=["yachdav","kehilot","nedarim","kaspa","gifta","dreamcard"].filter(id=>!by[id]).map(id=>`<span class="src-pill soon"><i></i>${esc(cardById[id].name)} · בקרוב</span>`).join("");
+  const soon=["nedarim","chaluka","tovauvracha","dreamcard"].filter(id=>!by[id]).map(id=>`<span class="src-pill soon"><i></i>${esc(cardById[id].name)} · בקרוב</span>`).join("");
   $("#sources").innerHTML=`<b>מקורות הנתונים:</b>${live}${soon}`;
 }
-function refreshAll(){renderWallet();fillFilters();renderSources();render()}
+function refreshAll(){buildGroups();renderWallet();fillFilters();renderSources();render()}
 refreshAll();
 </script>

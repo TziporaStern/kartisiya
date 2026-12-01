@@ -20,7 +20,7 @@ CDN = (
     '<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>\n'
 )
 VENDOR = ["xlsx.mini.min.js", "html2canvas.min.js", "jspdf.umd.min.js"]
-ORDER = ["avrech", "yachdav", "kehilot"]
+ORDER = ["avrech", "yachdav", "kehilot", "kaspa", "gifta", "goldcard", "cardshop"]
 
 
 def safe(js: str) -> str:
