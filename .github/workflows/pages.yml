@@ -3,6 +3,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # data commits pushed by the weekly update do not trigger "push", so deploy after it too
+  workflow_run:
+    workflows: ["עדכון נתונים שבועי"]
+    types: [completed]
 permissions:
   contents: read
   pages: write
