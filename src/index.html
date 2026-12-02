@@ -370,8 +370,8 @@ footer .linkbtn:hover{text-decoration:underline}
 const SITE = {
   name: "כרטיסיה",
   builderName: "סטאר-קוד",            // שם המוצג בקרדיט
-  builderUrl: "",                    // קישור לחשבון הגיטהאב
-  builderLogo: "",                    // קישור ללוגו (ריק = ראשי תיבות)
+  builderUrl: "https://github.com/TziporaStern", // קישור לחשבון הגיטהאב
+  builderLogo: "https://github.com/TziporaStern.png?size=96", // קישור ללוגו (ריק = ראשי תיבות)
   contactEmail: "",                   // כתובת ליצירת קשר
   a11yCoordinator: "",                // שם רכז/ת הנגישות
   legalUpdated: "כסלו תשפ\"ז",
@@ -647,7 +647,7 @@ $("#themeBtn").addEventListener("click",()=>{const r=document.documentElement,cu
 /* ===== קרדיט, יצירת קשר ומידע משפטי ===== */
 function renderSite(){
   const cr=$("#credit");$("#creditName").textContent=SITE.builderName||"";cr.href=SITE.builderUrl||"#";cr.hidden=!SITE.builderName;
-  const img=$("#creditImg");if(SITE.builderLogo){img.src=SITE.builderLogo;img.hidden=false}else img.hidden=true;
+  const img=$("#creditImg");img.onerror=()=>{img.hidden=true};if(SITE.builderLogo){img.src=SITE.builderLogo;img.hidden=false}else img.hidden=true;
   $("#contactEmail").textContent=SITE.contactEmail||"תתעדכן בקרוב";
   $("#copyright").textContent=`© ${new Date().getFullYear()} ${SITE.name}${SITE.builderName?" · "+SITE.builderName:""}. שמות הכרטיסים ובתי העסק שייכים לבעליהם.`;
 }
