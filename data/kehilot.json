@@ -1,5 +1,24 @@
 [
 {
+"id": "kehilot-253",
+"card": "kehilot",
+"name": "13 אבניו",
+"category": "מצעים וטקסטיל",
+"city": "בני ברק",
+"cities": [
+"בני ברק"
+],
+"address": "נחמיה 28",
+"discount": 7,
+"discountText": "7%",
+"type": "הנחה",
+"offer": "7% הנחה כולל כפל מבצעים.",
+"terms": "יש לבקש מהמוכר להעביר במולטיפס.",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_aba5b5beabbdaf2ba57d7142990d2961.webp",
+"source": "https://kehilotcard.co.il/"
+},
+{
 "id": "kehilot-54",
 "card": "kehilot",
 "name": "אוטו בני ברק",
@@ -399,6 +418,28 @@
 "source": "https://kehilotcard.co.il/"
 },
 {
+"id": "kehilot-256",
+"card": "kehilot",
+"name": "שמחונים",
+"category": "תשמישי קדושה",
+"city": "רשת · 4 ערים",
+"cities": [
+"אשדוד",
+"בית שמש",
+"בני ברק",
+"ירושלים"
+],
+"address": "רשב\"י 13 (אשדוד) · קניון סאן מול (בית שמש) · רבי עקיבא 132 (בני ברק) · מאה שערים 3 (ירושלים) · שמגר 23 (ירושלים)",
+"discount": 4,
+"discountText": "4%",
+"type": "הנחה",
+"offer": "4% הנחה בכל קניה+ צבירת נקודות.",
+"terms": "תשלום בכסף טעון בלבד! · יש לבקש מהמוכר להעביר דרך מולטיפס.",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_5ab892ccf047cb76afd03c18dce5b4ae.webp",
+"source": "https://kehilotcard.co.il/"
+},
+{
 "id": "kehilot-152",
 "card": "kehilot",
 "name": "שפע ברכת השם",
@@ -420,7 +461,7 @@
 "discountText": "3%",
 "type": "הנחה",
 "offer": "3% הנחה בכל קנייה",
-"terms": "ההנחה תקפה רק בתשלום בכסף הטעון בכרטיס. · יש לטעון את הכרטיס לפני השימוש באזור האישי באתר או בקו הטלפון 083136541.",
+"terms": "ההנחה תקפה רק בתשלום בכסף הטעון בכרטיס. · היא אינה מופיעה בקופה, אלא מתעדכנת אוטומטית ביתרה הטעונה בכרטיס לאחר התשלום · יש לטעון את הכרטיס לפני השימוש באזור האישי באתר או בקו הטלפון 083136541.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1754817361718-401414982-229718.jpg",
 "source": "https://kehilotcard.co.il/"
@@ -442,22 +483,6 @@
 "terms": "חולצות מותג 101: 119 ש״ח במקום 160 ש״ח. · מכנסיים: 25% הנחה. · נעליים: 15%-20% הנחה, בהתאם למבחר הדגמים. · חליפות: 10%-25% הנחה, בהתאם למבחר הדגמים. רוב החליפות לתלמידי ישיבה ב-25% הנחה.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1724892276565-26681255-1000241290.jpg",
-"source": "https://kehilotcard.co.il/"
-},
-{
-"id": "kehilot-253",
-"card": "kehilot",
-"name": "13 אבניו",
-"category": "מצעים וטקסטיל",
-"city": "בני ברק",
-"cities": [
-"בני ברק"
-],
-"address": "נחמיה 28",
-"discount": 0,
-"type": "הנחה",
-"offer": "הטבה למחזיקי הכרטיס",
-"method": "תשלום בכרטיס קהילות קארד",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -489,11 +514,14 @@
 "בני ברק",
 "ירושלים"
 ],
-"address": "חיסדא 13 (אשדוד) · רבי עקיבא 26 (בני ברק) · חגי 25 גאולה (ירושלים)",
-"discount": 0,
+"address": "בית שמש · חיסדא 13 (אשדוד) · רבי עקיבא 26 (בני ברק) · חגי 25 גאולה (ירושלים)",
+"discount": 10,
+"discountText": "10%",
 "type": "הנחה",
-"offer": "הטבה למחזיקי הכרטיס",
+"offer": "10% הנחה בכל החנויות + צבירת נקודות.",
+"terms": "לבקש מהמוכרת להעביר דרך מולטיפס.",
 "method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_30d5faddb127551f5250fcb97ee511b0.webp",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -666,25 +694,9 @@
 "discountText": "10%–15%",
 "type": "הנחה",
 "offer": "עד 600 שח 10%",
-"terms": "מ600 שח 15% · עדשות מתחלפות בשמש + ציפוי בלו פרו  150 1.6/1.67 תוספת לזוג עדשות · עדשות בלו פרו 1.67/1.74 · תוספת של 100 לזוג עדשות · משקפיים מוכנים במקום תוך 10 דקות (בכפוף לזמינות העבודה ומלאי העדשות)",
+"terms": "מ600 שח 15% · עדשות מתחלפות בשמש + ציפוי בלו פרו  150 1.6/1.67 תוספת לזוג עדשות · עדשות בלו פרו 1.67/1.74 · תוספת של 100 לזוג עדשות",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1733064343742-763265936-1000676500.png",
-"source": "https://kehilotcard.co.il/"
-},
-{
-"id": "kehilot-248",
-"card": "kehilot",
-"name": "אופטיקה 109 ירושלים",
-"category": "אופטיקה",
-"city": "ירושלים",
-"cities": [
-"ירושלים"
-],
-"address": "יונה 1 גאולה",
-"discount": 0,
-"type": "הנחה",
-"offer": "הטבה למחזיקי הכרטיס",
-"method": "תשלום בכרטיס קהילות קארד",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -800,6 +812,27 @@
 "offer": "7% ההנחה בכל קניה.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/logo_558420864dbc005abcc19d7d1a9f9e54.webp",
+"source": "https://kehilotcard.co.il/"
+},
+{
+"id": "kehilot-259",
+"card": "kehilot",
+"name": "אסתי פאשן",
+"category": "ביגוד נשים",
+"city": "רשת · 3 ערים",
+"cities": [
+"אשדוד",
+"בית שמש",
+"ביתר עילית"
+],
+"address": "יוסי בר חלפתא (אשדוד) · קניון סאן מול שדרות המוראים 2 (בית שמש) · בנין דוד 21 (ביתר עילית)",
+"discount": 7,
+"discountText": "7%",
+"type": "הנחה",
+"offer": "7% הנחה ללקוחות כולל צבירת נקודות.",
+"terms": "ההנחה ניתנת בתשלום עם הכרטיס בלבד. · יש לבקש מהמוכר להעביר במולטיפס.",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_91bbaa345e3323c7317bd3e6a3b955ad.webp",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -1520,7 +1553,8 @@
 "address": "נחל קישון 27 (בית שמש) · רשי 12 (בני ברק) · חגי 16 (ירושלים) · משך חוכמה 39 (מודיעין עילית)",
 "discount": 0,
 "type": "הנחה",
-"offer": "70 שקלים הנחה לכל כובע",
+"offer": "50 שקלים הנחה לכל כובע",
+"terms": "לא כולל כפל מבצעים. · יש לבקש מהמוכר להעביר במולטיפס.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1742378218072-774761092-1000893532.jpg",
 "source": "https://kehilotcard.co.il/"
@@ -1790,6 +1824,22 @@
 "source": "https://kehilotcard.co.il/"
 },
 {
+"id": "kehilot-258",
+"card": "kehilot",
+"name": "ללוש מאפייה וקונדיטוריה",
+"category": "מזון",
+"city": "שילת",
+"cities": [
+"שילת"
+],
+"address": "גלבוע 4",
+"discount": 0,
+"type": "הנחה",
+"offer": "הסכם כללי — פרטים בסניפים",
+"method": "תשלום בכרטיס קהילות קארד",
+"source": "https://kehilotcard.co.il/"
+},
+{
 "id": "kehilot-220",
 "card": "kehilot",
 "name": "מאפיית קציר חיטים",
@@ -1825,6 +1875,23 @@
 "offer": "4% הנחה בכל קנייה",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1773977704414-95776421-161354.jpg",
+"source": "https://kehilotcard.co.il/"
+},
+{
+"id": "kehilot-257",
+"card": "kehilot",
+"name": "מיוחפ",
+"category": "אחר",
+"city": "ערד",
+"cities": [
+"ערד"
+],
+"address": "הקנאים 27",
+"discount": 0,
+"type": "הנחה",
+"offer": "הסכם כללי — פרטים בסניפים",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_f1e71899a0e341f53add6ade05539061.webp",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -1870,11 +1937,12 @@
 "card": "kehilot",
 "name": "משביר לעמו",
 "category": "מזון",
-"city": "בני ברק",
+"city": "רשת · 2 ערים",
 "cities": [
+"אלעד",
 "בני ברק"
 ],
-"address": "שבטי ישראל · אברבנאל 101 · גבעת פנחס · ירושלים 9 · משה פרדו 1  · נחמיה 8 · רבי עקיבא 142",
+"address": "שבטי ישראל · בעלי התוספות 4 (אלעד) · אברבנאל 101 (בני ברק) · גבעת פנחס (בני ברק) · גיבורי ישראל 11 (בני ברק) · ירושלים 9 (בני ברק) · משה פרדו 1  (בני ברק) · נחמיה 8 (בני ברק) · רבי עקיבא 142 (בני ברק)",
 "discount": 3,
 "discountText": "3%",
 "type": "הנחה",
@@ -1918,24 +1986,6 @@
 "terms": "למימוש ההטבה: יש לבקש מהמוכר להעביר את הכרטיס במערכת מולטיפס.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1737620939961-228472542-1000779319.jpg",
-"source": "https://kehilotcard.co.il/"
-},
-{
-"id": "kehilot-74",
-"card": "kehilot",
-"name": "מתאים לי",
-"category": "נעליים",
-"city": "ירושלים",
-"cities": [
-"ירושלים"
-],
-"address": "יחזקאל 3",
-"discount": 7,
-"discountText": "7%",
-"type": "הנחה",
-"offer": "7% הנחה",
-"method": "תשלום בכרטיס קהילות קארד",
-"logo": "https://kehilotcard.co.il/uploads/photos/1731418189748-322448695-1000637385.jpg",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -2069,6 +2119,27 @@
 "source": "https://kehilotcard.co.il/"
 },
 {
+"id": "kehilot-255",
+"card": "kehilot",
+"name": "נעלי קנגרו",
+"category": "נעליים",
+"city": "רשת · 3 ערים",
+"cities": [
+"בני ברק",
+"ירושלים",
+"מודיעין עילית"
+],
+"address": "האמוראים 1 קניון סאן מול (בני ברק) · רבי עקיבא 107 (בני ברק) · שמגר 27 קניון שמגר סנטר (ירושלים) · רשב\"י 7 (מודיעין עילית)",
+"discount": 8,
+"discountText": "4%–8%",
+"type": "הנחה",
+"offer": "8% הנחה בכל עסקה.",
+"terms": "למעט בתקופת מבצעים דצמבר, יולי, ופברואר שההנחה תהיה לפי המדרגות הבאות. · חודשים פברואר, יולי, · עד 700 שח הנחה של 4% · מעל 700 שח הנחה של 5% · חודש דצמבר · עד 1500 שח הנחה של 4% · מעל 1500 שח הנחה של 5% · שאר החודשים ההנחה 8% · יש לבקש מהמוכר להעביר במולטיפס.",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_aa289560b2f9a588069d700f1e8d551f.webp",
+"source": "https://kehilotcard.co.il/"
+},
+{
 "id": "kehilot-37",
 "card": "kehilot",
 "name": "נעלי שכטר",
@@ -2085,6 +2156,22 @@
 "terms": "ללא כפל מבצעים.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/logo_3701e1b2d57876480b2a8357579fcece.webp",
+"source": "https://kehilotcard.co.il/"
+},
+{
+"id": "kehilot-263",
+"card": "kehilot",
+"name": "סולו פרייז",
+"category": "אחר",
+"city": "ערד",
+"cities": [
+"ערד"
+],
+"address": "הקנאים 7",
+"discount": 0,
+"type": "הנחה",
+"offer": "המימוש הוא בקניון ערד בלבד.",
+"method": "תשלום בכרטיס קהילות קארד",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -2406,13 +2493,32 @@
 "בני ברק"
 ],
 "address": "אהרונוביץ 20",
-"discount": 5,
-"discountText": "5%",
+"discount": 8,
+"discountText": "8%",
 "type": "הנחה",
-"offer": "5% הנחה בכל קנייה",
-"terms": "בנוסף, צבירת נקודות.",
+"offer": "8% הנחה בכל קנייה",
+"terms": "שימו לב ההנחה ניתנת בתשלום בכרטיס בלבד! · יש לבקש מהמוכר להעביר במולטיפס. · בנוסף, צבירת נקודות.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1779019825450-330685411-211478.jpg",
+"source": "https://kehilotcard.co.il/"
+},
+{
+"id": "kehilot-260",
+"card": "kehilot",
+"name": "פמיקס",
+"category": "ביגוד נשים",
+"city": "ירושלים",
+"cities": [
+"ירושלים"
+],
+"address": "סנטר 1 · מלכי ישראל 39",
+"discount": 7,
+"discountText": "7%",
+"type": "הנחה",
+"offer": "7% הנחה",
+"terms": "יש לבקש מהמוכר להעביר את הכרטיס במולטיפס.",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_62dab82cf789f4051805395ca685b300.webp",
 "source": "https://kehilotcard.co.il/"
 },
 {
@@ -2532,9 +2638,10 @@
 ],
 "address": "שדרות נהר הירקון 38 (בית שמש) · שדרות האמוראים 2 (בית שמש) · בנין דוד 18 (ביתר עילית) · אהרונוביץ 43 (בני ברק) · רבי עקיבא 42 (בני ברק) · הגליל (טבריה) · יונה 3 (ירושלים) · גולדה מאיר (ירושלים) · ירמיהו 26 (ירושלים) · נתיבות המשפט 43 (מודיעין עילית) · רשב\"י 23 (מודיעין עילית) · יוסף סמילו 16 (נתיבות) · העצמאות 37 (קריית אתא)",
 "discount": 13,
-"discountText": "6%–13%",
+"discountText": "5%–13%",
 "type": "הנחה",
-"offer": "13% הנחה בכל עסקה כולל כפל מבצעים. בתקופת מבצעי חודש ינואר ופברואר ההנחה תעמוד על 6%",
+"offer": "13% הנחה בכל עסקה כולל כפל מבצעים. בתקופת מבצעי חודש ינואר ופברואר, ההנחה תעמוד על 5%",
+"terms": "ייתכנו חודשי מבצעים נוספים שההנחה תעמוד על 5%. · יש לבקש מהמוכרת להעביר במולטיפס.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/logo_518aa82bb6e42ed3903bc3677a26336a.webp",
 "source": "https://kehilotcard.co.il/"
@@ -2730,22 +2837,6 @@
 "terms": "כולל כפל מבצעים.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1747650682198-920317971-1001020485.jpg",
-"source": "https://kehilotcard.co.il/"
-},
-{
-"id": "kehilot-250",
-"card": "kehilot",
-"name": "שטיסל",
-"category": "מזון",
-"city": "בני ברק",
-"cities": [
-"בני ברק"
-],
-"address": "הרב שך 14 · בר יוחאי 4",
-"discount": 0,
-"type": "הנחה",
-"offer": "הטבה למחזיקי הכרטיס",
-"method": "תשלום בכרטיס קהילות קארד",
 "source": "https://kehilotcard.co.il/"
 },
 {

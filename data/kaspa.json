@@ -963,24 +963,6 @@
 {
 "id": "kaspa-52",
 "card": "kaspa",
-"name": "פרי מגדים",
-"category": "בתי מרקחת ובתי טבע",
-"city": "בית שמש",
-"cities": [
-"בית שמש"
-],
-"address": "שדרות האמוראים 47",
-"phone": "026411120",
-"discount": 7,
-"discountText": "7%",
-"type": "הנחה",
-"offer": "7% הנחה אוטומטית בחיוב",
-"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
-"source": "https://tomcheitora.org.il/kaspa"
-},
-{
-"id": "kaspa-53",
-"card": "kaspa",
 "name": "קקטוס",
 "category": "מוצרים לבית ולגן",
 "city": "אשדוד",
@@ -997,7 +979,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-54",
+"id": "kaspa-53",
 "card": "kaspa",
 "name": "תורת משה - אלוש",
 "category": "תשמישי קדושה וכלי כסף",
@@ -1015,7 +997,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-55",
+"id": "kaspa-54",
 "card": "kaspa",
 "name": "בייבילנד בני ברק",
 "category": "צעצועים ומוצרים לתינוק",
@@ -1032,7 +1014,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-56",
+"id": "kaspa-55",
 "card": "kaspa",
 "name": "פלטין",
 "category": "תכשיטים ושעונים",
@@ -1050,7 +1032,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-57",
+"id": "kaspa-56",
 "card": "kaspa",
 "name": "HOLYGEMS",
 "category": "תכשיטים ושעונים",
@@ -1069,7 +1051,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-58",
+"id": "kaspa-57",
 "card": "kaspa",
 "name": "YAGO",
 "category": "הלבשת גברים",
@@ -1087,7 +1069,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-59",
+"id": "kaspa-58",
 "card": "kaspa",
 "name": "גרביון בית התפירה",
 "category": "אביזרי אופנה",
@@ -1105,7 +1087,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-60",
+"id": "kaspa-59",
 "card": "kaspa",
 "name": "ד\"ר דוד אלטר",
 "category": "מרפאות שיניים",
@@ -1123,7 +1105,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-61",
+"id": "kaspa-60",
 "card": "kaspa",
 "name": "מוסך גדעון לוי",
 "category": "רכב ותחבורה",
@@ -1141,7 +1123,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-62",
+"id": "kaspa-61",
 "card": "kaspa",
 "name": "מנטה הרב MENTA HERB",
 "category": "בתי מרקחת ובתי טבע",
@@ -1159,7 +1141,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-63",
+"id": "kaspa-62",
 "card": "kaspa",
 "name": "סאנשיין צעצועים - Sunshine toys",
 "category": "כלי בית ומתנות",
@@ -1177,7 +1159,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-64",
+"id": "kaspa-63",
 "card": "kaspa",
 "name": "פרחי האהבה",
 "category": "מוצרים לבית ולגן",
@@ -1195,7 +1177,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-65",
+"id": "kaspa-64",
 "card": "kaspa",
 "name": "רקורד חליפות",
 "category": "הלבשת גברים",
@@ -1215,7 +1197,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-66",
+"id": "kaspa-65",
 "card": "kaspa",
 "name": "SOFIA",
 "category": "הלבשת נשים",
@@ -1233,7 +1215,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-67",
+"id": "kaspa-66",
 "card": "kaspa",
 "name": "WBS מחשבים",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -1251,7 +1233,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-68",
+"id": "kaspa-67",
 "card": "kaspa",
 "name": "אברמוב מוסך התעשייה",
 "category": "רכב ותחבורה",
@@ -1269,7 +1251,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-69",
+"id": "kaspa-68",
 "card": "kaspa",
 "name": "ג'ינג'ית בוטיק",
 "category": "כובעים, כיפות ופאות",
@@ -1288,7 +1270,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-70",
+"id": "kaspa-69",
 "card": "kaspa",
 "name": "מוסך ליטל",
 "category": "רכב ותחבורה",
@@ -1306,7 +1288,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-71",
+"id": "kaspa-70",
 "card": "kaspa",
 "name": "מנעולי הנשיא",
 "category": "כספות דלתות ובטחון",
@@ -1324,7 +1306,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-72",
+"id": "kaspa-71",
 "card": "kaspa",
 "name": "קנדי גיפט",
 "category": "ציוד משרדי",
@@ -1342,7 +1324,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-73",
+"id": "kaspa-72",
 "card": "kaspa",
 "name": "\"ברכת ה\"",
 "category": "תשמישי קדושה וכלי כסף",
@@ -1360,7 +1342,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-74",
+"id": "kaspa-73",
 "card": "kaspa",
 "name": "ALMAKWA",
 "category": "מכבסות וניקוי יבש",
@@ -1378,7 +1360,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-75",
+"id": "kaspa-74",
 "card": "kaspa",
 "name": "Austin",
 "category": "הלבשת גברים",
@@ -1396,7 +1378,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-76",
+"id": "kaspa-75",
 "card": "kaspa",
 "name": "AUTO CLUB",
 "category": "רכב ותחבורה",
@@ -1414,7 +1396,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-77",
+"id": "kaspa-76",
 "card": "kaspa",
 "name": "AVIS - השכרת רכב בחו\"ל",
 "category": "רכב ותחבורה",
@@ -1432,7 +1414,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-78",
+"id": "kaspa-77",
 "card": "kaspa",
 "name": "B.R jewelry",
 "category": "תכשיטים ושעונים",
@@ -1450,7 +1432,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-79",
+"id": "kaspa-78",
 "card": "kaspa",
 "name": "BAMOSS חליפות חתן",
 "category": "הלבשת גברים",
@@ -1468,7 +1450,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-80",
+"id": "kaspa-79",
 "card": "kaspa",
 "name": "barbara shaw",
 "category": "כלי בית ומתנות",
@@ -1486,7 +1468,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-81",
+"id": "kaspa-80",
 "card": "kaspa",
 "name": "BEE HAPPY",
 "category": "כלי בית ומתנות",
@@ -1504,7 +1486,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-82",
+"id": "kaspa-81",
 "card": "kaspa",
 "name": "Big Wash",
 "category": "רכב ותחבורה",
@@ -1522,7 +1504,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-83",
+"id": "kaspa-82",
 "card": "kaspa",
 "name": "BRADEX",
 "category": "מטבחים וריהוט",
@@ -1540,7 +1522,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-84",
+"id": "kaspa-83",
 "card": "kaspa",
 "name": "BUENA CARNE",
 "category": "מעדניות",
@@ -1558,7 +1540,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-85",
+"id": "kaspa-84",
 "card": "kaspa",
 "name": "Butik",
 "category": "אביזרי אופנה",
@@ -1576,7 +1558,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-86",
+"id": "kaspa-85",
 "card": "kaspa",
 "name": "CHIC MAN - שיק מן",
 "category": "הלבשת גברים",
@@ -1594,7 +1576,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-87",
+"id": "kaspa-86",
 "card": "kaspa",
 "name": "Class - קלאס",
 "category": "הנעלה",
@@ -1613,7 +1595,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-88",
+"id": "kaspa-87",
 "card": "kaspa",
 "name": "Cleopatra",
 "category": "כלי בית ומתנות",
@@ -1632,7 +1614,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-89",
+"id": "kaspa-88",
 "card": "kaspa",
 "name": "different petspective",
 "category": "צילום ופיתוח",
@@ -1650,7 +1632,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-90",
+"id": "kaspa-89",
 "card": "kaspa",
 "name": "Emily's style",
 "category": "הלבשה אישית",
@@ -1668,7 +1650,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-91",
+"id": "kaspa-90",
 "card": "kaspa",
 "name": "ESPRESSO PREGO",
 "category": "משקאות וטבק",
@@ -1686,7 +1668,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-92",
+"id": "kaspa-91",
 "card": "kaspa",
 "name": "Florista",
 "category": "מוצרים לבית ולגן",
@@ -1704,7 +1686,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-93",
+"id": "kaspa-92",
 "card": "kaspa",
 "name": "G FASHION",
 "category": "הלבשת נשים",
@@ -1722,7 +1704,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-94",
+"id": "kaspa-93",
 "card": "kaspa",
 "name": "Gimnasia Home",
 "category": "כלי בית ומתנות",
@@ -1740,7 +1722,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-95",
+"id": "kaspa-94",
 "card": "kaspa",
 "name": "GME מערכות",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -1758,7 +1740,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-96",
+"id": "kaspa-95",
 "card": "kaspa",
 "name": "Ilay Design",
 "category": "ציוד משרדי",
@@ -1776,7 +1758,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-97",
+"id": "kaspa-96",
 "card": "kaspa",
 "name": "irit אופנת",
 "category": "הלבשת נשים",
@@ -1794,7 +1776,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-98",
+"id": "kaspa-97",
 "card": "kaspa",
 "name": "Julyet boutique",
 "category": "הלבשת נשים",
@@ -1813,7 +1795,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-99",
+"id": "kaspa-98",
 "card": "kaspa",
 "name": "Las marcas",
 "category": "הלבשת גברים",
@@ -1831,7 +1813,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-100",
+"id": "kaspa-99",
 "card": "kaspa",
 "name": "Lian Kids",
 "category": "הלבשה לילדים ונוער",
@@ -1849,7 +1831,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-101",
+"id": "kaspa-100",
 "card": "kaspa",
 "name": "Liyam Speed",
 "category": "צעצועים ומוצרים לתינוק",
@@ -1867,7 +1849,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-102",
+"id": "kaspa-101",
 "card": "kaspa",
 "name": "METRO BAGELSגן אירועים",
 "category": "אירועים",
@@ -1885,7 +1867,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-103",
+"id": "kaspa-102",
 "card": "kaspa",
 "name": "Miss geret",
 "category": "כלי בית ומתנות",
@@ -1903,7 +1885,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-104",
+"id": "kaspa-103",
 "card": "kaspa",
 "name": "MY PHONE",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -1921,7 +1903,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-105",
+"id": "kaspa-104",
 "card": "kaspa",
 "name": "Nesty flowers",
 "category": "מוצרים לבית ולגן",
@@ -1939,7 +1921,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-106",
+"id": "kaspa-105",
 "card": "kaspa",
 "name": "Pika פתרונות דפוס",
 "category": "צילום ופיתוח",
@@ -1957,7 +1939,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-107",
+"id": "kaspa-106",
 "card": "kaspa",
 "name": "S.W.TBRAND",
 "category": "הלבשת גברים",
@@ -1975,7 +1957,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-108",
+"id": "kaspa-107",
 "card": "kaspa",
 "name": "STRETCH",
 "category": "הלבשת נשים",
@@ -1993,7 +1975,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-109",
+"id": "kaspa-108",
 "card": "kaspa",
 "name": "top man/ טופ מן",
 "category": "הלבשה לכל המשפחה",
@@ -2011,7 +1993,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-110",
+"id": "kaspa-109",
 "card": "kaspa",
 "name": "unidress",
 "category": "הלבשת נשים",
@@ -2034,7 +2016,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-111",
+"id": "kaspa-110",
 "card": "kaspa",
 "name": "YAFIT OHAYON",
 "category": "הלבשת נשים",
@@ -2052,7 +2034,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-112",
+"id": "kaspa-111",
 "card": "kaspa",
 "name": "yana flowers",
 "category": "מוצרים לבית ולגן",
@@ -2070,7 +2052,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-113",
+"id": "kaspa-112",
 "card": "kaspa",
 "name": "Zalman's בית שמש",
 "category": "מסעדות",
@@ -2088,7 +2070,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-114",
+"id": "kaspa-113",
 "card": "kaspa",
 "name": "א.א פרוטק מחשבים וסלולר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -2106,7 +2088,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-115",
+"id": "kaspa-114",
 "card": "kaspa",
 "name": "א.א. שרון",
 "category": "כספות דלתות ובטחון",
@@ -2124,7 +2106,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-116",
+"id": "kaspa-115",
 "card": "kaspa",
 "name": "א.ביטון שירותי רכב",
 "category": "רכב ותחבורה",
@@ -2142,7 +2124,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-117",
+"id": "kaspa-116",
 "card": "kaspa",
 "name": "אבו קביטה - שטיפת מכוניות",
 "category": "רכב ותחבורה",
@@ -2160,7 +2142,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-118",
+"id": "kaspa-117",
 "card": "kaspa",
 "name": "אביזרי רכב גבעת זאב",
 "category": "רכב ותחבורה",
@@ -2178,7 +2160,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-119",
+"id": "kaspa-118",
 "card": "kaspa",
 "name": "אגדה לילדים",
 "category": "הלבשה לילדים ונוער",
@@ -2196,7 +2178,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-120",
+"id": "kaspa-119",
 "card": "kaspa",
 "name": "אדר ציוד וחומרי בניין",
 "category": "חמרי בנין וריצוף",
@@ -2214,7 +2196,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-121",
+"id": "kaspa-120",
 "card": "kaspa",
 "name": "אולימפיה",
 "category": "חמרי בנין וריצוף",
@@ -2233,7 +2215,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-122",
+"id": "kaspa-121",
 "card": "kaspa",
 "name": "אולפני רחובות",
 "category": "צילום ופיתוח",
@@ -2251,7 +2233,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-123",
+"id": "kaspa-122",
 "card": "kaspa",
 "name": "אופטי טופ",
 "category": "אופטיקה",
@@ -2269,7 +2251,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-124",
+"id": "kaspa-123",
 "card": "kaspa",
 "name": "אופטיקה 10",
 "category": "אופטיקה",
@@ -2287,7 +2269,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-125",
+"id": "kaspa-124",
 "card": "kaspa",
 "name": "אופטיקה Eyes Too",
 "category": "אופטיקה",
@@ -2305,7 +2287,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-126",
+"id": "kaspa-125",
 "card": "kaspa",
 "name": "אופטיקה בריל",
 "category": "אופטיקה",
@@ -2323,7 +2305,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-127",
+"id": "kaspa-126",
 "card": "kaspa",
 "name": "אופטיקה גופמן",
 "category": "אופטיקה",
@@ -2341,7 +2323,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-128",
+"id": "kaspa-127",
 "card": "kaspa",
 "name": "אופטיקה עין",
 "category": "אופטיקה",
@@ -2359,7 +2341,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-129",
+"id": "kaspa-128",
 "card": "kaspa",
 "name": "אופיס לינק ג'עפר",
 "category": "ציוד משרדי",
@@ -2377,7 +2359,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-130",
+"id": "kaspa-129",
 "card": "kaspa",
 "name": "אופנת אגו",
 "category": "הלבשת גברים",
@@ -2395,7 +2377,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-131",
+"id": "kaspa-130",
 "card": "kaspa",
 "name": "אופנת גולדן",
 "category": "הלבשת נשים",
@@ -2413,7 +2395,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-132",
+"id": "kaspa-131",
 "card": "kaspa",
 "name": "אופנת ציפוש",
 "category": "הלבשת נשים",
@@ -2431,7 +2413,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-133",
+"id": "kaspa-132",
 "card": "kaspa",
 "name": "אופנת שקוף",
 "category": "הלבשה לילדים ונוער",
@@ -2449,7 +2431,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-134",
+"id": "kaspa-133",
 "card": "kaspa",
 "name": "אוקילי אופטיק",
 "category": "אופטיקה",
@@ -2467,7 +2449,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-135",
+"id": "kaspa-134",
 "card": "kaspa",
 "name": "אילן פרל שעונים",
 "category": "תכשיטים ושעונים",
@@ -2485,7 +2467,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-136",
+"id": "kaspa-135",
 "card": "kaspa",
 "name": "אינגליש קייק",
 "category": "קונדיטוריות ומאפה",
@@ -2503,7 +2485,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-137",
+"id": "kaspa-136",
 "card": "kaspa",
 "name": "אלו מציאות סטוקים ומציאות",
 "category": "כלי בית ומתנות",
@@ -2521,7 +2503,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-138",
+"id": "kaspa-137",
 "card": "kaspa",
 "name": "אלי זול",
 "category": "כלי בית ומתנות",
@@ -2539,7 +2521,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-139",
+"id": "kaspa-138",
 "card": "kaspa",
 "name": "אליה תשמישי קדושה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -2557,7 +2539,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-140",
+"id": "kaspa-139",
 "card": "kaspa",
 "name": "אלקטרו קופי",
 "category": "צילום ופיתוח",
@@ -2575,7 +2557,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-141",
+"id": "kaspa-140",
 "card": "kaspa",
 "name": "אקספרס מחשבים",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -2593,7 +2575,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-142",
+"id": "kaspa-141",
 "card": "kaspa",
 "name": "בדי יונה",
 "category": "טקסטיל",
@@ -2611,7 +2593,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-143",
+"id": "kaspa-142",
 "card": "kaspa",
 "name": "בהנו",
 "category": "מסעדות",
@@ -2629,7 +2611,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-144",
+"id": "kaspa-143",
 "card": "kaspa",
 "name": "בונסאי רהיטים",
 "category": "מטבחים וריהוט",
@@ -2647,7 +2629,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-145",
+"id": "kaspa-144",
 "card": "kaspa",
 "name": "בועות הפסגה",
 "category": "מכבסות וניקוי יבש",
@@ -2665,7 +2647,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-146",
+"id": "kaspa-145",
 "card": "kaspa",
 "name": "בידוד פלוס",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -2683,7 +2665,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-147",
+"id": "kaspa-146",
 "card": "kaspa",
 "name": "בייבי - לולי",
 "category": "צעצועים ומוצרים לתינוק",
@@ -2701,7 +2683,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-148",
+"id": "kaspa-147",
 "card": "kaspa",
 "name": "בית הבריאות",
 "category": "בתי מרקחת ובתי טבע",
@@ -2719,7 +2701,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-149",
+"id": "kaspa-148",
 "card": "kaspa",
 "name": "בית הקרפיון",
 "category": "מעדניות",
@@ -2736,7 +2718,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-150",
+"id": "kaspa-149",
 "card": "kaspa",
 "name": "בית התבלין נתניה",
 "category": "בתי מרקחת ובתי טבע",
@@ -2754,7 +2736,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-151",
+"id": "kaspa-150",
 "card": "kaspa",
 "name": "בית חב\"ד מרים",
 "category": "תשמישי קדושה וכלי כסף",
@@ -2772,7 +2754,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-152",
+"id": "kaspa-151",
 "card": "kaspa",
 "name": "ביתר עילית Zalman's",
 "category": "מסעדות",
@@ -2790,7 +2772,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-153",
+"id": "kaspa-152",
 "card": "kaspa",
 "name": "בע\"ה דני וקובי",
 "category": "חמרי בנין וריצוף",
@@ -2808,7 +2790,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-154",
+"id": "kaspa-153",
 "card": "kaspa",
 "name": "בעל השדה",
 "category": "בתי מרקחת ובתי טבע",
@@ -2826,7 +2808,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-155",
+"id": "kaspa-154",
 "card": "kaspa",
 "name": "ברכת הדרך",
 "category": "רכב ותחבורה",
@@ -2844,7 +2826,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-156",
+"id": "kaspa-155",
 "card": "kaspa",
 "name": "ברניקה",
 "category": "תכשיטים ושעונים",
@@ -2862,7 +2844,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-157",
+"id": "kaspa-156",
 "card": "kaspa",
 "name": "בשם הורד",
 "category": "תכשיטים ושעונים",
@@ -2880,7 +2862,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-158",
+"id": "kaspa-157",
 "card": "kaspa",
 "name": "בת אור",
 "category": "מוצרים לבית ולגן",
@@ -2898,7 +2880,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-159",
+"id": "kaspa-158",
 "card": "kaspa",
 "name": "ג'ודי אקסלוסיב",
 "category": "הלבשה אישית",
@@ -2916,7 +2898,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-160",
+"id": "kaspa-159",
 "card": "kaspa",
 "name": "גילטון ספרים ומתנות",
 "category": "כלי בית ומתנות",
@@ -2935,7 +2917,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-161",
+"id": "kaspa-160",
 "card": "kaspa",
 "name": "גליתה פאשיין",
 "category": "הלבשה לכל המשפחה",
@@ -2953,7 +2935,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-162",
+"id": "kaspa-161",
 "card": "kaspa",
 "name": "גרעיני עפולה -נעימי",
 "category": "בתי מרקחת ובתי טבע",
@@ -2971,7 +2953,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-163",
+"id": "kaspa-162",
 "card": "kaspa",
 "name": "ד\"ר מיכאל מושיחוב - מרפאת שיניים",
 "category": "מרפאות שיניים",
@@ -2989,7 +2971,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-164",
+"id": "kaspa-163",
 "card": "kaspa",
 "name": "ד\"ר פיקס",
 "category": "רכב ותחבורה",
@@ -3007,7 +2989,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-165",
+"id": "kaspa-164",
 "card": "kaspa",
 "name": "דגי בר אילן",
 "category": "מעדניות",
@@ -3024,7 +3006,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-166",
+"id": "kaspa-165",
 "card": "kaspa",
 "name": "דה קווין- יוכי",
 "category": "כובעים, כיפות ופאות",
@@ -3042,7 +3024,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-167",
+"id": "kaspa-166",
 "card": "kaspa",
 "name": "דפוס דקל",
 "category": "ציוד משרדי",
@@ -3060,7 +3042,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-168",
+"id": "kaspa-167",
 "card": "kaspa",
 "name": "דפוס סטודיו אלישע",
 "category": "ציוד משרדי",
@@ -3078,7 +3060,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-169",
+"id": "kaspa-168",
 "card": "kaspa",
 "name": "דפוס שרותי הגליל",
 "category": "ציוד משרדי",
@@ -3096,7 +3078,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-170",
+"id": "kaspa-169",
 "card": "kaspa",
 "name": "דר' יואל קלדרון",
 "category": "מרפאות שיניים",
@@ -3114,7 +3096,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-171",
+"id": "kaspa-170",
 "card": "kaspa",
 "name": "הודיה בוטיק",
 "category": "הלבשת נשים",
@@ -3132,7 +3114,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-172",
+"id": "kaspa-171",
 "card": "kaspa",
 "name": "הזמן",
 "category": "תכשיטים ושעונים",
@@ -3150,7 +3132,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-173",
+"id": "kaspa-172",
 "card": "kaspa",
 "name": "היימישע קייטרינג",
 "category": "אירועים",
@@ -3168,7 +3150,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-174",
+"id": "kaspa-173",
 "card": "kaspa",
 "name": "המעיין",
 "category": "אביזרי אופנה",
@@ -3186,7 +3168,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-175",
+"id": "kaspa-174",
 "card": "kaspa",
 "name": "המרכז להשתלת שיניים דר עלאא מסאלחה",
 "category": "מרפאות שיניים",
@@ -3204,7 +3186,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-176",
+"id": "kaspa-175",
 "card": "kaspa",
 "name": "המרכז לכלי כסף",
 "category": "תשמישי קדושה וכלי כסף",
@@ -3222,7 +3204,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-177",
+"id": "kaspa-176",
 "card": "kaspa",
 "name": "הנקודה",
 "category": "ציוד משרדי",
@@ -3240,7 +3222,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-178",
+"id": "kaspa-177",
 "card": "kaspa",
 "name": "הסביח של עובדיה",
 "category": "מסעדות",
@@ -3258,7 +3240,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-179",
+"id": "kaspa-178",
 "card": "kaspa",
 "name": "הסוד של האופנה TLV",
 "category": "הלבשת נשים",
@@ -3276,7 +3258,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-180",
+"id": "kaspa-179",
 "card": "kaspa",
 "name": "הרחיצה שלי",
 "category": "רכב ותחבורה",
@@ -3294,7 +3276,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-181",
+"id": "kaspa-180",
 "card": "kaspa",
 "name": "וויש ולכביש",
 "category": "רכב ותחבורה",
@@ -3312,7 +3294,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-182",
+"id": "kaspa-181",
 "card": "kaspa",
 "name": "וילונלי",
 "category": "טקסטיל",
@@ -3330,7 +3312,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-183",
+"id": "kaspa-182",
 "card": "kaspa",
 "name": "וינו קידס",
 "category": "צעצועים ומוצרים לתינוק",
@@ -3348,7 +3330,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-184",
+"id": "kaspa-183",
 "card": "kaspa",
 "name": "חוויה בחוה",
 "category": "אטרקציות",
@@ -3366,7 +3348,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-185",
+"id": "kaspa-184",
 "card": "kaspa",
 "name": "חזות השן",
 "category": "מרפאות שיניים",
@@ -3384,7 +3366,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-186",
+"id": "kaspa-185",
 "card": "kaspa",
 "name": "חשיפה - בי\"ס לצילום",
 "category": "צילום ופיתוח",
@@ -3402,7 +3384,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-187",
+"id": "kaspa-186",
 "card": "kaspa",
 "name": "טופ קאר TOP CAR",
 "category": "רכב ותחבורה",
@@ -3420,7 +3402,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-188",
+"id": "kaspa-187",
 "card": "kaspa",
 "name": "טכנו פ.י.א בצפון",
 "category": "רכב ותחבורה",
@@ -3438,7 +3420,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-189",
+"id": "kaspa-188",
 "card": "kaspa",
 "name": "טמבור הצומת",
 "category": "חמרי בנין וריצוף",
@@ -3456,7 +3438,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-190",
+"id": "kaspa-189",
 "card": "kaspa",
 "name": "טעימים",
 "category": "סופרמרקטים",
@@ -3474,7 +3456,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-191",
+"id": "kaspa-190",
 "card": "kaspa",
 "name": "טק סטייל- המרכז לעיצוב הבית",
 "category": "כלי בית ומתנות",
@@ -3492,7 +3474,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-192",
+"id": "kaspa-191",
 "card": "kaspa",
 "name": "טרנד אביזרי אופנה",
 "category": "אביזרי אופנה",
@@ -3510,7 +3492,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-193",
+"id": "kaspa-192",
 "card": "kaspa",
 "name": "יפעת כהן בדים ואומנות לבית",
 "category": "כלי בית ומתנות",
@@ -3528,7 +3510,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-194",
+"id": "kaspa-193",
 "card": "kaspa",
 "name": "ככר השעבאס",
 "category": "מסעדות",
@@ -3546,7 +3528,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-195",
+"id": "kaspa-194",
 "card": "kaspa",
 "name": "כל בו לרכב שי",
 "category": "רכב ותחבורה",
@@ -3564,7 +3546,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-196",
+"id": "kaspa-195",
 "card": "kaspa",
 "name": "כל בו רוזה",
 "category": "מוצרים לבית ולגן",
@@ -3582,7 +3564,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-197",
+"id": "kaspa-196",
 "card": "kaspa",
 "name": "כל בו שלי",
 "category": "ציוד משרדי",
@@ -3600,7 +3582,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-198",
+"id": "kaspa-197",
 "card": "kaspa",
 "name": "כלי ובורג",
 "category": "מוצרים לבית ולגן",
@@ -3618,7 +3600,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-199",
+"id": "kaspa-198",
 "card": "kaspa",
 "name": "כפר השעשועים",
 "category": "צעצועים ומוצרים לתינוק",
@@ -3636,7 +3618,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-200",
+"id": "kaspa-199",
 "card": "kaspa",
 "name": "כרמל לבית",
 "category": "מוצרים לבית ולגן",
@@ -3654,7 +3636,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-201",
+"id": "kaspa-200",
 "card": "kaspa",
 "name": "ל. פלייר חלפים",
 "category": "רכב ותחבורה",
@@ -3672,7 +3654,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-202",
+"id": "kaspa-201",
 "card": "kaspa",
 "name": "ליאור חשמל ואלקטרוניקה",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -3690,7 +3672,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-203",
+"id": "kaspa-202",
 "card": "kaspa",
 "name": "לינו סנטר Lino center",
 "category": "הלבשת נשים",
@@ -3708,7 +3690,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-204",
+"id": "kaspa-203",
 "card": "kaspa",
 "name": "לשכת הסופר",
 "category": "תשמישי קדושה וכלי כסף",
@@ -3726,7 +3708,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-205",
+"id": "kaspa-204",
 "card": "kaspa",
 "name": "מאפיית משי",
 "category": "קונדיטוריות ומאפה",
@@ -3744,7 +3726,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-206",
+"id": "kaspa-205",
 "card": "kaspa",
 "name": "מדיגודס",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -3762,7 +3744,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-207",
+"id": "kaspa-206",
 "card": "kaspa",
 "name": "מוטי טופ",
 "category": "הלבשה לילדים ונוער",
@@ -3783,7 +3765,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-208",
+"id": "kaspa-207",
 "card": "kaspa",
 "name": "מוטיס",
 "category": "מסעדות",
@@ -3802,7 +3784,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-209",
+"id": "kaspa-208",
 "card": "kaspa",
 "name": "מוסך אחים עובדיה",
 "category": "רכב ותחבורה",
@@ -3820,7 +3802,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-210",
+"id": "kaspa-209",
 "card": "kaspa",
 "name": "מוסך האומן",
 "category": "רכב ותחבורה",
@@ -3838,7 +3820,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-211",
+"id": "kaspa-210",
 "card": "kaspa",
 "name": "מוסך המלטש",
 "category": "רכב ותחבורה",
@@ -3856,7 +3838,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-212",
+"id": "kaspa-211",
 "card": "kaspa",
 "name": "מוסך מתי",
 "category": "רכב ותחבורה",
@@ -3874,7 +3856,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-213",
+"id": "kaspa-212",
 "card": "kaspa",
 "name": "מוסך שאבי",
 "category": "רכב ותחבורה",
@@ -3892,7 +3874,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-214",
+"id": "kaspa-213",
 "card": "kaspa",
 "name": "מוסך שמוליק 2018",
 "category": "רכב ותחבורה",
@@ -3910,7 +3892,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-215",
+"id": "kaspa-214",
 "card": "kaspa",
 "name": "מותגים outlet",
 "category": "הלבשה לכל המשפחה",
@@ -3928,7 +3910,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-216",
+"id": "kaspa-215",
 "card": "kaspa",
 "name": "מינערת המדע",
 "category": "רכב ותחבורה",
@@ -3946,7 +3928,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-217",
+"id": "kaspa-216",
 "card": "kaspa",
 "name": "מכבסת דה קלינרס",
 "category": "מכבסות וניקוי יבש",
@@ -3964,7 +3946,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-218",
+"id": "kaspa-217",
 "card": "kaspa",
 "name": "מכבסת המילניום",
 "category": "מכבסות וניקוי יבש",
@@ -3982,7 +3964,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-219",
+"id": "kaspa-218",
 "card": "kaspa",
 "name": "מכבסת המרכז",
 "category": "מכבסות וניקוי יבש",
@@ -4000,7 +3982,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-220",
+"id": "kaspa-219",
 "card": "kaspa",
 "name": "מכבסת מר כבס",
 "category": "מכבסות וניקוי יבש",
@@ -4018,7 +4000,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-221",
+"id": "kaspa-220",
 "card": "kaspa",
 "name": "מכון הצפון",
 "category": "רכב ותחבורה",
@@ -4036,7 +4018,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-222",
+"id": "kaspa-221",
 "card": "kaspa",
 "name": "מכון תפארת יעקב",
 "category": "תשמישי קדושה וכלי כסף",
@@ -4054,7 +4036,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-223",
+"id": "kaspa-222",
 "card": "kaspa",
 "name": "מלך הבדים",
 "category": "טקסטיל",
@@ -4072,7 +4054,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-224",
+"id": "kaspa-223",
 "card": "kaspa",
 "name": "ממש חלום",
 "category": "כלי בית ומתנות",
@@ -4090,7 +4072,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-225",
+"id": "kaspa-224",
 "card": "kaspa",
 "name": "ממתקי אפי זול",
 "category": "כלי בית ומתנות",
@@ -4108,7 +4090,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-226",
+"id": "kaspa-225",
 "card": "kaspa",
 "name": "מעדני הכיכר",
 "category": "מסעדות",
@@ -4126,7 +4108,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-227",
+"id": "kaspa-226",
 "card": "kaspa",
 "name": "מעשה רוקם",
 "category": "תשמישי קדושה וכלי כסף",
@@ -4146,7 +4128,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-228",
+"id": "kaspa-227",
 "card": "kaspa",
 "name": "מקור הברכה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -4164,7 +4146,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-229",
+"id": "kaspa-228",
 "card": "kaspa",
 "name": "מראות איכות",
 "category": "מוצרים לבית ולגן",
@@ -4182,7 +4164,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-230",
+"id": "kaspa-229",
 "card": "kaspa",
 "name": "מרינה",
 "category": "אביזרי אופנה",
@@ -4200,7 +4182,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-231",
+"id": "kaspa-230",
 "card": "kaspa",
 "name": "מרכז הלבשה",
 "category": "הנעלה",
@@ -4218,7 +4200,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-232",
+"id": "kaspa-231",
 "card": "kaspa",
 "name": "מרכז התיקונים והאורטופדיה",
 "category": "הנעלה",
@@ -4236,7 +4218,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-233",
+"id": "kaspa-232",
 "card": "kaspa",
 "name": "מרכז רפואת שיניים רחביה",
 "category": "מרפאות שיניים",
@@ -4254,7 +4236,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-234",
+"id": "kaspa-233",
 "card": "kaspa",
 "name": "מרפאת שיניים ד\"ר דניאל גבריאלוב",
 "category": "מרפאות שיניים",
@@ -4272,7 +4254,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-235",
+"id": "kaspa-234",
 "card": "kaspa",
 "name": "משה האינדיאני",
 "category": "הלבשת גברים",
@@ -4290,7 +4272,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-236",
+"id": "kaspa-235",
 "card": "kaspa",
 "name": "נוצץ",
 "category": "אביזרי אופנה",
@@ -4308,7 +4290,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-237",
+"id": "kaspa-236",
 "card": "kaspa",
 "name": "נעימות",
 "category": "תשמישי קדושה וכלי כסף",
@@ -4326,7 +4308,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-238",
+"id": "kaspa-237",
 "card": "kaspa",
 "name": "נעלי אודליה",
 "category": "הנעלה",
@@ -4344,7 +4326,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-239",
+"id": "kaspa-238",
 "card": "kaspa",
 "name": "סופר קלין",
 "category": "מכבסות וניקוי יבש",
@@ -4362,7 +4344,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-240",
+"id": "kaspa-239",
 "card": "kaspa",
 "name": "סטודיו רוזליה",
 "category": "מוצרים לבית ולגן",
@@ -4380,7 +4362,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-241",
+"id": "kaspa-240",
 "card": "kaspa",
 "name": "סטילס חנות הצילום שלך",
 "category": "צילום ופיתוח",
@@ -4398,7 +4380,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-242",
+"id": "kaspa-241",
 "card": "kaspa",
 "name": "סיטי גן",
 "category": "צעצועים ומוצרים לתינוק",
@@ -4416,7 +4398,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-243",
+"id": "kaspa-242",
 "card": "kaspa",
 "name": "עולם האישה",
 "category": "הלבשה אישית",
@@ -4434,7 +4416,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-244",
+"id": "kaspa-243",
 "card": "kaspa",
 "name": "עולם המזוודות",
 "category": "אביזרי אופנה",
@@ -4453,7 +4435,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-245",
+"id": "kaspa-244",
 "card": "kaspa",
 "name": "עולם הנקיון",
 "category": "מוצרים לבית ולגן",
@@ -4471,7 +4453,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-246",
+"id": "kaspa-245",
 "card": "kaspa",
 "name": "עלמונת",
 "category": "הלבשה לילדים ונוער",
@@ -4489,7 +4471,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-247",
+"id": "kaspa-246",
 "card": "kaspa",
 "name": "ענת עיצובים",
 "category": "כלי בית ומתנות",
@@ -4507,7 +4489,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-248",
+"id": "kaspa-247",
 "card": "kaspa",
 "name": "עפרה גל",
 "category": "כלי בית ומתנות",
@@ -4525,7 +4507,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-249",
+"id": "kaspa-248",
 "card": "kaspa",
 "name": "ערוץ הבדים",
 "category": "טקסטיל",
@@ -4543,7 +4525,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-250",
+"id": "kaspa-249",
 "card": "kaspa",
 "name": "פוטו 23",
 "category": "צילום ופיתוח",
@@ -4561,7 +4543,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-251",
+"id": "kaspa-250",
 "card": "kaspa",
 "name": "פוטו MIX",
 "category": "צילום ופיתוח",
@@ -4579,7 +4561,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-252",
+"id": "kaspa-251",
 "card": "kaspa",
 "name": "פוטו הדר",
 "category": "צילום ופיתוח",
@@ -4597,7 +4579,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-253",
+"id": "kaspa-252",
 "card": "kaspa",
 "name": "פורצי דרך",
 "category": "כספות דלתות ובטחון",
@@ -4615,7 +4597,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-254",
+"id": "kaspa-253",
 "card": "kaspa",
 "name": "פיצה אלעד",
 "category": "מסעדות",
@@ -4633,7 +4615,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-255",
+"id": "kaspa-254",
 "card": "kaspa",
 "name": "פיצוחי מזרחי",
 "category": "בתי מרקחת ובתי טבע",
@@ -4651,7 +4633,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-256",
+"id": "kaspa-255",
 "card": "kaspa",
 "name": "פיקס אנד קלין",
 "category": "מכבסות וניקוי יבש",
@@ -4669,7 +4651,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-257",
+"id": "kaspa-256",
 "card": "kaspa",
 "name": "פנדה סחר",
 "category": "מוצרים לבית ולגן",
@@ -4687,7 +4669,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-258",
+"id": "kaspa-257",
 "card": "kaspa",
 "name": "פנטזיה",
 "category": "אביזרי אופנה",
@@ -4705,7 +4687,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-259",
+"id": "kaspa-258",
 "card": "kaspa",
 "name": "פנצ'רייה המלטש",
 "category": "רכב ותחבורה",
@@ -4723,7 +4705,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-260",
+"id": "kaspa-259",
 "card": "kaspa",
 "name": "פנצ'ריית סינימול",
 "category": "רכב ותחבורה",
@@ -4741,7 +4723,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-261",
+"id": "kaspa-260",
 "card": "kaspa",
 "name": "פרוטוסט",
 "category": "מסעדות",
@@ -4759,7 +4741,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-262",
+"id": "kaspa-261",
 "card": "kaspa",
 "name": "פרחי RUBAN",
 "category": "מוצרים לבית ולגן",
@@ -4777,7 +4759,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-263",
+"id": "kaspa-262",
 "card": "kaspa",
 "name": "פרחים של ארז",
 "category": "כלי בית ומתנות",
@@ -4795,7 +4777,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-264",
+"id": "kaspa-263",
 "card": "kaspa",
 "name": "פרי האדמה",
 "category": "בתי מרקחת ובתי טבע",
@@ -4813,7 +4795,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-265",
+"id": "kaspa-264",
 "card": "kaspa",
 "name": "פרי השכרת רכב",
 "category": "רכב ותחבורה",
@@ -4838,7 +4820,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-266",
+"id": "kaspa-265",
 "card": "kaspa",
 "name": "פרי לוקו",
 "category": "סופרמרקטים",
@@ -4856,7 +4838,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-267",
+"id": "kaspa-266",
 "card": "kaspa",
 "name": "פרפקט ניקיון",
 "category": "מכבסות וניקוי יבש",
@@ -4874,7 +4856,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-268",
+"id": "kaspa-267",
 "card": "kaspa",
 "name": "פתרונות מתקדמים לרכב SI",
 "category": "רכב ותחבורה",
@@ -4892,7 +4874,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-269",
+"id": "kaspa-268",
 "card": "kaspa",
 "name": "צ'יק צ'ק ג'וק",
 "category": "מוצרים לבית ולגן",
@@ -4910,7 +4892,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-270",
+"id": "kaspa-269",
 "card": "kaspa",
 "name": "צימיגג",
 "category": "רכב ותחבורה",
@@ -4928,7 +4910,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-271",
+"id": "kaspa-270",
 "card": "kaspa",
 "name": "צמיגי רמזי",
 "category": "רכב ותחבורה",
@@ -4946,7 +4928,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-272",
+"id": "kaspa-271",
 "card": "kaspa",
 "name": "קאר פור יו",
 "category": "רכב ותחבורה",
@@ -4964,7 +4946,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-273",
+"id": "kaspa-272",
 "card": "kaspa",
 "name": "קארטק ישראל",
 "category": "רכב ותחבורה",
@@ -4982,7 +4964,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-274",
+"id": "kaspa-273",
 "card": "kaspa",
 "name": "קו האופנה עפולה",
 "category": "הלבשה לכל המשפחה",
@@ -5000,7 +4982,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-275",
+"id": "kaspa-274",
 "card": "kaspa",
 "name": "קונדטוריה LIRAZ SWISA",
 "category": "קונדיטוריות ומאפה",
@@ -5018,7 +5000,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-276",
+"id": "kaspa-275",
 "card": "kaspa",
 "name": "קינג בייבי",
 "category": "צעצועים ומוצרים לתינוק",
@@ -5036,7 +5018,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-277",
+"id": "kaspa-276",
 "card": "kaspa",
 "name": "קרייזי פיצה - בני ברק בד\"צ",
 "category": "מסעדות",
@@ -5054,7 +5036,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-278",
+"id": "kaspa-277",
 "card": "kaspa",
 "name": "קרן זהב",
 "category": "תכשיטים ושעונים",
@@ -5072,7 +5054,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-279",
+"id": "kaspa-278",
 "card": "kaspa",
 "name": "רונית כל בו",
 "category": "צעצועים ומוצרים לתינוק",
@@ -5090,7 +5072,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-280",
+"id": "kaspa-279",
 "card": "kaspa",
 "name": "רות ליין",
 "category": "הלבשת נשים",
@@ -5108,7 +5090,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-281",
+"id": "kaspa-280",
 "card": "kaspa",
 "name": "ריאו בעיר",
 "category": "סופרמרקטים",
@@ -5126,7 +5108,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-282",
+"id": "kaspa-281",
 "card": "kaspa",
 "name": "רינתי לקל",
 "category": "הלבשת נשים",
@@ -5144,7 +5126,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-283",
+"id": "kaspa-282",
 "card": "kaspa",
 "name": "שובל חרוזים",
 "category": "תכשיטים ושעונים",
@@ -5162,7 +5144,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-284",
+"id": "kaspa-283",
 "card": "kaspa",
 "name": "שוברים את הכלים",
 "category": "כלי בית ומתנות",
@@ -5180,7 +5162,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-285",
+"id": "kaspa-284",
 "card": "kaspa",
 "name": "שויתי",
 "category": "תשמישי קדושה וכלי כסף",
@@ -5198,7 +5180,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-286",
+"id": "kaspa-285",
 "card": "kaspa",
 "name": "שטיפת בית האופרה",
 "category": "רכב ותחבורה",
@@ -5216,7 +5198,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-287",
+"id": "kaspa-286",
 "card": "kaspa",
 "name": "שטרן טויס",
 "category": "צעצועים ומוצרים לתינוק",
@@ -5234,7 +5216,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-288",
+"id": "kaspa-287",
 "card": "kaspa",
 "name": "שילובים",
 "category": "צעצועים ומוצרים לתינוק",
@@ -5252,7 +5234,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-289",
+"id": "kaspa-288",
 "card": "kaspa",
 "name": "שיק - החנות של נילי",
 "category": "הלבשת נשים",
@@ -5270,7 +5252,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-290",
+"id": "kaspa-289",
 "card": "kaspa",
 "name": "שלוה",
 "category": "הלבשה אישית",
@@ -5288,7 +5270,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-291",
+"id": "kaspa-290",
 "card": "kaspa",
 "name": "שלי פרחים",
 "category": "מוצרים לבית ולגן",
@@ -5306,7 +5288,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-292",
+"id": "kaspa-291",
 "card": "kaspa",
 "name": "שקוף כלים חד פעמיים",
 "category": "מוצרים לבית ולגן",
@@ -5324,7 +5306,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-293",
+"id": "kaspa-292",
 "card": "kaspa",
 "name": "תכשיטי בן יהודה",
 "category": "תכשיטים ושעונים",
@@ -5342,7 +5324,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-294",
+"id": "kaspa-293",
 "card": "kaspa",
 "name": "תל חי גאלרי",
 "category": "תשמישי קדושה וכלי כסף",
@@ -5360,7 +5342,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-295",
+"id": "kaspa-294",
 "card": "kaspa",
 "name": "א.ב שמואל מכון לבדיקות רכב",
 "category": "רכב ותחבורה",
@@ -5378,7 +5360,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-296",
+"id": "kaspa-295",
 "card": "kaspa",
 "name": "מאפיית המוציא לחם מן הארץ",
 "category": "קונדיטוריות ומאפה",
@@ -5396,7 +5378,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-297",
+"id": "kaspa-296",
 "card": "kaspa",
 "name": "מונוגרף",
 "category": "צילום ופיתוח",
@@ -5414,7 +5396,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-298",
+"id": "kaspa-297",
 "card": "kaspa",
 "name": "מטפחות ליידי מיליון",
 "category": "אביזרי אופנה",
@@ -5432,7 +5414,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-299",
+"id": "kaspa-298",
 "card": "kaspa",
 "name": "נועה קידס & הום",
 "category": "כלי בית ומתנות",
@@ -5451,7 +5433,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-300",
+"id": "kaspa-299",
 "card": "kaspa",
 "name": "נועה קידס & הום - עודפים",
 "category": "הלבשה לילדים ונוער",
@@ -5469,7 +5451,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-301",
+"id": "kaspa-300",
 "card": "kaspa",
 "name": "AKR מחשבים",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -5487,7 +5469,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-302",
+"id": "kaspa-301",
 "card": "kaspa",
 "name": "cesare gold",
 "category": "תכשיטים ושעונים",
@@ -5505,7 +5487,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-303",
+"id": "kaspa-302",
 "card": "kaspa",
 "name": "Gamby",
 "category": "ציוד משרדי",
@@ -5523,7 +5505,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-304",
+"id": "kaspa-303",
 "card": "kaspa",
 "name": "RINA FASHION BOUTIQUE",
 "category": "הלבשת נשים",
@@ -5541,7 +5523,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-305",
+"id": "kaspa-304",
 "card": "kaspa",
 "name": "Twins",
 "category": "צעצועים ומוצרים לתינוק",
@@ -5559,7 +5541,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-306",
+"id": "kaspa-305",
 "card": "kaspa",
 "name": "א.ב.י שיווק טכני",
 "category": "חמרי בנין וריצוף",
@@ -5577,7 +5559,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-307",
+"id": "kaspa-306",
 "card": "kaspa",
 "name": "א.ג נגררים",
 "category": "רכב ותחבורה",
@@ -5595,7 +5577,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-308",
+"id": "kaspa-307",
 "card": "kaspa",
 "name": "אוליטק",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -5613,7 +5595,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-309",
+"id": "kaspa-308",
 "card": "kaspa",
 "name": "אוצר המלך",
 "category": "תשמישי קדושה וכלי כסף",
@@ -5631,7 +5613,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-310",
+"id": "kaspa-309",
 "card": "kaspa",
 "name": "אלקטרו רמי",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -5649,7 +5631,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-311",
+"id": "kaspa-310",
 "card": "kaspa",
 "name": "בדק בית",
 "category": "חמרי בנין וריצוף",
@@ -5668,7 +5650,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-312",
+"id": "kaspa-311",
 "card": "kaspa",
 "name": "ביגוד 6 וכובע",
 "category": "הלבשת נשים",
@@ -5686,7 +5668,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-313",
+"id": "kaspa-312",
 "card": "kaspa",
 "name": "בים-בם",
 "category": "צילום ופיתוח",
@@ -5704,7 +5686,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-314",
+"id": "kaspa-313",
 "card": "kaspa",
 "name": "דפוס כל גרף",
 "category": "ציוד משרדי",
@@ -5722,7 +5704,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-315",
+"id": "kaspa-314",
 "card": "kaspa",
 "name": "דפוס נע ונד",
 "category": "צילום ופיתוח",
@@ -5740,7 +5722,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-316",
+"id": "kaspa-315",
 "card": "kaspa",
 "name": "האומן שרותי חשמל",
 "category": "רכב ותחבורה",
@@ -5758,7 +5740,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-317",
+"id": "kaspa-316",
 "card": "kaspa",
 "name": "המעבדה של ביתר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -5776,7 +5758,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-318",
+"id": "kaspa-317",
 "card": "kaspa",
 "name": "הנשמה היהודית",
 "category": "תשמישי קדושה וכלי כסף",
@@ -5794,7 +5776,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-319",
+"id": "kaspa-318",
 "card": "kaspa",
 "name": "חי שירותי רכב",
 "category": "רכב ותחבורה",
@@ -5812,7 +5794,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-320",
+"id": "kaspa-319",
 "card": "kaspa",
 "name": "טיקט",
 "category": "מכבסות וניקוי יבש",
@@ -5830,7 +5812,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-321",
+"id": "kaspa-320",
 "card": "kaspa",
 "name": "יורו סטאר חומרי בניין",
 "category": "חמרי בנין וריצוף",
@@ -5848,7 +5830,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-322",
+"id": "kaspa-321",
 "card": "kaspa",
 "name": "כל בו ענת",
 "category": "אביזרי אופנה",
@@ -5866,7 +5848,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-323",
+"id": "kaspa-322",
 "card": "kaspa",
 "name": "לוגו תאורה",
 "category": "תאורה",
@@ -5886,7 +5868,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-324",
+"id": "kaspa-323",
 "card": "kaspa",
 "name": "לייקרה",
 "category": "הלבשת נשים",
@@ -5904,7 +5886,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-325",
+"id": "kaspa-324",
 "card": "kaspa",
 "name": "מוסך אור קור",
 "category": "רכב ותחבורה",
@@ -5922,7 +5904,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-326",
+"id": "kaspa-325",
 "card": "kaspa",
 "name": "מוסך גל",
 "category": "רכב ותחבורה",
@@ -5940,7 +5922,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-327",
+"id": "kaspa-326",
 "card": "kaspa",
 "name": "מוסך דן ליאור",
 "category": "רכב ותחבורה",
@@ -5958,7 +5940,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-328",
+"id": "kaspa-327",
 "card": "kaspa",
 "name": "מוסך טופ גת",
 "category": "רכב ותחבורה",
@@ -5976,7 +5958,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-329",
+"id": "kaspa-328",
 "card": "kaspa",
 "name": "מוסך קרן אור",
 "category": "רכב ותחבורה",
@@ -5994,7 +5976,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-330",
+"id": "kaspa-329",
 "card": "kaspa",
 "name": "מילאנו חתנים",
 "category": "הלבשת גברים",
@@ -6012,7 +5994,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-331",
+"id": "kaspa-330",
 "card": "kaspa",
 "name": "מכבסת חן - נתניה",
 "category": "מכבסות וניקוי יבש",
@@ -6030,7 +6012,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-332",
+"id": "kaspa-331",
 "card": "kaspa",
 "name": "מלכות הקודש",
 "category": "תשמישי קדושה וכלי כסף",
@@ -6048,7 +6030,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-333",
+"id": "kaspa-332",
 "card": "kaspa",
 "name": "מקסיגו",
 "category": "הלבשת נשים",
@@ -6066,7 +6048,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-334",
+"id": "kaspa-333",
 "card": "kaspa",
 "name": "נעלי LIKE",
 "category": "הנעלה",
@@ -6084,7 +6066,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-335",
+"id": "kaspa-334",
 "card": "kaspa",
 "name": "סוגה בשושנים",
 "category": "מוצרים לבית ולגן",
@@ -6102,7 +6084,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-336",
+"id": "kaspa-335",
 "card": "kaspa",
 "name": "סילבי עיצוב תכשיטים",
 "category": "תכשיטים ושעונים",
@@ -6120,7 +6102,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-337",
+"id": "kaspa-336",
 "card": "kaspa",
 "name": "עולם הירק",
 "category": "בתי מרקחת ובתי טבע",
@@ -6138,7 +6120,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-338",
+"id": "kaspa-337",
 "card": "kaspa",
 "name": "עזרא ובן פרג' צלמים",
 "category": "צילום ופיתוח",
@@ -6156,7 +6138,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-339",
+"id": "kaspa-338",
 "card": "kaspa",
 "name": "עידן תשמישי קדושה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -6174,7 +6156,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-340",
+"id": "kaspa-339",
 "card": "kaspa",
 "name": "פאות מוטי קסטם",
 "category": "כובעים, כיפות ופאות",
@@ -6192,7 +6174,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-341",
+"id": "kaspa-340",
 "card": "kaspa",
 "name": "פוטו שוש",
 "category": "צילום ופיתוח",
@@ -6210,7 +6192,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-342",
+"id": "kaspa-341",
 "card": "kaspa",
 "name": "פיצה TWENTY FIVE",
 "category": "מסעדות",
@@ -6228,7 +6210,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-343",
+"id": "kaspa-342",
 "card": "kaspa",
 "name": "פנצריית המחר",
 "category": "רכב ותחבורה",
@@ -6246,7 +6228,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-344",
+"id": "kaspa-343",
 "card": "kaspa",
 "name": "פרחי ההגשמה",
 "category": "מוצרים לבית ולגן",
@@ -6264,7 +6246,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-345",
+"id": "kaspa-344",
 "card": "kaspa",
 "name": "פרימיום ליין סלולר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -6282,7 +6264,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-346",
+"id": "kaspa-345",
 "card": "kaspa",
 "name": "רהיטי פורניטור 1992",
 "category": "מטבחים וריהוט",
@@ -6300,7 +6282,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-347",
+"id": "kaspa-346",
 "card": "kaspa",
 "name": "רירי 1960 - פרחים",
 "category": "מוצרים לבית ולגן",
@@ -6318,7 +6300,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-348",
+"id": "kaspa-347",
 "card": "kaspa",
 "name": "שרפשטיין מכונות מזון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -6336,7 +6318,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-349",
+"id": "kaspa-348",
 "card": "kaspa",
 "name": "תבליני הצמח",
 "category": "בתי מרקחת ובתי טבע",
@@ -6354,7 +6336,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-350",
+"id": "kaspa-349",
 "card": "kaspa",
 "name": "תכשיטי שנרך",
 "category": "תכשיטים ושעונים",
@@ -6372,7 +6354,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-351",
+"id": "kaspa-350",
 "card": "kaspa",
 "name": "A.D.M",
 "category": "תכשיטים ושעונים",
@@ -6390,7 +6372,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-352",
+"id": "kaspa-351",
 "card": "kaspa",
 "name": "ALEXANDER",
 "category": "בתי מרקחת ובתי טבע",
@@ -6408,7 +6390,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-353",
+"id": "kaspa-352",
 "card": "kaspa",
 "name": "All Bikes",
 "category": "רכב ותחבורה",
@@ -6426,7 +6408,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-354",
+"id": "kaspa-353",
 "card": "kaspa",
 "name": "ALL ON WHEELS",
 "category": "רכב ותחבורה",
@@ -6444,7 +6426,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-355",
+"id": "kaspa-354",
 "card": "kaspa",
 "name": "AMBERJACK FISH",
 "category": "בתי מרקחת ובתי טבע",
@@ -6462,7 +6444,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-356",
+"id": "kaspa-355",
 "card": "kaspa",
 "name": "ARINEL",
 "category": "כובעים, כיפות ופאות",
@@ -6481,7 +6463,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-357",
+"id": "kaspa-356",
 "card": "kaspa",
 "name": "Baby & Home",
 "category": "צעצועים ומוצרים לתינוק",
@@ -6499,7 +6481,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-358",
+"id": "kaspa-357",
 "card": "kaspa",
 "name": "Baltic Jewelry",
 "category": "תכשיטים ושעונים",
@@ -6518,7 +6500,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-359",
+"id": "kaspa-358",
 "card": "kaspa",
 "name": "Belisima",
 "category": "אופטיקה",
@@ -6536,7 +6518,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-360",
+"id": "kaspa-359",
 "card": "kaspa",
 "name": "BELT SHOP",
 "category": "אביזרי אופנה",
@@ -6554,7 +6536,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-361",
+"id": "kaspa-360",
 "card": "kaspa",
 "name": "BLACK JET",
 "category": "רכב ותחבורה",
@@ -6572,7 +6554,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-362",
+"id": "kaspa-361",
 "card": "kaspa",
 "name": "BOLONGO",
 "category": "הלבשת גברים",
@@ -6590,7 +6572,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-363",
+"id": "kaspa-362",
 "card": "kaspa",
 "name": "Boujee",
 "category": "אביזרי אופנה",
@@ -6608,7 +6590,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-364",
+"id": "kaspa-363",
 "card": "kaspa",
 "name": "CAR WASH - דרך יפו",
 "category": "רכב ותחבורה",
@@ -6626,7 +6608,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-365",
+"id": "kaspa-364",
 "card": "kaspa",
 "name": "clean carpet",
 "category": "מכבסות וניקוי יבש",
@@ -6644,7 +6626,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-366",
+"id": "kaspa-365",
 "card": "kaspa",
 "name": "Coffee flowers shop",
 "category": "מוצרים לבית ולגן",
@@ -6662,7 +6644,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-367",
+"id": "kaspa-366",
 "card": "kaspa",
 "name": "Dreams",
 "category": "טקסטיל",
@@ -6680,7 +6662,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-368",
+"id": "kaspa-367",
 "card": "kaspa",
 "name": "DUNE",
 "category": "הלבשה לכל המשפחה",
@@ -6698,7 +6680,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-369",
+"id": "kaspa-368",
 "card": "kaspa",
 "name": "fix 10 מעבדת סלולר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -6716,7 +6698,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-370",
+"id": "kaspa-369",
 "card": "kaspa",
 "name": "FIXBIKE",
 "category": "רכב ותחבורה",
@@ -6734,7 +6716,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-371",
+"id": "kaspa-370",
 "card": "kaspa",
 "name": "Good Stuff",
 "category": "משקאות וטבק",
@@ -6752,7 +6734,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-372",
+"id": "kaspa-371",
 "card": "kaspa",
 "name": "Happy Man",
 "category": "תכשיטים ושעונים",
@@ -6770,7 +6752,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-373",
+"id": "kaspa-372",
 "card": "kaspa",
 "name": "Hookaharish - הוקריש",
 "category": "משקאות וטבק",
@@ -6788,7 +6770,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-374",
+"id": "kaspa-373",
 "card": "kaspa",
 "name": "Karsenti optic",
 "category": "אופטיקה",
@@ -6806,7 +6788,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-375",
+"id": "kaspa-374",
 "card": "kaspa",
 "name": "LA ROSA",
 "category": "מוצרים לבית ולגן",
@@ -6824,7 +6806,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-376",
+"id": "kaspa-375",
 "card": "kaspa",
 "name": "LAMORIN",
 "category": "הלבשת נשים",
@@ -6843,7 +6825,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-377",
+"id": "kaspa-376",
 "card": "kaspa",
 "name": "LOOKING OPTIC",
 "category": "אופטיקה",
@@ -6861,7 +6843,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-378",
+"id": "kaspa-377",
 "card": "kaspa",
 "name": "MAESTRO",
 "category": "הלבשת גברים",
@@ -6879,7 +6861,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-379",
+"id": "kaspa-378",
 "card": "kaspa",
 "name": "Meat bar",
 "category": "מסעדות",
@@ -6897,7 +6879,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-380",
+"id": "kaspa-379",
 "card": "kaspa",
 "name": "MON BEBE - הכל לתינוק",
 "category": "צעצועים ומוצרים לתינוק",
@@ -6915,7 +6897,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-381",
+"id": "kaspa-380",
 "card": "kaspa",
 "name": "MOTO GARAGE",
 "category": "רכב ותחבורה",
@@ -6933,7 +6915,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-382",
+"id": "kaspa-381",
 "card": "kaspa",
 "name": "moto garage אביזרים",
 "category": "רכב ותחבורה",
@@ -6951,7 +6933,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-383",
+"id": "kaspa-382",
 "card": "kaspa",
 "name": "MY DIGITALS",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -6969,7 +6951,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-384",
+"id": "kaspa-383",
 "card": "kaspa",
 "name": "O.K אופנת",
 "category": "הלבשת גברים",
@@ -6987,7 +6969,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-385",
+"id": "kaspa-384",
 "card": "kaspa",
 "name": "Petite Sweets",
 "category": "כלי בית ומתנות",
@@ -7005,7 +6987,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-386",
+"id": "kaspa-385",
 "card": "kaspa",
 "name": "play games",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -7024,7 +7006,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-387",
+"id": "kaspa-386",
 "card": "kaspa",
 "name": "POP TOYS",
 "category": "צעצועים ומוצרים לתינוק",
@@ -7042,7 +7024,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-388",
+"id": "kaspa-387",
 "card": "kaspa",
 "name": "Queen of flowers",
 "category": "מוצרים לבית ולגן",
@@ -7060,7 +7042,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-389",
+"id": "kaspa-388",
 "card": "kaspa",
 "name": "rudis toast",
 "category": "מעדניות",
@@ -7078,7 +7060,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-390",
+"id": "kaspa-389",
 "card": "kaspa",
 "name": "Sandra pastry shop",
 "category": "קונדיטוריות ומאפה",
@@ -7096,7 +7078,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-391",
+"id": "kaspa-390",
 "card": "kaspa",
 "name": "SIVAN KOHEN",
 "category": "תכשיטים ושעונים",
@@ -7114,7 +7096,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-392",
+"id": "kaspa-391",
 "card": "kaspa",
 "name": "SPEED DIGITAL",
 "category": "צילום ופיתוח",
@@ -7132,7 +7114,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-393",
+"id": "kaspa-392",
 "card": "kaspa",
 "name": "Surprise",
 "category": "כלי בית ומתנות",
@@ -7150,7 +7132,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-394",
+"id": "kaspa-393",
 "card": "kaspa",
 "name": "Tenpo",
 "category": "צעצועים ומוצרים לתינוק",
@@ -7168,7 +7150,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-395",
+"id": "kaspa-394",
 "card": "kaspa",
 "name": "Twin Concept",
 "category": "מטבחים וריהוט",
@@ -7186,7 +7168,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-396",
+"id": "kaspa-395",
 "card": "kaspa",
 "name": "V- BIKE",
 "category": "רכב ותחבורה",
@@ -7204,7 +7186,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-397",
+"id": "kaspa-396",
 "card": "kaspa",
 "name": "Vape pharm",
 "category": "משקאות וטבק",
@@ -7222,7 +7204,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-398",
+"id": "kaspa-397",
 "card": "kaspa",
 "name": "vel bull חנות אופניים",
 "category": "רכב ותחבורה",
@@ -7240,7 +7222,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-399",
+"id": "kaspa-398",
 "card": "kaspa",
 "name": "YAKI - חשמלאי מוסמך",
 "category": "מוצרים לבית ולגן",
@@ -7258,7 +7240,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-400",
+"id": "kaspa-399",
 "card": "kaspa",
 "name": "Zoom4u",
 "category": "צילום ופיתוח",
@@ -7276,7 +7258,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-401",
+"id": "kaspa-400",
 "card": "kaspa",
 "name": "א. לייבמן שרותי רכב",
 "category": "רכב ותחבורה",
@@ -7294,7 +7276,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-402",
+"id": "kaspa-401",
 "card": "kaspa",
 "name": "א. קלימי",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -7312,7 +7294,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-403",
+"id": "kaspa-402",
 "card": "kaspa",
 "name": "א.ד. שרותי רכב",
 "category": "רכב ותחבורה",
@@ -7330,7 +7312,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-404",
+"id": "kaspa-403",
 "card": "kaspa",
 "name": "אבו מערוף חומרי בניין",
 "category": "חמרי בנין וריצוף",
@@ -7348,7 +7330,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-405",
+"id": "kaspa-404",
 "card": "kaspa",
 "name": "אביבית",
 "category": "הלבשת נשים",
@@ -7366,7 +7348,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-406",
+"id": "kaspa-405",
 "card": "kaspa",
 "name": "אדור אופנה וחליפות",
 "category": "הלבשת גברים",
@@ -7387,7 +7369,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-407",
+"id": "kaspa-406",
 "card": "kaspa",
 "name": "אוטו בני ברק",
 "category": "רכב ותחבורה",
@@ -7405,7 +7387,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-408",
+"id": "kaspa-407",
 "card": "kaspa",
 "name": "אולימפיה היכל הספורט פ\"ת",
 "category": "הלבשה לכל המשפחה",
@@ -7423,7 +7405,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-409",
+"id": "kaspa-408",
 "card": "kaspa",
 "name": "אופטיקה אריאל",
 "category": "אופטיקה",
@@ -7441,7 +7423,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-410",
+"id": "kaspa-409",
 "card": "kaspa",
 "name": "אופטיקה גרינשטיין",
 "category": "אופטיקה",
@@ -7459,7 +7441,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-411",
+"id": "kaspa-410",
 "card": "kaspa",
 "name": "אופטיקה דפן",
 "category": "אופטיקה",
@@ -7477,7 +7459,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-412",
+"id": "kaspa-411",
 "card": "kaspa",
 "name": "אופטיקה הזורע",
 "category": "אופטיקה",
@@ -7495,7 +7477,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-413",
+"id": "kaspa-412",
 "card": "kaspa",
 "name": "אופטיקה טלמור",
 "category": "אופטיקה",
@@ -7513,7 +7495,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-414",
+"id": "kaspa-413",
 "card": "kaspa",
 "name": "אופטיקה ליליאן",
 "category": "אופטיקה",
@@ -7531,7 +7513,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-415",
+"id": "kaspa-414",
 "card": "kaspa",
 "name": "אופנת יצחק ויצמן",
 "category": "הלבשת גברים",
@@ -7549,7 +7531,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-416",
+"id": "kaspa-415",
 "card": "kaspa",
 "name": "אור אל צורפות ושענות",
 "category": "תכשיטים ושעונים",
@@ -7567,7 +7549,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-417",
+"id": "kaspa-416",
 "card": "kaspa",
 "name": "אור וצבע",
 "category": "כלי בית ומתנות",
@@ -7585,7 +7567,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-418",
+"id": "kaspa-417",
 "card": "kaspa",
 "name": "אור לכל חשמל ותאורה",
 "category": "תאורה",
@@ -7603,7 +7585,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-419",
+"id": "kaspa-418",
 "card": "kaspa",
 "name": "אור עיניים",
 "category": "אופטיקה",
@@ -7621,7 +7603,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-420",
+"id": "kaspa-419",
 "card": "kaspa",
 "name": "אחים חלול",
 "category": "חמרי בנין וריצוף",
@@ -7639,7 +7621,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-421",
+"id": "kaspa-420",
 "card": "kaspa",
 "name": "אחים פרץ - עבודות זכוכית",
 "category": "מוצרים לבית ולגן",
@@ -7657,7 +7639,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-422",
+"id": "kaspa-421",
 "card": "kaspa",
 "name": "אטליז אבוחצירה",
 "category": "מעדניות",
@@ -7675,7 +7657,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-423",
+"id": "kaspa-422",
 "card": "kaspa",
 "name": "אילן שירותי רכב",
 "category": "רכב ותחבורה",
@@ -7693,7 +7675,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-424",
+"id": "kaspa-423",
 "card": "kaspa",
 "name": "איריס מתנות",
 "category": "כלי בית ומתנות",
@@ -7711,7 +7693,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-425",
+"id": "kaspa-424",
 "card": "kaspa",
 "name": "אלומות בית טבע",
 "category": "בתי מרקחת ובתי טבע",
@@ -7729,7 +7711,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-426",
+"id": "kaspa-425",
 "card": "kaspa",
 "name": "אליה קייקס",
 "category": "קונדיטוריות ומאפה",
@@ -7747,7 +7729,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-427",
+"id": "kaspa-426",
 "card": "kaspa",
 "name": "אלירן מוטורס",
 "category": "רכב ותחבורה",
@@ -7765,7 +7747,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-428",
+"id": "kaspa-427",
 "card": "kaspa",
 "name": "אלמור - הכל למים צלולים",
 "category": "מוצרים לבית ולגן",
@@ -7783,7 +7765,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-429",
+"id": "kaspa-428",
 "card": "kaspa",
 "name": "אלסאמא - קרמיקה",
 "category": "חמרי בנין וריצוף",
@@ -7801,7 +7783,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-430",
+"id": "kaspa-429",
 "card": "kaspa",
 "name": "אלעל חלפים לרכב",
 "category": "רכב ותחבורה",
@@ -7820,7 +7802,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-431",
+"id": "kaspa-430",
 "card": "kaspa",
 "name": "אלפרד צילום והדפסה",
 "category": "צילום ופיתוח",
@@ -7838,7 +7820,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-432",
+"id": "kaspa-431",
 "card": "kaspa",
 "name": "אמונתך",
 "category": "תשמישי קדושה וכלי כסף",
@@ -7856,7 +7838,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-433",
+"id": "kaspa-432",
 "card": "kaspa",
 "name": "אמנון ינאי",
 "category": "רכב ותחבורה",
@@ -7874,7 +7856,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-434",
+"id": "kaspa-433",
 "card": "kaspa",
 "name": "אסור מרכז האופניים",
 "category": "רכב ותחבורה",
@@ -7892,7 +7874,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-435",
+"id": "kaspa-434",
 "card": "kaspa",
 "name": "אפריון",
 "category": "מוצרים לבית ולגן",
@@ -7910,7 +7892,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-436",
+"id": "kaspa-435",
 "card": "kaspa",
 "name": "אצל אבי בחצר",
 "category": "מסעדות",
@@ -7928,7 +7910,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-437",
+"id": "kaspa-436",
 "card": "kaspa",
 "name": "אקסוס",
 "category": "הלבשת גברים",
@@ -7946,7 +7928,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-438",
+"id": "kaspa-437",
 "card": "kaspa",
 "name": "אריאל בשר פרימיום",
 "category": "מעדניות",
@@ -7965,7 +7947,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-439",
+"id": "kaspa-438",
 "card": "kaspa",
 "name": "ארץ לוז",
 "category": "בתי מרקחת ובתי טבע",
@@ -7983,7 +7965,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-440",
+"id": "kaspa-439",
 "card": "kaspa",
 "name": "בגדי ברק פינאן",
 "category": "הלבשת גברים",
@@ -8001,7 +7983,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-441",
+"id": "kaspa-440",
 "card": "kaspa",
 "name": "בוטיק התבלינים",
 "category": "בתי מרקחת ובתי טבע",
@@ -8019,7 +8001,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-442",
+"id": "kaspa-441",
 "card": "kaspa",
 "name": "בולי בלון",
 "category": "כלי בית ומתנות",
@@ -8037,7 +8019,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-443",
+"id": "kaspa-442",
 "card": "kaspa",
 "name": "בון בון - עולם הממתקים שלי",
 "category": "כלי בית ומתנות",
@@ -8055,7 +8037,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-444",
+"id": "kaspa-443",
 "card": "kaspa",
 "name": "בטחון נתניה",
 "category": "כספות דלתות ובטחון",
@@ -8073,7 +8055,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-445",
+"id": "kaspa-444",
 "card": "kaspa",
 "name": "ביג בן שעונים",
 "category": "תכשיטים ושעונים",
@@ -8091,7 +8073,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-446",
+"id": "kaspa-445",
 "card": "kaspa",
 "name": "ביז'ו עיצוב תכשיטים",
 "category": "תכשיטים ושעונים",
@@ -8109,7 +8091,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-447",
+"id": "kaspa-446",
 "card": "kaspa",
 "name": "בייקרי בארי",
 "category": "מסעדות",
@@ -8127,7 +8109,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-448",
+"id": "kaspa-447",
 "card": "kaspa",
 "name": "בית הטבון",
 "category": "קונדיטוריות ומאפה",
@@ -8145,7 +8127,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-449",
+"id": "kaspa-448",
 "card": "kaspa",
 "name": "בית היצירה",
 "category": "יצירות",
@@ -8163,7 +8145,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-450",
+"id": "kaspa-449",
 "card": "kaspa",
 "name": "בית המזרונים פולירון",
 "category": "מטבחים וריהוט",
@@ -8181,7 +8163,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-451",
+"id": "kaspa-450",
 "card": "kaspa",
 "name": "בית מרקחת כרמיאל",
 "category": "בתי מרקחת ובתי טבע",
@@ -8199,7 +8181,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-452",
+"id": "kaspa-451",
 "card": "kaspa",
 "name": "בית מרקחת רפא-אל",
 "category": "בתי מרקחת ובתי טבע",
@@ -8217,7 +8199,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-453",
+"id": "kaspa-452",
 "card": "kaspa",
 "name": "בלוני עלמה",
 "category": "כלי בית ומתנות",
@@ -8235,7 +8217,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-454",
+"id": "kaspa-453",
 "card": "kaspa",
 "name": "בלייזר",
 "category": "הלבשת גברים",
@@ -8253,7 +8235,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-455",
+"id": "kaspa-454",
 "card": "kaspa",
 "name": "בסד כלים חד פעמיים",
 "category": "מוצרים לבית ולגן",
@@ -8271,7 +8253,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-456",
+"id": "kaspa-455",
 "card": "kaspa",
 "name": "בסט סטייל",
 "category": "הנעלה",
@@ -8289,7 +8271,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-457",
+"id": "kaspa-456",
 "card": "kaspa",
 "name": "בעין טובה",
 "category": "אופטיקה",
@@ -8307,7 +8289,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-458",
+"id": "kaspa-457",
 "card": "kaspa",
 "name": "בתאל פיצוחים ותבלינים",
 "category": "בתי מרקחת ובתי טבע",
@@ -8325,7 +8307,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-459",
+"id": "kaspa-458",
 "card": "kaspa",
 "name": "גאיה משחקי חשיבה",
 "category": "צעצועים ומוצרים לתינוק",
@@ -8343,7 +8325,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-460",
+"id": "kaspa-459",
 "card": "kaspa",
 "name": "גוגו בייק",
 "category": "רכב ותחבורה",
@@ -8361,7 +8343,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-461",
+"id": "kaspa-460",
 "card": "kaspa",
 "name": "גוד אופטיק",
 "category": "אופטיקה",
@@ -8379,7 +8361,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-462",
+"id": "kaspa-461",
 "card": "kaspa",
 "name": "גולד אופטיקל",
 "category": "אופטיקה",
@@ -8397,7 +8379,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-463",
+"id": "kaspa-462",
 "card": "kaspa",
 "name": "גל הבריאות",
 "category": "בתי מרקחת ובתי טבע",
@@ -8415,7 +8397,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-464",
+"id": "kaspa-463",
 "card": "kaspa",
 "name": "גלגלי המושבה",
 "category": "רכב ותחבורה",
@@ -8433,7 +8415,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-465",
+"id": "kaspa-464",
 "card": "kaspa",
 "name": "גן המושבה",
 "category": "מוצרים לבית ולגן",
@@ -8451,7 +8433,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-466",
+"id": "kaspa-465",
 "card": "kaspa",
 "name": "גת עקיבא",
 "category": "בתי מרקחת ובתי טבע",
@@ -8469,7 +8451,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-467",
+"id": "kaspa-466",
 "card": "kaspa",
 "name": "דהן רהיטים",
 "category": "מטבחים וריהוט",
@@ -8487,7 +8469,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-468",
+"id": "kaspa-467",
 "card": "kaspa",
 "name": "דולצ'ה",
 "category": "הלבשה לילדים ונוער",
@@ -8505,7 +8487,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-469",
+"id": "kaspa-468",
 "card": "kaspa",
 "name": "דלתות בראבו",
 "category": "כספות דלתות ובטחון",
@@ -8523,7 +8505,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-470",
+"id": "kaspa-469",
 "card": "kaspa",
 "name": "דני וגלית אפיה בריאה",
 "category": "קונדיטוריות ומאפה",
@@ -8541,7 +8523,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-471",
+"id": "kaspa-470",
 "card": "kaspa",
 "name": "דף רם",
 "category": "ציוד משרדי",
@@ -8559,7 +8541,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-472",
+"id": "kaspa-471",
 "card": "kaspa",
 "name": "דפוס אופקים אור בתנועה",
 "category": "ציוד משרדי",
@@ -8577,7 +8559,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-473",
+"id": "kaspa-472",
 "card": "kaspa",
 "name": "דפוס אריה",
 "category": "ציוד משרדי",
@@ -8595,7 +8577,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-474",
+"id": "kaspa-473",
 "card": "kaspa",
 "name": "דפוס בזק",
 "category": "ציוד משרדי",
@@ -8613,7 +8595,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-475",
+"id": "kaspa-474",
 "card": "kaspa",
 "name": "דפוס מטאור",
 "category": "ציוד משרדי",
@@ -8631,7 +8613,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-476",
+"id": "kaspa-475",
 "card": "kaspa",
 "name": "דפוס עמל",
 "category": "ציוד משרדי",
@@ -8649,7 +8631,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-477",
+"id": "kaspa-476",
 "card": "kaspa",
 "name": "דפוס שטרן",
 "category": "ציוד משרדי",
@@ -8667,7 +8649,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-478",
+"id": "kaspa-477",
 "card": "kaspa",
 "name": "דרג אופנועים",
 "category": "רכב ותחבורה",
@@ -8685,7 +8667,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-479",
+"id": "kaspa-478",
 "card": "kaspa",
 "name": "דריה בגדי עבודה",
 "category": "הלבשה לכל המשפחה",
@@ -8703,7 +8685,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-480",
+"id": "kaspa-479",
 "card": "kaspa",
 "name": "דרימס - מציעים לך חלומות",
 "category": "טקסטיל",
@@ -8721,7 +8703,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-481",
+"id": "kaspa-480",
 "card": "kaspa",
 "name": "דרכי אבות",
 "category": "תשמישי קדושה וכלי כסף",
@@ -8739,7 +8721,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-482",
+"id": "kaspa-481",
 "card": "kaspa",
 "name": "האומן",
 "category": "מסעדות",
@@ -8757,7 +8739,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-483",
+"id": "kaspa-482",
 "card": "kaspa",
 "name": "הוצאה לאור דרכי אבות",
 "category": "תשמישי קדושה וכלי כסף",
@@ -8775,7 +8757,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-484",
+"id": "kaspa-483",
 "card": "kaspa",
 "name": "החנות של בטי",
 "category": "הלבשת נשים",
@@ -8793,7 +8775,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-485",
+"id": "kaspa-484",
 "card": "kaspa",
 "name": "המותג עוזרות בית",
 "category": "מוצרים לבית ולגן",
@@ -8811,7 +8793,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-486",
+"id": "kaspa-485",
 "card": "kaspa",
 "name": "המכבסה - חיפה",
 "category": "מכבסות וניקוי יבש",
@@ -8829,7 +8811,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-487",
+"id": "kaspa-486",
 "card": "kaspa",
 "name": "הממלכה של יואל",
 "category": "בתי מרקחת ובתי טבע",
@@ -8847,7 +8829,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-488",
+"id": "kaspa-487",
 "card": "kaspa",
 "name": "המרכז להפצת היהדות",
 "category": "תשמישי קדושה וכלי כסף",
@@ -8865,7 +8847,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-489",
+"id": "kaspa-488",
 "card": "kaspa",
 "name": "המרכז לחלפים שריקי",
 "category": "רכב ותחבורה",
@@ -8883,7 +8865,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-490",
+"id": "kaspa-489",
 "card": "kaspa",
 "name": "המרכז לרפואת השן",
 "category": "מרפאות שיניים",
@@ -8901,7 +8883,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-491",
+"id": "kaspa-490",
 "card": "kaspa",
 "name": "המתוקים של ספיר",
 "category": "כלי בית ומתנות",
@@ -8919,7 +8901,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-492",
+"id": "kaspa-491",
 "card": "kaspa",
 "name": "הסנדביץ של שלומי",
 "category": "בתי מרקחת ובתי טבע",
@@ -8937,7 +8919,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-493",
+"id": "kaspa-492",
 "card": "kaspa",
 "name": "הערינג'ס",
 "category": "מעדניות",
@@ -8955,7 +8937,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-494",
+"id": "kaspa-493",
 "card": "kaspa",
 "name": "הפרח",
 "category": "כלי בית ומתנות",
@@ -8973,7 +8955,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-495",
+"id": "kaspa-494",
 "card": "kaspa",
 "name": "הר הצעצועים",
 "category": "צעצועים ומוצרים לתינוק",
@@ -8991,7 +8973,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-496",
+"id": "kaspa-495",
 "card": "kaspa",
 "name": "השטיפה של נפתלי",
 "category": "רכב ותחבורה",
@@ -9009,7 +8991,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-497",
+"id": "kaspa-496",
 "card": "kaspa",
 "name": "והילדים לבושים Glory",
 "category": "הלבשה לילדים ונוער",
@@ -9028,7 +9010,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-498",
+"id": "kaspa-497",
 "card": "kaspa",
 "name": "וולקן",
 "category": "תכשיטים ושעונים",
@@ -9046,7 +9028,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-499",
+"id": "kaspa-498",
 "card": "kaspa",
 "name": "וי .אס .קאר",
 "category": "רכב ותחבורה",
@@ -9064,7 +9046,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-500",
+"id": "kaspa-499",
 "card": "kaspa",
 "name": "וידאו סיטי",
 "category": "צילום ופיתוח",
@@ -9082,7 +9064,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-501",
+"id": "kaspa-500",
 "card": "kaspa",
 "name": "וינטאג סטופ",
 "category": "כלי בית ומתנות",
@@ -9100,7 +9082,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-502",
+"id": "kaspa-501",
 "card": "kaspa",
 "name": "ויקטור רדיאטורים ואגזוזים",
 "category": "רכב ותחבורה",
@@ -9118,7 +9100,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-503",
+"id": "kaspa-502",
 "card": "kaspa",
 "name": "זאב הכל למנעול",
 "category": "כספות דלתות ובטחון",
@@ -9136,7 +9118,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-504",
+"id": "kaspa-503",
 "card": "kaspa",
 "name": "זוית מתנות",
 "category": "כלי בית ומתנות",
@@ -9154,7 +9136,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-505",
+"id": "kaspa-504",
 "card": "kaspa",
 "name": "זול פעמי - מודיעין עלית",
 "category": "כלי בית ומתנות",
@@ -9172,7 +9154,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-506",
+"id": "kaspa-505",
 "card": "kaspa",
 "name": "זעפרן",
 "category": "בתי מרקחת ובתי טבע",
@@ -9190,7 +9172,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-507",
+"id": "kaspa-506",
 "card": "kaspa",
 "name": "חומוס אליהו",
 "category": "מסעדות",
@@ -9208,7 +9190,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-508",
+"id": "kaspa-507",
 "card": "kaspa",
 "name": "חומי",
 "category": "הלבשת נשים",
@@ -9226,7 +9208,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-509",
+"id": "kaspa-508",
 "card": "kaspa",
 "name": "חומרי ניקיון ר. גלבר",
 "category": "כלי בית ומתנות",
@@ -9244,7 +9226,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-510",
+"id": "kaspa-509",
 "card": "kaspa",
 "name": "חיפושית מתנות",
 "category": "כלי בית ומתנות",
@@ -9262,7 +9244,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-511",
+"id": "kaspa-510",
 "card": "kaspa",
 "name": "חנות פרחים אוקסנה",
 "category": "מוצרים לבית ולגן",
@@ -9280,7 +9262,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-512",
+"id": "kaspa-511",
 "card": "kaspa",
 "name": "חני וינשטוק - פאות",
 "category": "כובעים, כיפות ופאות",
@@ -9298,7 +9280,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-513",
+"id": "kaspa-512",
 "card": "kaspa",
 "name": "חניון ניו יורק",
 "category": "רכב ותחבורה",
@@ -9316,7 +9298,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-514",
+"id": "kaspa-513",
 "card": "kaspa",
 "name": "טווין ארט TWIN ART",
 "category": "צילום ופיתוח",
@@ -9334,7 +9316,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-515",
+"id": "kaspa-514",
 "card": "kaspa",
 "name": "טופ מודל קידס",
 "category": "הלבשה לילדים ונוער",
@@ -9352,7 +9334,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-516",
+"id": "kaspa-515",
 "card": "kaspa",
 "name": "טיב אופטיק",
 "category": "אופטיקה",
@@ -9370,7 +9352,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-517",
+"id": "kaspa-516",
 "card": "kaspa",
 "name": "טכנו כל",
 "category": "חמרי בנין וריצוף",
@@ -9388,7 +9370,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-518",
+"id": "kaspa-517",
 "card": "kaspa",
 "name": "טל jewelrys",
 "category": "אביזרי אופנה",
@@ -9406,7 +9388,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-519",
+"id": "kaspa-518",
 "card": "kaspa",
 "name": "טליסה",
 "category": "כלי בית ומתנות",
@@ -9424,7 +9406,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-520",
+"id": "kaspa-519",
 "card": "kaspa",
 "name": "טלית ורקמה נאה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -9442,7 +9424,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-521",
+"id": "kaspa-520",
 "card": "kaspa",
 "name": "טפטיס",
 "category": "חמרי בנין וריצוף",
@@ -9460,7 +9442,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-522",
+"id": "kaspa-521",
 "card": "kaspa",
 "name": "יהודה יהודה",
 "category": "חמרי בנין וריצוף",
@@ -9478,7 +9460,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-523",
+"id": "kaspa-522",
 "card": "kaspa",
 "name": "יודאיקה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -9496,7 +9478,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-524",
+"id": "kaspa-523",
 "card": "kaspa",
 "name": "יודאיקה המרכז לבית יהודי",
 "category": "תשמישי קדושה וכלי כסף",
@@ -9514,7 +9496,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-525",
+"id": "kaspa-524",
 "card": "kaspa",
 "name": "יוטיק טלפון כשר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -9533,7 +9515,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-526",
+"id": "kaspa-525",
 "card": "kaspa",
 "name": "יוסל'ה",
 "category": "מסעדות",
@@ -9551,7 +9533,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-527",
+"id": "kaspa-526",
 "card": "kaspa",
 "name": "ילדים",
 "category": "הלבשה לילדים ונוער",
@@ -9569,7 +9551,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-528",
+"id": "kaspa-527",
 "card": "kaspa",
 "name": "ילדים משחקים",
 "category": "צעצועים ומוצרים לתינוק",
@@ -9587,7 +9569,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-529",
+"id": "kaspa-528",
 "card": "kaspa",
 "name": "יש חגיגה - נתניה",
 "category": "מוצרים לבית ולגן",
@@ -9605,7 +9587,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-530",
+"id": "kaspa-529",
 "card": "kaspa",
 "name": "כל אופן",
 "category": "רכב ותחבורה",
@@ -9623,7 +9605,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-531",
+"id": "kaspa-530",
 "card": "kaspa",
 "name": "כל בו אופיר",
 "category": "צעצועים ומוצרים לתינוק",
@@ -9641,7 +9623,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-532",
+"id": "kaspa-531",
 "card": "kaspa",
 "name": "כל בו אילן זול",
 "category": "בתי מרקחת ובתי טבע",
@@ -9659,7 +9641,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-533",
+"id": "kaspa-532",
 "card": "kaspa",
 "name": "כל גלגל",
 "category": "רכב ותחבורה",
@@ -9677,7 +9659,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-534",
+"id": "kaspa-533",
 "card": "kaspa",
 "name": "כלבו טק",
 "category": "כלי בית ומתנות",
@@ -9695,7 +9677,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-535",
+"id": "kaspa-534",
 "card": "kaspa",
 "name": "כלביקו",
 "category": "ציוד משרדי",
@@ -9713,7 +9695,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-536",
+"id": "kaspa-535",
 "card": "kaspa",
 "name": "כלים נאים",
 "category": "כלי בית ומתנות",
@@ -9731,7 +9713,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-537",
+"id": "kaspa-536",
 "card": "kaspa",
 "name": "כלנית",
 "category": "טקסטיל",
@@ -9749,7 +9731,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-538",
+"id": "kaspa-537",
 "card": "kaspa",
 "name": "לה מולאן דורה",
 "category": "קונדיטוריות ומאפה",
@@ -9768,7 +9750,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-539",
+"id": "kaspa-538",
 "card": "kaspa",
 "name": "לה פטיט La Petite",
 "category": "קונדיטוריות ומאפה",
@@ -9786,7 +9768,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-540",
+"id": "kaspa-539",
 "card": "kaspa",
 "name": "לחם תושיה",
 "category": "קונדיטוריות ומאפה",
@@ -9804,7 +9786,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-541",
+"id": "kaspa-540",
 "card": "kaspa",
 "name": "ליאון מלך הטמבור",
 "category": "חמרי בנין וריצוף",
@@ -9822,7 +9804,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-542",
+"id": "kaspa-541",
 "card": "kaspa",
 "name": "ליאם צמיגים ופרונט",
 "category": "רכב ותחבורה",
@@ -9840,7 +9822,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-543",
+"id": "kaspa-542",
 "card": "kaspa",
 "name": "ליאת ולדמן סטודיו לצורפות",
 "category": "תכשיטים ושעונים",
@@ -9858,7 +9840,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-544",
+"id": "kaspa-543",
 "card": "kaspa",
 "name": "ליידי D",
 "category": "תכשיטים ושעונים",
@@ -9876,7 +9858,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-545",
+"id": "kaspa-544",
 "card": "kaspa",
 "name": "לייזר פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -9894,7 +9876,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-546",
+"id": "kaspa-545",
 "card": "kaspa",
 "name": "לינדה- חנות המתנות שלי",
 "category": "אביזרי אופנה",
@@ -9912,7 +9894,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-547",
+"id": "kaspa-546",
 "card": "kaspa",
 "name": "ליצ'י",
 "category": "סופרמרקטים",
@@ -9930,7 +9912,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-548",
+"id": "kaspa-547",
 "card": "kaspa",
 "name": "מ.מאור מרכז הרכב",
 "category": "רכב ותחבורה",
@@ -9948,7 +9930,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-549",
+"id": "kaspa-548",
 "card": "kaspa",
 "name": "מאיה חן עיצובים",
 "category": "הלבשת נשים",
@@ -9966,7 +9948,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-550",
+"id": "kaspa-549",
 "card": "kaspa",
 "name": "מאפיית ברכת משה",
 "category": "קונדיטוריות ומאפה",
@@ -9984,7 +9966,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-551",
+"id": "kaspa-550",
 "card": "kaspa",
 "name": "מאפיית טעמי גאורגיה",
 "category": "קונדיטוריות ומאפה",
@@ -10002,7 +9984,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-552",
+"id": "kaspa-551",
 "card": "kaspa",
 "name": "מאפיית מן הארץ בני ברק",
 "category": "קונדיטוריות ומאפה",
@@ -10020,7 +10002,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-553",
+"id": "kaspa-552",
 "card": "kaspa",
 "name": "מגי ליין",
 "category": "הלבשת נשים",
@@ -10038,7 +10020,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-554",
+"id": "kaspa-553",
 "card": "kaspa",
 "name": "מהבולה",
 "category": "כלי בית ומתנות",
@@ -10056,7 +10038,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-555",
+"id": "kaspa-554",
 "card": "kaspa",
 "name": "מוסך אוטו רן",
 "category": "רכב ותחבורה",
@@ -10074,7 +10056,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-556",
+"id": "kaspa-555",
 "card": "kaspa",
 "name": "מוסך איטליה",
 "category": "רכב ותחבורה",
@@ -10092,7 +10074,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-557",
+"id": "kaspa-556",
 "card": "kaspa",
 "name": "מוסך אלי את יוני",
 "category": "רכב ותחבורה",
@@ -10110,7 +10092,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-558",
+"id": "kaspa-557",
 "card": "kaspa",
 "name": "מוסך גלגלים",
 "category": "רכב ותחבורה",
@@ -10128,7 +10110,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-559",
+"id": "kaspa-558",
 "card": "kaspa",
 "name": "מוסך הזוהר",
 "category": "רכב ותחבורה",
@@ -10146,7 +10128,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-560",
+"id": "kaspa-559",
 "card": "kaspa",
 "name": "מוסך החיל",
 "category": "רכב ותחבורה",
@@ -10164,7 +10146,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-561",
+"id": "kaspa-560",
 "card": "kaspa",
 "name": "מוסך המגדל",
 "category": "רכב ותחבורה",
@@ -10182,7 +10164,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-562",
+"id": "kaspa-561",
 "card": "kaspa",
 "name": "מוסך העיר",
 "category": "רכב ותחבורה",
@@ -10200,7 +10182,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-563",
+"id": "kaspa-562",
 "card": "kaspa",
 "name": "מוסך השלום",
 "category": "רכב ותחבורה",
@@ -10218,7 +10200,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-564",
+"id": "kaspa-563",
 "card": "kaspa",
 "name": "מוסך מוטור ספורט",
 "category": "רכב ותחבורה",
@@ -10236,7 +10218,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-565",
+"id": "kaspa-564",
 "card": "kaspa",
 "name": "מוסך נאמן בני ברק",
 "category": "רכב ותחבורה",
@@ -10254,7 +10236,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-566",
+"id": "kaspa-565",
 "card": "kaspa",
 "name": "מוסך פחחות המומחים",
 "category": "רכב ותחבורה",
@@ -10272,7 +10254,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-567",
+"id": "kaspa-566",
 "card": "kaspa",
 "name": "מוסך רכב המאה",
 "category": "רכב ותחבורה",
@@ -10290,7 +10272,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-568",
+"id": "kaspa-567",
 "card": "kaspa",
 "name": "מוסך שולי את האני",
 "category": "רכב ותחבורה",
@@ -10308,7 +10290,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-569",
+"id": "kaspa-568",
 "card": "kaspa",
 "name": "מוסכי סעדון",
 "category": "רכב ותחבורה",
@@ -10326,7 +10308,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-570",
+"id": "kaspa-569",
 "card": "kaspa",
 "name": "מותגים Fashion 3",
 "category": "הלבשה לכל המשפחה",
@@ -10344,7 +10326,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-571",
+"id": "kaspa-570",
 "card": "kaspa",
 "name": "מחסני פעמי",
 "category": "כלי בית ומתנות",
@@ -10362,7 +10344,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-572",
+"id": "kaspa-571",
 "card": "kaspa",
 "name": "מטבחי זהב",
 "category": "מטבחים וריהוט",
@@ -10380,7 +10362,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-573",
+"id": "kaspa-572",
 "card": "kaspa",
 "name": "מיקוד 91",
 "category": "צילום ופיתוח",
@@ -10398,7 +10380,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-574",
+"id": "kaspa-573",
 "card": "kaspa",
 "name": "מיריל אילת",
 "category": "תכשיטים ושעונים",
@@ -10416,7 +10398,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-575",
+"id": "kaspa-574",
 "card": "kaspa",
 "name": "מכבסת אדם קרפט",
 "category": "מכבסות וניקוי יבש",
@@ -10434,7 +10416,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-576",
+"id": "kaspa-575",
 "card": "kaspa",
 "name": "מכבסת אדמר",
 "category": "מכבסות וניקוי יבש",
@@ -10452,7 +10434,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-577",
+"id": "kaspa-576",
 "card": "kaspa",
 "name": "מכבסת השרון נתניה",
 "category": "מכבסות וניקוי יבש",
@@ -10470,7 +10452,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-578",
+"id": "kaspa-577",
 "card": "kaspa",
 "name": "מכון הסתם - אות הקודש",
 "category": "תשמישי קדושה וכלי כסף",
@@ -10488,7 +10470,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-579",
+"id": "kaspa-578",
 "card": "kaspa",
 "name": "מלך הנרגילות",
 "category": "משקאות וטבק",
@@ -10506,7 +10488,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-580",
+"id": "kaspa-579",
 "card": "kaspa",
 "name": "מלך השקל",
 "category": "כלי בית ומתנות",
@@ -10524,7 +10506,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-581",
+"id": "kaspa-580",
 "card": "kaspa",
 "name": "מלכת השדה",
 "category": "בתי מרקחת ובתי טבע",
@@ -10542,7 +10524,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-582",
+"id": "kaspa-581",
 "card": "kaspa",
 "name": "ממלכת הסטוק",
 "category": "מוצרים לבית ולגן",
@@ -10560,7 +10542,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-583",
+"id": "kaspa-582",
 "card": "kaspa",
 "name": "ממלכת הפיצוח",
 "category": "בתי מרקחת ובתי טבע",
@@ -10578,7 +10560,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-584",
+"id": "kaspa-583",
 "card": "kaspa",
 "name": "מנהרת השמשונים",
 "category": "רכב ותחבורה",
@@ -10596,7 +10578,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-585",
+"id": "kaspa-584",
 "card": "kaspa",
 "name": "מעדניית סימונה",
 "category": "מעדניות",
@@ -10614,7 +10596,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-586",
+"id": "kaspa-585",
 "card": "kaspa",
 "name": "מעדניית שם טוב",
 "category": "מעדניות",
@@ -10632,7 +10614,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-587",
+"id": "kaspa-586",
 "card": "kaspa",
 "name": "מרין חומרי בניין",
 "category": "מוצרים לבית ולגן",
@@ -10650,7 +10632,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-588",
+"id": "kaspa-587",
 "card": "kaspa",
 "name": "מרכז שירות בדיע יוסף",
 "category": "רכב ותחבורה",
@@ -10668,7 +10650,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-589",
+"id": "kaspa-588",
 "card": "kaspa",
 "name": "מרכז שירות בראל יוסף",
 "category": "רכב ותחבורה",
@@ -10686,7 +10668,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-590",
+"id": "kaspa-589",
 "card": "kaspa",
 "name": "מרפאת שיניים - ביו דנט",
 "category": "מרפאות שיניים",
@@ -10704,7 +10686,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-591",
+"id": "kaspa-590",
 "card": "kaspa",
 "name": "משחקים בנועם",
 "category": "צעצועים ומוצרים לתינוק",
@@ -10722,7 +10704,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-592",
+"id": "kaspa-591",
 "card": "kaspa",
 "name": "משי מאפים",
 "category": "קונדיטוריות ומאפה",
@@ -10740,7 +10722,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-593",
+"id": "kaspa-592",
 "card": "kaspa",
 "name": "משקפיקס",
 "category": "אופטיקה",
@@ -10758,7 +10740,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-594",
+"id": "kaspa-593",
 "card": "kaspa",
 "name": "משתלת כפר עידוד",
 "category": "מוצרים לבית ולגן",
@@ -10776,7 +10758,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-595",
+"id": "kaspa-594",
 "card": "kaspa",
 "name": "מתנות יודאיקה mapiyon",
 "category": "כלי בית ומתנות",
@@ -10794,7 +10776,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-596",
+"id": "kaspa-595",
 "card": "kaspa",
 "name": "נובה פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -10812,7 +10794,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-597",
+"id": "kaspa-596",
 "card": "kaspa",
 "name": "נח - כלבו אופניים",
 "category": "רכב ותחבורה",
@@ -10830,7 +10812,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-598",
+"id": "kaspa-597",
 "card": "kaspa",
 "name": "נטלי בן שימול - גלריה לבית",
 "category": "מטבחים וריהוט",
@@ -10848,7 +10830,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-599",
+"id": "kaspa-598",
 "card": "kaspa",
 "name": "נעלי Lidan",
 "category": "הנעלה",
@@ -10866,7 +10848,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-600",
+"id": "kaspa-599",
 "card": "kaspa",
 "name": "נעלי איציק",
 "category": "הנעלה",
@@ -10884,7 +10866,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-601",
+"id": "kaspa-600",
 "card": "kaspa",
 "name": "נעלי דנדי",
 "category": "הנעלה",
@@ -10902,7 +10884,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-602",
+"id": "kaspa-601",
 "card": "kaspa",
 "name": "נעלי סגול נטלי",
 "category": "הנעלה",
@@ -10920,7 +10902,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-603",
+"id": "kaspa-602",
 "card": "kaspa",
 "name": "נעלי עילית",
 "category": "הנעלה",
@@ -10938,7 +10920,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-604",
+"id": "kaspa-603",
 "card": "kaspa",
 "name": "ס.י.ב אופטיק",
 "category": "אופטיקה",
@@ -10956,7 +10938,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-605",
+"id": "kaspa-604",
 "card": "kaspa",
 "name": "סופר פרונט",
 "category": "רכב ותחבורה",
@@ -10974,7 +10956,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-606",
+"id": "kaspa-605",
 "card": "kaspa",
 "name": "סושי טוקיו",
 "category": "מסעדות",
@@ -10992,7 +10974,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-607",
+"id": "kaspa-606",
 "card": "kaspa",
 "name": "סחלב - מתנות בניחוח קסום",
 "category": "כלי בית ומתנות",
@@ -11010,7 +10992,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-608",
+"id": "kaspa-607",
 "card": "kaspa",
 "name": "סיגרים של לוניה",
 "category": "משקאות וטבק",
@@ -11028,7 +11010,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-609",
+"id": "kaspa-608",
 "card": "kaspa",
 "name": "סלון ספיר",
 "category": "הלבשה אישית",
@@ -11046,7 +11028,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-610",
+"id": "kaspa-609",
 "card": "kaspa",
 "name": "סמי בורקס",
 "category": "קונדיטוריות ומאפה",
@@ -11064,7 +11046,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-611",
+"id": "kaspa-610",
 "card": "kaspa",
 "name": "סנה שיווק ומסחר פורצלן איטלקי",
 "category": "חמרי בנין וריצוף",
@@ -11082,7 +11064,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-612",
+"id": "kaspa-611",
 "card": "kaspa",
 "name": "ספורט חזן",
 "category": "הלבשה לכל המשפחה",
@@ -11100,7 +11082,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-613",
+"id": "kaspa-612",
 "card": "kaspa",
 "name": "ספיר דגים",
 "category": "בתי מרקחת ובתי טבע",
@@ -11119,7 +11101,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-614",
+"id": "kaspa-613",
 "card": "kaspa",
 "name": "סתיו תכשיטים",
 "category": "תכשיטים ושעונים",
@@ -11137,7 +11119,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-615",
+"id": "kaspa-614",
 "card": "kaspa",
 "name": "עדיאל",
 "category": "כובעים, כיפות ופאות",
@@ -11156,7 +11138,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-616",
+"id": "kaspa-615",
 "card": "kaspa",
 "name": "עולם הגלידה חריש",
 "category": "בתי מרקחת ובתי טבע",
@@ -11174,7 +11156,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-617",
+"id": "kaspa-616",
 "card": "kaspa",
 "name": "עידו מערכות",
 "category": "רכב ותחבורה",
@@ -11192,7 +11174,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-618",
+"id": "kaspa-617",
 "card": "kaspa",
 "name": "פוטו איכות",
 "category": "צילום ופיתוח",
@@ -11210,7 +11192,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-619",
+"id": "kaspa-618",
 "card": "kaspa",
 "name": "פוטו גיפט",
 "category": "כלי בית ומתנות",
@@ -11228,7 +11210,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-620",
+"id": "kaspa-619",
 "card": "kaspa",
 "name": "פופסי",
 "category": "כלי בית ומתנות",
@@ -11247,7 +11229,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-621",
+"id": "kaspa-620",
 "card": "kaspa",
 "name": "פח סטייל",
 "category": "רכב ותחבורה",
@@ -11265,7 +11247,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-622",
+"id": "kaspa-621",
 "card": "kaspa",
 "name": "פינקולדה",
 "category": "מסעדות",
@@ -11283,7 +11265,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-623",
+"id": "kaspa-622",
 "card": "kaspa",
 "name": "פינת המסגרת",
 "category": "כלי בית ומתנות",
@@ -11301,7 +11283,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-624",
+"id": "kaspa-623",
 "card": "kaspa",
 "name": "פיצה אליה",
 "category": "מסעדות",
@@ -11319,7 +11301,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-625",
+"id": "kaspa-624",
 "card": "kaspa",
 "name": "פיצה אש",
 "category": "מסעדות",
@@ -11337,7 +11319,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-626",
+"id": "kaspa-625",
 "card": "kaspa",
 "name": "פיצה בארי",
 "category": "מסעדות",
@@ -11355,7 +11337,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-627",
+"id": "kaspa-626",
 "card": "kaspa",
 "name": "פיצה דומינו בני ברק",
 "category": "מסעדות",
@@ -11373,7 +11355,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-628",
+"id": "kaspa-627",
 "card": "kaspa",
 "name": "פיצה האט - בני ברק",
 "category": "מסעדות",
@@ -11391,7 +11373,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-629",
+"id": "kaspa-628",
 "card": "kaspa",
 "name": "פיצה שמש",
 "category": "מסעדות",
@@ -11409,7 +11391,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-630",
+"id": "kaspa-629",
 "card": "kaspa",
 "name": "פירות השדה",
 "category": "בתי מרקחת ובתי טבע",
@@ -11427,7 +11409,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-631",
+"id": "kaspa-630",
 "card": "kaspa",
 "name": "פלאפל רבי עקיבא - גריל בשרים",
 "category": "מסעדות",
@@ -11445,7 +11427,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-632",
+"id": "kaspa-631",
 "card": "kaspa",
 "name": "פלאפלק'ה",
 "category": "מסעדות",
@@ -11463,7 +11445,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-633",
+"id": "kaspa-632",
 "card": "kaspa",
 "name": "פלסטלינה",
 "category": "צעצועים ומוצרים לתינוק",
@@ -11481,7 +11463,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-634",
+"id": "kaspa-633",
 "card": "kaspa",
 "name": "פנימה",
 "category": "הלבשת נשים",
@@ -11499,7 +11481,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-635",
+"id": "kaspa-634",
 "card": "kaspa",
 "name": "פעמית B",
 "category": "כלי בית ומתנות",
@@ -11517,7 +11499,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-636",
+"id": "kaspa-635",
 "card": "kaspa",
 "name": "פפראצי מותגים",
 "category": "הלבשת גברים",
@@ -11535,7 +11517,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-637",
+"id": "kaspa-636",
 "card": "kaspa",
 "name": "פרח מתוק",
 "category": "מוצרים לבית ולגן",
@@ -11553,7 +11535,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-638",
+"id": "kaspa-637",
 "card": "kaspa",
 "name": "פרחי אור",
 "category": "מוצרים לבית ולגן",
@@ -11571,7 +11553,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-639",
+"id": "kaspa-638",
 "card": "kaspa",
 "name": "פרחי אתי",
 "category": "מוצרים לבית ולגן",
@@ -11589,7 +11571,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-640",
+"id": "kaspa-639",
 "card": "kaspa",
 "name": "פרחי גליתה",
 "category": "מוצרים לבית ולגן",
@@ -11607,7 +11589,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-641",
+"id": "kaspa-640",
 "card": "kaspa",
 "name": "פרחי יצחק ומרים",
 "category": "מוצרים לבית ולגן",
@@ -11625,7 +11607,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-642",
+"id": "kaspa-641",
 "card": "kaspa",
 "name": "פרחי לב הגליל",
 "category": "מוצרים לבית ולגן",
@@ -11643,7 +11625,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-643",
+"id": "kaspa-642",
 "card": "kaspa",
 "name": "פרחי פילוסופיה",
 "category": "מוצרים לבית ולגן",
@@ -11661,7 +11643,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-644",
+"id": "kaspa-643",
 "card": "kaspa",
 "name": "פרחי רותם",
 "category": "מוצרים לבית ולגן",
@@ -11679,7 +11661,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-645",
+"id": "kaspa-644",
 "card": "kaspa",
 "name": "פרחים קצת אחרת",
 "category": "כלי בית ומתנות",
@@ -11697,7 +11679,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-646",
+"id": "kaspa-645",
 "card": "kaspa",
 "name": "פריתוש",
 "category": "בתי מרקחת ובתי טבע",
@@ -11715,7 +11697,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-647",
+"id": "kaspa-646",
 "card": "kaspa",
 "name": "פרסטיג'",
 "category": "מכבסות וניקוי יבש",
@@ -11733,7 +11715,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-648",
+"id": "kaspa-647",
 "card": "kaspa",
 "name": "פרפרים - הלבשה אישית",
 "category": "הלבשה אישית",
@@ -11751,7 +11733,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-649",
+"id": "kaspa-648",
 "card": "kaspa",
 "name": "פרץ פחחות וצבע",
 "category": "רכב ותחבורה",
@@ -11769,7 +11751,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-650",
+"id": "kaspa-649",
 "card": "kaspa",
 "name": "צורה וצבע",
 "category": "יצירות",
@@ -11787,7 +11769,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-651",
+"id": "kaspa-650",
 "card": "kaspa",
 "name": "צמיגי צמרת נתניה",
 "category": "רכב ותחבורה",
@@ -11805,7 +11787,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-652",
+"id": "kaspa-651",
 "card": "kaspa",
 "name": "קובי סנטר",
 "category": "כלי בית ומתנות",
@@ -11823,7 +11805,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-653",
+"id": "kaspa-652",
 "card": "kaspa",
 "name": "קולור פרינט",
 "category": "ציוד משרדי",
@@ -11841,7 +11823,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-654",
+"id": "kaspa-653",
 "card": "kaspa",
 "name": "קולמוס הסופר",
 "category": "תשמישי קדושה וכלי כסף",
@@ -11859,7 +11841,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-655",
+"id": "kaspa-654",
 "card": "kaspa",
 "name": "קונדטוריה חב\"ד 770",
 "category": "קונדיטוריות ומאפה",
@@ -11877,7 +11859,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-656",
+"id": "kaspa-655",
 "card": "kaspa",
 "name": "קונדיטוריה צמרת",
 "category": "קונדיטוריות ומאפה",
@@ -11895,7 +11877,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-657",
+"id": "kaspa-656",
 "card": "kaspa",
 "name": "קונפטיקה",
 "category": "כלי בית ומתנות",
@@ -11913,7 +11895,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-658",
+"id": "kaspa-657",
 "card": "kaspa",
 "name": "קייטרינג מטעמים בלבן",
 "category": "מסעדות",
@@ -11931,7 +11913,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-659",
+"id": "kaspa-658",
 "card": "kaspa",
 "name": "קליית השלושה",
 "category": "בתי מרקחת ובתי טבע",
@@ -11949,7 +11931,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-660",
+"id": "kaspa-659",
 "card": "kaspa",
 "name": "קלין טאצ'",
 "category": "מוצרים לבית ולגן",
@@ -11967,7 +11949,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-661",
+"id": "kaspa-660",
 "card": "kaspa",
 "name": "קליניק אקספרס",
 "category": "רכב ותחבורה",
@@ -11985,7 +11967,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-662",
+"id": "kaspa-661",
 "card": "kaspa",
 "name": "קסם דיגיטל",
 "category": "צילום ופיתוח",
@@ -12003,7 +11985,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-663",
+"id": "kaspa-662",
 "card": "kaspa",
 "name": "רהיטי כס מלכות",
 "category": "מטבחים וריהוט",
@@ -12021,7 +12003,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-664",
+"id": "kaspa-663",
 "card": "kaspa",
 "name": "רהיטי סלהב",
 "category": "מטבחים וריהוט",
@@ -12038,7 +12020,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-665",
+"id": "kaspa-664",
 "card": "kaspa",
 "name": "רויאל רוז",
 "category": "הלבשה אישית",
@@ -12056,7 +12038,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-666",
+"id": "kaspa-665",
 "card": "kaspa",
 "name": "רחלה",
 "category": "הלבשת נשים",
@@ -12074,7 +12056,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-667",
+"id": "kaspa-666",
 "card": "kaspa",
 "name": "רטרו וינטיז",
 "category": "כלי בית ומתנות",
@@ -12092,7 +12074,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-668",
+"id": "kaspa-667",
 "card": "kaspa",
 "name": "רינטון אולפני צילום דיגיטליים",
 "category": "צילום ופיתוח",
@@ -12110,7 +12092,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-669",
+"id": "kaspa-668",
 "card": "kaspa",
 "name": "רכב נוצץ",
 "category": "רכב ותחבורה",
@@ -12128,7 +12110,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-670",
+"id": "kaspa-669",
 "card": "kaspa",
 "name": "רמזור צעצועים Ramzor toys",
 "category": "צעצועים ומוצרים לתינוק",
@@ -12146,7 +12128,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-671",
+"id": "kaspa-670",
 "card": "kaspa",
 "name": "רמיקס עיצוב הבית",
 "category": "מוצרים לבית ולגן",
@@ -12164,7 +12146,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-672",
+"id": "kaspa-671",
 "card": "kaspa",
 "name": "רקמת מאיה",
 "category": "טקסטיל",
@@ -12182,7 +12164,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-673",
+"id": "kaspa-672",
 "card": "kaspa",
 "name": "רשת - כלים ועיצובים",
 "category": "כלי בית ומתנות",
@@ -12200,7 +12182,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-674",
+"id": "kaspa-673",
 "card": "kaspa",
 "name": "רשת זירוקס לאמבטיה ומיטבח",
 "category": "מוצרים לבית ולגן",
@@ -12218,7 +12200,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-675",
+"id": "kaspa-674",
 "card": "kaspa",
 "name": "ש.ש. דיאגנוסטיקה",
 "category": "רכב ותחבורה",
@@ -12236,7 +12218,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-676",
+"id": "kaspa-675",
 "card": "kaspa",
 "name": "שובל של פרחים",
 "category": "מוצרים לבית ולגן",
@@ -12254,7 +12236,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-677",
+"id": "kaspa-676",
 "card": "kaspa",
 "name": "שובל תיקים וארנקים",
 "category": "אביזרי אופנה",
@@ -12272,7 +12254,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-678",
+"id": "kaspa-677",
 "card": "kaspa",
 "name": "שוק הצעצועים",
 "category": "צעצועים ומוצרים לתינוק",
@@ -12290,7 +12272,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-679",
+"id": "kaspa-678",
 "card": "kaspa",
 "name": "שוק פירות יבשים ופיצוחים",
 "category": "בתי מרקחת ובתי טבע",
@@ -12308,7 +12290,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-680",
+"id": "kaspa-679",
 "card": "kaspa",
 "name": "שושה ממלכת הנרגילות",
 "category": "משקאות וטבק",
@@ -12326,7 +12308,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-681",
+"id": "kaspa-680",
 "card": "kaspa",
 "name": "שיבולת",
 "category": "קונדיטוריות ומאפה",
@@ -12344,7 +12326,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-682",
+"id": "kaspa-681",
 "card": "kaspa",
 "name": "שירן תקשורת",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -12362,7 +12344,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-683",
+"id": "kaspa-682",
 "card": "kaspa",
 "name": "שיש האומנות",
 "category": "מטבחים וריהוט",
@@ -12380,7 +12362,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-684",
+"id": "kaspa-683",
 "card": "kaspa",
 "name": "שלוח מפעלי הנצחה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -12398,7 +12380,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-685",
+"id": "kaspa-684",
 "card": "kaspa",
 "name": "שרון חשמל תאורה",
 "category": "תאורה",
@@ -12416,7 +12398,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-686",
+"id": "kaspa-685",
 "card": "kaspa",
 "name": "שש - צ 2011",
 "category": "רכב ותחבורה",
@@ -12434,7 +12416,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-687",
+"id": "kaspa-686",
 "card": "kaspa",
 "name": "תחרה",
 "category": "טקסטיל",
@@ -12452,7 +12434,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-688",
+"id": "kaspa-687",
 "card": "kaspa",
 "name": "תכשיטי YH",
 "category": "תכשיטים ושעונים",
@@ -12470,7 +12452,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-689",
+"id": "kaspa-688",
 "card": "kaspa",
 "name": "תכשיטי ויקטוריה",
 "category": "תכשיטים ושעונים",
@@ -12488,7 +12470,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-690",
+"id": "kaspa-689",
 "card": "kaspa",
 "name": "תכשיטי נמי",
 "category": "תכשיטים ושעונים",
@@ -12506,7 +12488,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-691",
+"id": "kaspa-690",
 "card": "kaspa",
 "name": "תכשיטי שלום",
 "category": "תכשיטים ושעונים",
@@ -12524,7 +12506,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-692",
+"id": "kaspa-691",
 "card": "kaspa",
 "name": "תפור עלי",
 "category": "כלי בית ומתנות",
@@ -12542,7 +12524,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-693",
+"id": "kaspa-692",
 "card": "kaspa",
 "name": "תפר רץ",
 "category": "מכבסות וניקוי יבש",
@@ -12561,7 +12543,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-694",
+"id": "kaspa-693",
 "card": "kaspa",
 "name": "Big emporio",
 "category": "הלבשה לכל המשפחה",
@@ -12579,7 +12561,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-695",
+"id": "kaspa-694",
 "card": "kaspa",
 "name": "BIKERS",
 "category": "רכב ותחבורה",
@@ -12597,7 +12579,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-696",
+"id": "kaspa-695",
 "card": "kaspa",
 "name": "BINGO",
 "category": "הלבשת נשים",
@@ -12615,7 +12597,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-697",
+"id": "kaspa-696",
 "card": "kaspa",
 "name": "COUNTRY השכרת רכב",
 "category": "רכב ותחבורה",
@@ -12633,7 +12615,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-698",
+"id": "kaspa-697",
 "card": "kaspa",
 "name": "Dream Light",
 "category": "תאורה",
@@ -12651,7 +12633,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-699",
+"id": "kaspa-698",
 "card": "kaspa",
 "name": "Eitan phone",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -12669,7 +12651,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-700",
+"id": "kaspa-699",
 "card": "kaspa",
 "name": "Fly Foot",
 "category": "הנעלה",
@@ -12692,7 +12674,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-701",
+"id": "kaspa-700",
 "card": "kaspa",
 "name": "Gift - Presentation",
 "category": "כלי בית ומתנות",
@@ -12710,7 +12692,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-702",
+"id": "kaspa-701",
 "card": "kaspa",
 "name": "Isawe tec",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -12728,7 +12710,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-703",
+"id": "kaspa-702",
 "card": "kaspa",
 "name": "KEISAR ריהוט משרדי ארגונומי",
 "category": "מטבחים וריהוט",
@@ -12746,7 +12728,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-704",
+"id": "kaspa-703",
 "card": "kaspa",
 "name": "Koko Toys",
 "category": "צעצועים ומוצרים לתינוק",
@@ -12764,7 +12746,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-705",
+"id": "kaspa-704",
 "card": "kaspa",
 "name": "NACHSHON",
 "category": "מטבחים וריהוט",
@@ -12782,7 +12764,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-706",
+"id": "kaspa-705",
 "card": "kaspa",
 "name": "NEGISA",
 "category": "מסעדות",
@@ -12800,7 +12782,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-707",
+"id": "kaspa-706",
 "card": "kaspa",
 "name": "SOLO",
 "category": "רכב ותחבורה",
@@ -12818,7 +12800,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-708",
+"id": "kaspa-707",
 "card": "kaspa",
 "name": "Vibe",
 "category": "סופרמרקטים",
@@ -12836,7 +12818,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-709",
+"id": "kaspa-708",
 "card": "kaspa",
 "name": "א.א תקשורת",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -12854,7 +12836,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-710",
+"id": "kaspa-709",
 "card": "kaspa",
 "name": "אופטיקה משקפיים",
 "category": "אופטיקה",
@@ -12872,7 +12854,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-711",
+"id": "kaspa-710",
 "card": "kaspa",
 "name": "אופנת ג'נטלמן",
 "category": "הלבשת גברים",
@@ -12890,7 +12872,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-712",
+"id": "kaspa-711",
 "card": "kaspa",
 "name": "אוריפון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -12908,7 +12890,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-713",
+"id": "kaspa-712",
 "card": "kaspa",
 "name": "איש ת\"ם המרכז לסת\"ם ויהדות",
 "category": "תשמישי קדושה וכלי כסף",
@@ -12926,7 +12908,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-714",
+"id": "kaspa-713",
 "card": "kaspa",
 "name": "אלי אור",
 "category": "מוצרים לבית ולגן",
@@ -12944,7 +12926,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-715",
+"id": "kaspa-714",
 "card": "kaspa",
 "name": "באגט יאמי יאמי",
 "category": "מסעדות",
@@ -12962,7 +12944,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-716",
+"id": "kaspa-715",
 "card": "kaspa",
 "name": "בית הדפוס",
 "category": "ציוד משרדי",
@@ -12980,7 +12962,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-717",
+"id": "kaspa-716",
 "card": "kaspa",
 "name": "ביתי ומשרדי",
 "category": "ציוד משרדי",
@@ -12998,7 +12980,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-718",
+"id": "kaspa-717",
 "card": "kaspa",
 "name": "ג'ולרוז",
 "category": "תכשיטים ושעונים",
@@ -13016,7 +12998,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-719",
+"id": "kaspa-718",
 "card": "kaspa",
 "name": "גביש אלקטרוניקה",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13034,7 +13016,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-720",
+"id": "kaspa-719",
 "card": "kaspa",
 "name": "גדנסקי לבית",
 "category": "חמרי בנין וריצוף",
@@ -13052,7 +13034,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-721",
+"id": "kaspa-720",
 "card": "kaspa",
 "name": "גלנטריה רוזי",
 "category": "הלבשת נשים",
@@ -13070,7 +13052,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-722",
+"id": "kaspa-721",
 "card": "kaspa",
 "name": "דודי פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13088,7 +13070,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-723",
+"id": "kaspa-722",
 "card": "kaspa",
 "name": "דפגד",
 "category": "ציוד משרדי",
@@ -13106,7 +13088,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-724",
+"id": "kaspa-723",
 "card": "kaspa",
 "name": "דקו",
 "category": "מוצרים לבית ולגן",
@@ -13124,7 +13106,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-725",
+"id": "kaspa-724",
 "card": "kaspa",
 "name": "הלויים",
 "category": "תשמישי קדושה וכלי כסף",
@@ -13143,7 +13125,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-726",
+"id": "kaspa-725",
 "card": "kaspa",
 "name": "המזוזה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -13161,7 +13143,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-727",
+"id": "kaspa-726",
 "card": "kaspa",
 "name": "השולחן הנוצץ",
 "category": "כלי בית ומתנות",
@@ -13179,7 +13161,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-728",
+"id": "kaspa-727",
 "card": "kaspa",
 "name": "וורלדשופ מצלמות נסתרות",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13197,7 +13179,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-729",
+"id": "kaspa-728",
 "card": "kaspa",
 "name": "וילונות דקו",
 "category": "טקסטיל",
@@ -13215,7 +13197,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-730",
+"id": "kaspa-729",
 "card": "kaspa",
 "name": "ולריה השחזות",
 "category": "כלי בית ומתנות",
@@ -13233,7 +13215,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-731",
+"id": "kaspa-730",
 "card": "kaspa",
 "name": "זמרת הארץ",
 "category": "בתי מרקחת ובתי טבע",
@@ -13251,7 +13233,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-732",
+"id": "kaspa-731",
 "card": "kaspa",
 "name": "זר זהב",
 "category": "צילום ופיתוח",
@@ -13269,7 +13251,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-733",
+"id": "kaspa-732",
 "card": "kaspa",
 "name": "חבקוק ביתר",
 "category": "צעצועים ומוצרים לתינוק",
@@ -13287,7 +13269,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-734",
+"id": "kaspa-733",
 "card": "kaspa",
 "name": "חד פעמי שופ",
 "category": "מוצרים לבית ולגן",
@@ -13305,7 +13287,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-735",
+"id": "kaspa-734",
 "card": "kaspa",
 "name": "חלמונית",
 "category": "בתי מרקחת ובתי טבע",
@@ -13323,7 +13305,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-736",
+"id": "kaspa-735",
 "card": "kaspa",
 "name": "חשמל לבית",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13341,7 +13323,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-737",
+"id": "kaspa-736",
 "card": "kaspa",
 "name": "טוב לי טבע",
 "category": "בתי מרקחת ובתי טבע",
@@ -13359,7 +13341,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-738",
+"id": "kaspa-737",
 "card": "kaspa",
 "name": "טורבו אביזרים ומפתחות",
 "category": "רכב ותחבורה",
@@ -13377,7 +13359,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-739",
+"id": "kaspa-738",
 "card": "kaspa",
 "name": "טמבור היובל",
 "category": "חמרי בנין וריצוף",
@@ -13395,7 +13377,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-740",
+"id": "kaspa-739",
 "card": "kaspa",
 "name": "יין בעיר-בני ברק (כשר)",
 "category": "משקאות וטבק",
@@ -13413,7 +13395,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-741",
+"id": "kaspa-740",
 "card": "kaspa",
 "name": "כובעי פוקס",
 "category": "כובעים כיפות ופאות",
@@ -13433,7 +13415,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-742",
+"id": "kaspa-741",
 "card": "kaspa",
 "name": "כל בו שמואל",
 "category": "מוצרים לבית ולגן",
@@ -13451,7 +13433,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-743",
+"id": "kaspa-742",
 "card": "kaspa",
 "name": "לגן ולטף",
 "category": "ציוד משרדי",
@@ -13469,7 +13451,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-744",
+"id": "kaspa-743",
 "card": "kaspa",
 "name": "לי ולו",
 "category": "הלבשה לילדים ונוער",
@@ -13488,7 +13470,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-745",
+"id": "kaspa-744",
 "card": "kaspa",
 "name": "לצאת מהכלים",
 "category": "כלי בית ומתנות",
@@ -13506,7 +13488,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-746",
+"id": "kaspa-745",
 "card": "kaspa",
 "name": "מ.א. עבודות מתכת",
 "category": "מוצרים לבית ולגן",
@@ -13524,7 +13506,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-747",
+"id": "kaspa-746",
 "card": "kaspa",
 "name": "מ.ג.ע תקשורת",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13542,7 +13524,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-748",
+"id": "kaspa-747",
 "card": "kaspa",
 "name": "מג'יק פרינט",
 "category": "ציוד משרדי",
@@ -13560,7 +13542,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-749",
+"id": "kaspa-748",
 "card": "kaspa",
 "name": "מוסך גז חיש",
 "category": "רכב ותחבורה",
@@ -13578,7 +13560,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-750",
+"id": "kaspa-749",
 "card": "kaspa",
 "name": "מוסך סובארו פ\"ת",
 "category": "רכב ותחבורה",
@@ -13596,7 +13578,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-751",
+"id": "kaspa-750",
 "card": "kaspa",
 "name": "מיוחד פעמי ירושלים",
 "category": "כלי בית ומתנות",
@@ -13614,7 +13596,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-752",
+"id": "kaspa-751",
 "card": "kaspa",
 "name": "מיטב הקפואים",
 "category": "מעדניות",
@@ -13632,7 +13614,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-753",
+"id": "kaspa-752",
 "card": "kaspa",
 "name": "מירי לרנר- פאה שזו את",
 "category": "כובעים, כיפות ופאות",
@@ -13650,7 +13632,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-754",
+"id": "kaspa-753",
 "card": "kaspa",
 "name": "מכולת ראובן",
 "category": "סופרמרקטים",
@@ -13668,7 +13650,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-755",
+"id": "kaspa-754",
 "card": "kaspa",
 "name": "ממלכת השקל",
 "category": "יצירות",
@@ -13686,7 +13668,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-756",
+"id": "kaspa-755",
 "card": "kaspa",
 "name": "מסיבת ממתקים",
 "category": "סופרמרקטים",
@@ -13704,7 +13686,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-757",
+"id": "kaspa-756",
 "card": "kaspa",
 "name": "מסך מוגן",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13722,7 +13704,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-758",
+"id": "kaspa-757",
 "card": "kaspa",
 "name": "מעבדות פרונט ירושלים",
 "category": "רכב ותחבורה",
@@ -13740,7 +13722,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-759",
+"id": "kaspa-758",
 "card": "kaspa",
 "name": "מרכז האינסטלציה",
 "category": "חמרי בנין וריצוף",
@@ -13758,7 +13740,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-760",
+"id": "kaspa-759",
 "card": "kaspa",
 "name": "מרכז הסת\"ם",
 "category": "תשמישי קדושה וכלי כסף",
@@ -13776,7 +13758,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-761",
+"id": "kaspa-760",
 "card": "kaspa",
 "name": "משולמי שמואל",
 "category": "מוצרים לבית ולגן",
@@ -13794,7 +13776,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-762",
+"id": "kaspa-761",
 "card": "kaspa",
 "name": "נווה התבלין",
 "category": "בתי מרקחת ובתי טבע",
@@ -13812,7 +13794,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-763",
+"id": "kaspa-762",
 "card": "kaspa",
 "name": "נזר הקודש",
 "category": "תשמישי קדושה וכלי כסף",
@@ -13831,7 +13813,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-764",
+"id": "kaspa-763",
 "card": "kaspa",
 "name": "נעלי אחוזה",
 "category": "הנעלה",
@@ -13849,7 +13831,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-765",
+"id": "kaspa-764",
 "card": "kaspa",
 "name": "נעלי גלית",
 "category": "הנעלה",
@@ -13867,7 +13849,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-766",
+"id": "kaspa-765",
 "card": "kaspa",
 "name": "נעלי די.וי",
 "category": "הנעלה",
@@ -13885,7 +13867,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-767",
+"id": "kaspa-766",
 "card": "kaspa",
 "name": "נצנץ",
 "category": "תכשיטים ושעונים",
@@ -13903,7 +13885,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-768",
+"id": "kaspa-767",
 "card": "kaspa",
 "name": "נשים",
 "category": "הלבשת נשים",
@@ -13921,7 +13903,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-769",
+"id": "kaspa-768",
 "card": "kaspa",
 "name": "סביח פרישמן",
 "category": "מסעדות",
@@ -13939,7 +13921,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-770",
+"id": "kaspa-769",
 "card": "kaspa",
 "name": "סגנון וצליל תקשורת",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13957,7 +13939,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-771",
+"id": "kaspa-770",
 "card": "kaspa",
 "name": "סמארט פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13975,7 +13957,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-772",
+"id": "kaspa-771",
 "card": "kaspa",
 "name": "עוז טל",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -13993,7 +13975,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-773",
+"id": "kaspa-772",
 "card": "kaspa",
 "name": "עולם המנעולים",
 "category": "כספות דלתות ובטחון",
@@ -14011,7 +13993,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-774",
+"id": "kaspa-773",
 "card": "kaspa",
 "name": "עילית דיזיין",
 "category": "מוצרים לבית ולגן",
@@ -14029,7 +14011,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-775",
+"id": "kaspa-774",
 "card": "kaspa",
 "name": "עינב שיפוצים",
 "category": "מוצרים לבית ולגן",
@@ -14047,7 +14029,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-776",
+"id": "kaspa-775",
 "card": "kaspa",
 "name": "על הדרך",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14065,7 +14047,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-777",
+"id": "kaspa-776",
 "card": "kaspa",
 "name": "ענק המשחק",
 "category": "צעצועים ומוצרים לתינוק",
@@ -14084,7 +14066,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-778",
+"id": "kaspa-777",
 "card": "kaspa",
 "name": "פאות אלי",
 "category": "כובעים, כיפות ופאות",
@@ -14102,7 +14084,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-779",
+"id": "kaspa-778",
 "card": "kaspa",
 "name": "פון אי אל",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14120,7 +14102,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-780",
+"id": "kaspa-779",
 "card": "kaspa",
 "name": "פינת הסלולר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14138,7 +14120,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-781",
+"id": "kaspa-780",
 "card": "kaspa",
 "name": "פיצה גולדן",
 "category": "מסעדות",
@@ -14156,7 +14138,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-782",
+"id": "kaspa-781",
 "card": "kaspa",
 "name": "פיצוחי עמדי",
 "category": "בתי מרקחת ובתי טבע",
@@ -14174,7 +14156,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-783",
+"id": "kaspa-782",
 "card": "kaspa",
 "name": "פרחי סנדרה",
 "category": "מוצרים לבית ולגן",
@@ -14192,7 +14174,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-784",
+"id": "kaspa-783",
 "card": "kaspa",
 "name": "פרחי עירית",
 "category": "מוצרים לבית ולגן",
@@ -14210,7 +14192,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-785",
+"id": "kaspa-784",
 "card": "kaspa",
 "name": "צ'ירינה בעיר",
 "category": "מעדניות",
@@ -14228,7 +14210,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-786",
+"id": "kaspa-785",
 "card": "kaspa",
 "name": "צמיגי לביטל",
 "category": "רכב ותחבורה",
@@ -14246,7 +14228,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-787",
+"id": "kaspa-786",
 "card": "kaspa",
 "name": "צעדי בריאות",
 "category": "הנעלה",
@@ -14265,7 +14247,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-788",
+"id": "kaspa-787",
 "card": "kaspa",
 "name": "קליית הטיב",
 "category": "בתי מרקחת ובתי טבע",
@@ -14283,7 +14265,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-789",
+"id": "kaspa-788",
 "card": "kaspa",
 "name": "רהיטי קיבוץ השלושה",
 "category": "מטבחים וריהוט",
@@ -14301,7 +14283,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-790",
+"id": "kaspa-789",
 "card": "kaspa",
 "name": "רוגלך בית מאפה קייטרינג חלבי",
 "category": "קונדיטוריות ומאפה",
@@ -14319,7 +14301,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-791",
+"id": "kaspa-790",
 "card": "kaspa",
 "name": "ש.ר.מ. בית מרקחת שפירא",
 "category": "בתי מרקחת ובתי טבע",
@@ -14337,7 +14319,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-792",
+"id": "kaspa-791",
 "card": "kaspa",
 "name": "ש.ר.מ. פארם",
 "category": "בתי מרקחת ובתי טבע",
@@ -14355,7 +14337,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-793",
+"id": "kaspa-792",
 "card": "kaspa",
 "name": "שולחן פרפקט",
 "category": "מוצרים לבית ולגן",
@@ -14373,7 +14355,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-794",
+"id": "kaspa-793",
 "card": "kaspa",
 "name": "שרון חלפים",
 "category": "רכב ותחבורה",
@@ -14391,7 +14373,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-795",
+"id": "kaspa-794",
 "card": "kaspa",
 "name": "תבליני מלכה",
 "category": "בתי מרקחת ובתי טבע",
@@ -14409,7 +14391,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-796",
+"id": "kaspa-795",
 "card": "kaspa",
 "name": "זגורי ציוד משרדי וצעצועים",
 "category": "ציוד משרדי",
@@ -14427,7 +14409,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-797",
+"id": "kaspa-796",
 "card": "kaspa",
 "name": "משאלות",
 "category": "טקסטיל",
@@ -14445,7 +14427,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-798",
+"id": "kaspa-797",
 "card": "kaspa",
 "name": "Cfix סלולר ומחשבים",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14463,7 +14445,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-799",
+"id": "kaspa-798",
 "card": "kaspa",
 "name": "COMPUTERS4U",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14481,7 +14463,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-800",
+"id": "kaspa-799",
 "card": "kaspa",
 "name": "DEZOL - חנות נוחות",
 "category": "סופרמרקטים",
@@ -14499,7 +14481,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-801",
+"id": "kaspa-800",
 "card": "kaspa",
 "name": "DSY bakery",
 "category": "קונדיטוריות ומאפה",
@@ -14517,7 +14499,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-802",
+"id": "kaspa-801",
 "card": "kaspa",
 "name": "Dubai Smoke",
 "category": "משקאות וטבק",
@@ -14535,7 +14517,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-803",
+"id": "kaspa-802",
 "card": "kaspa",
 "name": "G.M",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14553,7 +14535,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-804",
+"id": "kaspa-803",
 "card": "kaspa",
 "name": "green pharm",
 "category": "בתי מרקחת ובתי טבע",
@@ -14571,7 +14553,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-805",
+"id": "kaspa-804",
 "card": "kaspa",
 "name": "KING SHISHA",
 "category": "משקאות וטבק",
@@ -14589,7 +14571,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-806",
+"id": "kaspa-805",
 "card": "kaspa",
 "name": "LIKEMAN",
 "category": "הלבשת גברים",
@@ -14607,7 +14589,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-807",
+"id": "kaspa-806",
 "card": "kaspa",
 "name": "MC CERAMIC BOUTIQUE",
 "category": "חמרי בנין וריצוף",
@@ -14625,7 +14607,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-808",
+"id": "kaspa-807",
 "card": "kaspa",
 "name": "Mob Express",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14643,7 +14625,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-809",
+"id": "kaspa-808",
 "card": "kaspa",
 "name": "Mobile Zone",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14661,7 +14643,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-810",
+"id": "kaspa-809",
 "card": "kaspa",
 "name": "ORIT תכשיטים ושעונים",
 "category": "תכשיטים ושעונים",
@@ -14679,7 +14661,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-811",
+"id": "kaspa-810",
 "card": "kaspa",
 "name": "Phone 2 u",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14697,7 +14679,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-812",
+"id": "kaspa-811",
 "card": "kaspa",
 "name": "Rudis ירקניה ובייקרי",
 "category": "סופרמרקטים",
@@ -14715,7 +14697,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-813",
+"id": "kaspa-812",
 "card": "kaspa",
 "name": "T&M MOR",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14733,7 +14715,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-814",
+"id": "kaspa-813",
 "card": "kaspa",
 "name": "Talmir אלקטרוניקה",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14751,7 +14733,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-815",
+"id": "kaspa-814",
 "card": "kaspa",
 "name": "unex מחשבים וסלולר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14769,7 +14751,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-816",
+"id": "kaspa-815",
 "card": "kaspa",
 "name": "Yahaloma יהלומה",
 "category": "תכשיטים ושעונים",
@@ -14787,7 +14769,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-817",
+"id": "kaspa-816",
 "card": "kaspa",
 "name": "אבי בובות תיקון טלפונים סלולרים",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14805,7 +14787,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-818",
+"id": "kaspa-817",
 "card": "kaspa",
 "name": "אביאל - הכל לבית",
 "category": "חמרי בנין וריצוף",
@@ -14823,7 +14805,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-819",
+"id": "kaspa-818",
 "card": "kaspa",
 "name": "אדי פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14841,7 +14823,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-820",
+"id": "kaspa-819",
 "card": "kaspa",
 "name": "אדמתי",
 "category": "בתי מרקחת ובתי טבע",
@@ -14859,7 +14841,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-821",
+"id": "kaspa-820",
 "card": "kaspa",
 "name": "אטליז אלי נביות",
 "category": "מעדניות",
@@ -14877,7 +14859,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-822",
+"id": "kaspa-821",
 "card": "kaspa",
 "name": "אטליז פיניש",
 "category": "סופרמרקטים",
@@ -14895,7 +14877,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-823",
+"id": "kaspa-822",
 "card": "kaspa",
 "name": "אייקון מרקט",
 "category": "סופרמרקטים",
@@ -14913,7 +14895,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-824",
+"id": "kaspa-823",
 "card": "kaspa",
 "name": "איתי הטכנאי",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14931,7 +14913,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-825",
+"id": "kaspa-824",
 "card": "kaspa",
 "name": "אלקטרו כח",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -14949,7 +14931,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-826",
+"id": "kaspa-825",
 "card": "kaspa",
 "name": "אננס בכיכר",
 "category": "סופרמרקטים",
@@ -14967,7 +14949,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-827",
+"id": "kaspa-826",
 "card": "kaspa",
 "name": "בוטיק אנטריקוט",
 "category": "מעדניות",
@@ -14985,7 +14967,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-828",
+"id": "kaspa-827",
 "card": "kaspa",
 "name": "בית מרקחת - ג'סי פארם",
 "category": "בתי מרקחת ובתי טבע",
@@ -15003,7 +14985,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-829",
+"id": "kaspa-828",
 "card": "kaspa",
 "name": "בית מרקחת נוה שאנן",
 "category": "בתי מרקחת ובתי טבע",
@@ -15021,7 +15003,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-830",
+"id": "kaspa-829",
 "card": "kaspa",
 "name": "בראשית CELLULAR",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15039,7 +15021,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-831",
+"id": "kaspa-830",
 "card": "kaspa",
 "name": "גבי את שקד",
 "category": "חמרי בנין וריצוף",
@@ -15057,7 +15039,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-832",
+"id": "kaspa-831",
 "card": "kaspa",
 "name": "גילי ליאו אלקטריק",
 "category": "חמרי בנין וריצוף",
@@ -15075,7 +15057,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-833",
+"id": "kaspa-832",
 "card": "kaspa",
 "name": "דוכן דגים כפר מכבי",
 "category": "בתי מרקחת ובתי טבע",
@@ -15093,7 +15075,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-834",
+"id": "kaspa-833",
 "card": "kaspa",
 "name": "די סי טק מחשבים",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15111,7 +15093,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-835",
+"id": "kaspa-834",
 "card": "kaspa",
 "name": "דרייב אין סטור",
 "category": "סופרמרקטים",
@@ -15129,7 +15111,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-836",
+"id": "kaspa-835",
 "card": "kaspa",
 "name": "הטמבוריה של הגבעה",
 "category": "חמרי בנין וריצוף",
@@ -15147,7 +15129,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-837",
+"id": "kaspa-836",
 "card": "kaspa",
 "name": "היפר צ.ג.ש",
 "category": "סופרמרקטים",
@@ -15165,7 +15147,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-838",
+"id": "kaspa-837",
 "card": "kaspa",
 "name": "הכל לבית ולקבלן",
 "category": "מוצרים לבית ולגן",
@@ -15183,7 +15165,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-839",
+"id": "kaspa-838",
 "card": "kaspa",
 "name": "הכל לבית רחובות",
 "category": "מוצרים לבית ולגן",
@@ -15201,7 +15183,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-840",
+"id": "kaspa-839",
 "card": "kaspa",
 "name": "המאיר לארץ",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15219,7 +15201,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-841",
+"id": "kaspa-840",
 "card": "kaspa",
 "name": "המחסן לחומרי בניין",
 "category": "חמרי בנין וריצוף",
@@ -15237,7 +15219,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-842",
+"id": "kaspa-841",
 "card": "kaspa",
 "name": "המכשיר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15255,7 +15237,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-843",
+"id": "kaspa-842",
 "card": "kaspa",
 "name": "המעבדה",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15273,7 +15255,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-844",
+"id": "kaspa-843",
 "card": "kaspa",
 "name": "הספקה לתעשייה",
 "category": "מוצרים לבית ולגן",
@@ -15291,7 +15273,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-845",
+"id": "kaspa-844",
 "card": "kaspa",
 "name": "חולצות הכרמל",
 "category": "הלבשה לכל המשפחה",
@@ -15309,7 +15291,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-846",
+"id": "kaspa-845",
 "card": "kaspa",
 "name": "חצ'אפורי פלוס",
 "category": "קונדיטוריות ומאפה",
@@ -15327,7 +15309,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-847",
+"id": "kaspa-846",
 "card": "kaspa",
 "name": "חשמל אלעד",
 "category": "מוצרים לבית ולגן",
@@ -15345,7 +15327,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-848",
+"id": "kaspa-847",
 "card": "kaspa",
 "name": "טיירה",
 "category": "בתי מרקחת ובתי טבע",
@@ -15363,7 +15345,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-849",
+"id": "kaspa-848",
 "card": "kaspa",
 "name": "טל סנטר",
 "category": "מוצרים לבית ולגן",
@@ -15381,7 +15363,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-850",
+"id": "kaspa-849",
 "card": "kaspa",
 "name": "כוכב התקשורת 2020",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15399,7 +15381,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-851",
+"id": "kaspa-850",
 "card": "kaspa",
 "name": "כולם כאן",
 "category": "משקאות וטבק",
@@ -15417,7 +15399,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-852",
+"id": "kaspa-851",
 "card": "kaspa",
 "name": "כל בו לבנין שאקר",
 "category": "חמרי בנין וריצוף",
@@ -15435,7 +15417,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-853",
+"id": "kaspa-852",
 "card": "kaspa",
 "name": "כל בו פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15453,7 +15435,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-854",
+"id": "kaspa-853",
 "card": "kaspa",
 "name": "ליר אופן",
 "category": "רכב ותחבורה",
@@ -15471,7 +15453,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-855",
+"id": "kaspa-854",
 "card": "kaspa",
 "name": "מאסטר פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15490,7 +15472,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-856",
+"id": "kaspa-855",
 "card": "kaspa",
 "name": "מאסטר פיש",
 "category": "מעדניות",
@@ -15508,7 +15490,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-857",
+"id": "kaspa-856",
 "card": "kaspa",
 "name": "מאפיית ברכת שהם",
 "category": "קונדיטוריות ומאפה",
@@ -15526,7 +15508,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-858",
+"id": "kaspa-857",
 "card": "kaspa",
 "name": "מדיה פלוס",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15544,7 +15526,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-859",
+"id": "kaspa-858",
 "card": "kaspa",
 "name": "מובייל פקטורי",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15562,7 +15544,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-860",
+"id": "kaspa-859",
 "card": "kaspa",
 "name": "מוסקה מיני סופר",
 "category": "סופרמרקטים",
@@ -15580,7 +15562,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-861",
+"id": "kaspa-860",
 "card": "kaspa",
 "name": "מופיט אביזרים וסלולאר",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15598,7 +15580,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-862",
+"id": "kaspa-861",
 "card": "kaspa",
 "name": "מחסני רהיטים בפאניקה",
 "category": "מטבחים וריהוט",
@@ -15617,7 +15599,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-863",
+"id": "kaspa-862",
 "card": "kaspa",
 "name": "מחשבים וסלולר Ofirtech",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15635,7 +15617,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-864",
+"id": "kaspa-863",
 "card": "kaspa",
 "name": "מינימרקט בראש צעיר",
 "category": "סופרמרקטים",
@@ -15653,7 +15635,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-865",
+"id": "kaspa-864",
 "card": "kaspa",
 "name": "מינימרקט גליאנוס",
 "category": "סופרמרקטים",
@@ -15671,7 +15653,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-866",
+"id": "kaspa-865",
 "card": "kaspa",
 "name": "מינימרקט יעקב כהן",
 "category": "סופרמרקטים",
@@ -15689,7 +15671,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-867",
+"id": "kaspa-866",
 "card": "kaspa",
 "name": "מינימרקט יערית",
 "category": "סופרמרקטים",
@@ -15707,7 +15689,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-868",
+"id": "kaspa-867",
 "card": "kaspa",
 "name": "מינימרקט מרדכי",
 "category": "סופרמרקטים",
@@ -15725,7 +15707,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-869",
+"id": "kaspa-868",
 "card": "kaspa",
 "name": "מינימרקט מתי",
 "category": "סופרמרקטים",
@@ -15743,7 +15725,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-870",
+"id": "kaspa-869",
 "card": "kaspa",
 "name": "מינימרקט סטלה-ויגו",
 "category": "סופרמרקטים",
@@ -15761,7 +15743,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-871",
+"id": "kaspa-870",
 "card": "kaspa",
 "name": "מינימרקט סימון",
 "category": "סופרמרקטים",
@@ -15779,7 +15761,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-872",
+"id": "kaspa-871",
 "card": "kaspa",
 "name": "מינימרקט צ'ווה",
 "category": "סופרמרקטים",
@@ -15797,7 +15779,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-873",
+"id": "kaspa-872",
 "card": "kaspa",
 "name": "מינימרקט ציון",
 "category": "סופרמרקטים",
@@ -15815,7 +15797,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-874",
+"id": "kaspa-873",
 "card": "kaspa",
 "name": "מינימרקט רובין הוד",
 "category": "סופרמרקטים",
@@ -15833,7 +15815,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-875",
+"id": "kaspa-874",
 "card": "kaspa",
 "name": "מכולת הגיסים",
 "category": "סופרמרקטים",
@@ -15851,7 +15833,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-876",
+"id": "kaspa-875",
 "card": "kaspa",
 "name": "מכולת השכונה",
 "category": "סופרמרקטים",
@@ -15869,7 +15851,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-877",
+"id": "kaspa-876",
 "card": "kaspa",
 "name": "ממתקי אזובל",
 "category": "כלי בית ומתנות",
@@ -15887,7 +15869,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-878",
+"id": "kaspa-877",
 "card": "kaspa",
 "name": "ממתקי אליה",
 "category": "סופרמרקטים",
@@ -15905,7 +15887,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-879",
+"id": "kaspa-878",
 "card": "kaspa",
 "name": "מנחם הכל לבית",
 "category": "מוצרים לבית ולגן",
@@ -15923,7 +15905,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-880",
+"id": "kaspa-879",
 "card": "kaspa",
 "name": "מסדה מרקט",
 "category": "סופרמרקטים",
@@ -15941,7 +15923,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-881",
+"id": "kaspa-880",
 "card": "kaspa",
 "name": "מעבדת פיקס פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -15959,7 +15941,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-882",
+"id": "kaspa-881",
 "card": "kaspa",
 "name": "מרכז הבשר הכשר",
 "category": "מעדניות",
@@ -15977,7 +15959,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-883",
+"id": "kaspa-882",
 "card": "kaspa",
 "name": "מרכז הדגים והקפואים",
 "category": "בתי מרקחת ובתי טבע",
@@ -15995,7 +15977,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-884",
+"id": "kaspa-883",
 "card": "kaspa",
 "name": "מרכז הקרמיקה הום פלוס",
 "category": "חמרי בנין וריצוף",
@@ -16013,7 +15995,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-885",
+"id": "kaspa-884",
 "card": "kaspa",
 "name": "מרתף המשקאות",
 "category": "משקאות וטבק",
@@ -16031,7 +16013,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-886",
+"id": "kaspa-885",
 "card": "kaspa",
 "name": "משק בשר - פתח תקווה",
 "category": "מעדניות",
@@ -16049,7 +16031,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-887",
+"id": "kaspa-886",
 "card": "kaspa",
 "name": "מתוק וחצי",
 "category": "סופרמרקטים",
@@ -16067,7 +16049,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-888",
+"id": "kaspa-887",
 "card": "kaspa",
 "name": "ניר עיצובים",
 "category": "מטבחים וריהוט",
@@ -16085,7 +16067,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-889",
+"id": "kaspa-888",
 "card": "kaspa",
 "name": "נעלי מרטי",
 "category": "הנעלה",
@@ -16103,7 +16085,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-890",
+"id": "kaspa-889",
 "card": "kaspa",
 "name": "סופר אדיר",
 "category": "סופרמרקטים",
@@ -16121,7 +16103,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-891",
+"id": "kaspa-890",
 "card": "kaspa",
 "name": "סופרמרקט השמן והרזה",
 "category": "סופרמרקטים",
@@ -16139,7 +16121,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-892",
+"id": "kaspa-891",
 "card": "kaspa",
 "name": "סטודיו ניק",
 "category": "תכשיטים ושעונים",
@@ -16157,7 +16139,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-893",
+"id": "kaspa-892",
 "card": "kaspa",
 "name": "סלון סעדון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -16175,7 +16157,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-894",
+"id": "kaspa-893",
 "card": "kaspa",
 "name": "עדן קרמיק ליין",
 "category": "חמרי בנין וריצוף",
@@ -16193,7 +16175,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-895",
+"id": "kaspa-894",
 "card": "kaspa",
 "name": "עולם הטלפונים",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -16211,7 +16193,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-896",
+"id": "kaspa-895",
 "card": "kaspa",
 "name": "עזרה ואחווה",
 "category": "תשמישי קדושה וכלי כסף",
@@ -16230,7 +16212,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-897",
+"id": "kaspa-896",
 "card": "kaspa",
 "name": "עילאי תכשיטים",
 "category": "תכשיטים ושעונים",
@@ -16248,7 +16230,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-898",
+"id": "kaspa-897",
 "card": "kaspa",
 "name": "פאות יוקרה רבקי ראב",
 "category": "כובעים, כיפות ופאות",
@@ -16266,7 +16248,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-899",
+"id": "kaspa-898",
 "card": "kaspa",
 "name": "פאר הקודש",
 "category": "תשמישי קדושה וכלי כסף",
@@ -16284,7 +16266,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-900",
+"id": "kaspa-899",
 "card": "kaspa",
 "name": "פינוקים",
 "category": "משקאות וטבק",
@@ -16302,7 +16284,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-901",
+"id": "kaspa-900",
 "card": "kaspa",
 "name": "פיצוחי אריאל",
 "category": "בתי מרקחת ובתי טבע",
@@ -16321,7 +16303,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-902",
+"id": "kaspa-901",
 "card": "kaspa",
 "name": "פיצוצצית ronshook",
 "category": "סופרמרקטים",
@@ -16339,7 +16321,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-903",
+"id": "kaspa-902",
 "card": "kaspa",
 "name": "פמאן 2011 הנדסה ומבנים",
 "category": "חמרי בנין וריצוף",
@@ -16357,7 +16339,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-904",
+"id": "kaspa-903",
 "card": "kaspa",
 "name": "פנצריית מנטה",
 "category": "רכב ותחבורה",
@@ -16375,7 +16357,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-905",
+"id": "kaspa-904",
 "card": "kaspa",
 "name": "קניה ישירה",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -16393,7 +16375,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-906",
+"id": "kaspa-905",
 "card": "kaspa",
 "name": "קצביית השף",
 "category": "מעדניות",
@@ -16411,7 +16393,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-907",
+"id": "kaspa-906",
 "card": "kaspa",
 "name": "קרית השרון פארם",
 "category": "בתי מרקחת ובתי טבע",
@@ -16429,7 +16411,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-908",
+"id": "kaspa-907",
 "card": "kaspa",
 "name": "רהיטי דוד",
 "category": "מטבחים וריהוט",
@@ -16447,7 +16429,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-909",
+"id": "kaspa-908",
 "card": "kaspa",
 "name": "רוז יין ומשקאות",
 "category": "משקאות וטבק",
@@ -16465,7 +16447,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-910",
+"id": "kaspa-909",
 "card": "kaspa",
 "name": "רינה מרקט",
 "category": "סופרמרקטים",
@@ -16483,7 +16465,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-911",
+"id": "kaspa-910",
 "card": "kaspa",
 "name": "רפאל גליל ציוד טכני",
 "category": "מוצרים לבית ולגן",
@@ -16501,7 +16483,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-912",
+"id": "kaspa-911",
 "card": "kaspa",
 "name": "שטיפת רכב מנטה",
 "category": "רכב ותחבורה",
@@ -16519,7 +16501,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-913",
+"id": "kaspa-912",
 "card": "kaspa",
 "name": "שי תקשורת",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -16537,7 +16519,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-914",
+"id": "kaspa-913",
 "card": "kaspa",
 "name": "שפע סטוק",
 "category": "כלי בית ומתנות",
@@ -16556,7 +16538,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-915",
+"id": "kaspa-914",
 "card": "kaspa",
 "name": "תכשיטים זה אנחנו",
 "category": "תכשיטים ושעונים",
@@ -16574,7 +16556,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-916",
+"id": "kaspa-915",
 "card": "kaspa",
 "name": "תריסי גולן",
 "category": "כלי בית ומתנות",
@@ -16592,7 +16574,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-917",
+"id": "kaspa-916",
 "card": "kaspa",
 "name": "ג'וק פון",
 "category": "חשמל, אלקטרוניקה ומחשבים",
@@ -16610,7 +16592,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-918",
+"id": "kaspa-917",
 "card": "kaspa",
 "name": "חנות נוחות 7 seven",
 "category": "סופרמרקטים",
@@ -16628,7 +16610,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-919",
+"id": "kaspa-918",
 "card": "kaspa",
 "name": "חנות נוחות SEVEN 7",
 "category": "סופרמרקטים",
@@ -16647,7 +16629,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-920",
+"id": "kaspa-919",
 "card": "kaspa",
 "name": "רחיצת מכוניות SEVEN 7",
 "category": "רכב ותחבורה",
@@ -16665,7 +16647,7 @@
 "source": "https://tomcheitora.org.il/kaspa"
 },
 {
-"id": "kaspa-921",
+"id": "kaspa-920",
 "card": "kaspa",
 "name": "תחנת דלק 7 SEVEN",
 "category": "רכב ותחבורה",
