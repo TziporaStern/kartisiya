@@ -11,7 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
-      - run: pip install pdfplumber==0.11.4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # same interpreter that runs the scripts (plain pip installed into another Python)
+      - run: python3 -m pip install pdfplumber==0.11.4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -24,4 +28,4 @@ jobs:
           git config user.name "kartisiya-bot"
           git config user.email "kartisiya-bot@users.noreply.github.com"
           git add data raw
-          git diff --cached --quiet && echo "אין שינויים" || git commit -m "עדכון נתונים אוטומטי" && git push
+          if git diff --cached --quiet; then echo "אין שינויים"; else git commit -m "עדכון נתונים אוטומטי" && git push; fi
