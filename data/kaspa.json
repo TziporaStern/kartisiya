@@ -16065,5 +16065,622 @@
 "offer": "2% הנחה אוטומטית בחיוב",
 "method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
 "source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-888",
+"card": "kaspa",
+"name": "ניר עיצובים",
+"category": "מטבחים וריהוט",
+"city": "חיפה",
+"cities": [
+"חיפה"
+],
+"address": "מקלף מרדכי 12",
+"phone": "048423377",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-889",
+"card": "kaspa",
+"name": "נעלי מרטי",
+"category": "הנעלה",
+"city": "ירושלים",
+"cities": [
+"ירושלים"
+],
+"address": "מלאכי 2 · מלכי ישראל 15, גאולה",
+"phone": "025380214",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-890",
+"card": "kaspa",
+"name": "סופר אדיר",
+"category": "סופרמרקטים",
+"city": "ירושלים",
+"cities": [
+"ירושלים"
+],
+"address": "ירמיהו 39",
+"phone": "0504321281",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-891",
+"card": "kaspa",
+"name": "סופרמרקט השמן והרזה",
+"category": "סופרמרקטים",
+"city": "בני ברק",
+"cities": [
+"בני ברק"
+],
+"address": "בן יוסף שלמה 2",
+"phone": "035787836",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-892",
+"card": "kaspa",
+"name": "סטודיו ניק",
+"category": "תכשיטים ושעונים",
+"city": "עפולה",
+"cities": [
+"עפולה"
+],
+"address": "ככר העצמאות 3",
+"phone": "046522112",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-893",
+"card": "kaspa",
+"name": "סלון סעדון",
+"category": "חשמל, אלקטרוניקה ומחשבים",
+"city": "אשקלון",
+"cities": [
+"אשקלון"
+],
+"address": "העבודה 27",
+"phone": "086723296",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-894",
+"card": "kaspa",
+"name": "עדן קרמיק ליין",
+"category": "חמרי בנין וריצוף",
+"city": "אשדוד",
+"cities": [
+"אשדוד"
+],
+"address": "העבודה 27, א.ת",
+"phone": "088563555",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-895",
+"card": "kaspa",
+"name": "עולם הטלפונים",
+"category": "חשמל, אלקטרוניקה ומחשבים",
+"city": "לוד",
+"cities": [
+"לוד"
+],
+"address": "המלך שלמה 27 · שדרות המלך דוד 2",
+"phone": "086252242 / 089158410",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-896",
+"card": "kaspa",
+"name": "עזרה ואחווה",
+"category": "תשמישי קדושה וכלי כסף",
+"city": "רשת · 2 ערים",
+"cities": [
+"ביתר עילית",
+"בני ברק"
+],
+"address": "ה\"רן (ביתר עילית) · המלך שלמה 14 (בני ברק)",
+"phone": "036711666",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-897",
+"card": "kaspa",
+"name": "עילאי תכשיטים",
+"category": "תכשיטים ושעונים",
+"city": "צפת",
+"cities": [
+"צפת"
+],
+"address": "ירושלים 70",
+"phone": "0526612265",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-898",
+"card": "kaspa",
+"name": "פאות יוקרה רבקי ראב",
+"category": "כובעים, כיפות ופאות",
+"city": "ביתר עילית",
+"cities": [
+"ביתר עילית"
+],
+"address": "המגיד ממעזריטש 23",
+"phone": "025800071",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-899",
+"card": "kaspa",
+"name": "פאר הקודש",
+"category": "תשמישי קדושה וכלי כסף",
+"city": "אשקלון",
+"cities": [
+"אשקלון"
+],
+"address": "רמז דוד 38",
+"phone": "086759999",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-900",
+"card": "kaspa",
+"name": "פינוקים",
+"category": "משקאות וטבק",
+"city": "ירושלים",
+"cities": [
+"ירושלים"
+],
+"address": "19, שדרות החוצבים",
+"phone": "025023502",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-901",
+"card": "kaspa",
+"name": "פיצוחי אריאל",
+"category": "בתי מרקחת ובתי טבע",
+"city": "רשת · 2 ערים",
+"cities": [
+"כרמיאל",
+"קרית אתא"
+],
+"address": "היוצרים 7 (כרמיאל) · זבולון 7 (קרית אתא)",
+"phone": "0549294043",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-902",
+"card": "kaspa",
+"name": "פיצוצצית ronshook",
+"category": "סופרמרקטים",
+"city": "עפולה",
+"cities": [
+"עפולה"
+],
+"address": "רחוב השוק",
+"phone": "034730465",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-903",
+"card": "kaspa",
+"name": "פמאן 2011 הנדסה ומבנים",
+"category": "חמרי בנין וריצוף",
+"city": "חיפה",
+"cities": [
+"חיפה"
+],
+"address": "חלץ 8",
+"phone": "048111471",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-904",
+"card": "kaspa",
+"name": "פנצריית מנטה",
+"category": "רכב ותחבורה",
+"city": "חיפה",
+"cities": [
+"חיפה"
+],
+"address": "לבונטין 3",
+"phone": "0526760208",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-905",
+"card": "kaspa",
+"name": "קניה ישירה",
+"category": "חשמל, אלקטרוניקה ומחשבים",
+"city": "בני ברק",
+"cities": [
+"בני ברק"
+],
+"address": "הרב קוק 3",
+"phone": "036163828",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-906",
+"card": "kaspa",
+"name": "קצביית השף",
+"category": "מעדניות",
+"city": "חריש",
+"cities": [
+"חריש"
+],
+"address": "דרך ארץ 55, קציר-חריש",
+"phone": "046497606",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-907",
+"card": "kaspa",
+"name": "קרית השרון פארם",
+"category": "בתי מרקחת ובתי טבע",
+"city": "נתניה",
+"cities": [
+"נתניה"
+],
+"address": "קלוזנר 1",
+"phone": "098843663",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-908",
+"card": "kaspa",
+"name": "רהיטי דוד",
+"category": "מטבחים וריהוט",
+"city": "חיפה",
+"cities": [
+"חיפה"
+],
+"address": "מרקוני 9",
+"phone": "0547555500",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-909",
+"card": "kaspa",
+"name": "רוז יין ומשקאות",
+"category": "משקאות וטבק",
+"city": "ירושלים",
+"cities": [
+"ירושלים"
+],
+"address": "19, הרב שמואל ברוך שוק מחנה יהודה",
+"phone": "026248961",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-910",
+"card": "kaspa",
+"name": "רינה מרקט",
+"category": "סופרמרקטים",
+"city": "לוד",
+"cities": [
+"לוד"
+],
+"address": "כרמל 2",
+"phone": "0502167172",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-911",
+"card": "kaspa",
+"name": "רפאל גליל ציוד טכני",
+"category": "מוצרים לבית ולגן",
+"city": "כרמיאל",
+"cities": [
+"כרמיאל"
+],
+"address": "המסגר 10",
+"phone": "049582882",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-912",
+"card": "kaspa",
+"name": "שטיפת רכב מנטה",
+"category": "רכב ותחבורה",
+"city": "חיפה",
+"cities": [
+"חיפה"
+],
+"address": "לבונטין 3",
+"phone": "0526760208",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-913",
+"card": "kaspa",
+"name": "שי תקשורת",
+"category": "חשמל, אלקטרוניקה ומחשבים",
+"city": "קרית אתא",
+"cities": [
+"קרית אתא"
+],
+"address": "העצמאות 51",
+"phone": "048441133",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-914",
+"card": "kaspa",
+"name": "שפע סטוק",
+"category": "כלי בית ומתנות",
+"city": "רשת · 2 ערים",
+"cities": [
+"בני ברק",
+"פתח תקווה"
+],
+"address": "אהרונוביץ 12 (בני ברק) · מוהליבר 3 (פתח תקווה)",
+"phone": "0533123642 / 0587661087",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-915",
+"card": "kaspa",
+"name": "תכשיטים זה אנחנו",
+"category": "תכשיטים ושעונים",
+"city": "מודיעין עילית",
+"cities": [
+"מודיעין עילית"
+],
+"address": "אבני נזר 46",
+"phone": "088672146",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-916",
+"card": "kaspa",
+"name": "תריסי גולן",
+"category": "כלי בית ומתנות",
+"city": "אשקלון",
+"cities": [
+"אשקלון"
+],
+"address": "הכרם 4",
+"phone": "086727701",
+"discount": 2,
+"discountText": "2%",
+"type": "הנחה",
+"offer": "2% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-917",
+"card": "kaspa",
+"name": "ג'וק פון",
+"category": "חשמל, אלקטרוניקה ומחשבים",
+"city": "טבריה",
+"cities": [
+"טבריה"
+],
+"address": "הגליל 25",
+"phone": "0546724949",
+"discount": 1,
+"discountText": "1%",
+"type": "הנחה",
+"offer": "1% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-918",
+"card": "kaspa",
+"name": "חנות נוחות 7 seven",
+"category": "סופרמרקטים",
+"city": "אשדוד",
+"cities": [
+"אשדוד"
+],
+"address": "העבודה 37",
+"phone": "0525501133",
+"discount": 0.5,
+"discountText": "0.5%",
+"type": "הנחה",
+"offer": "0.5% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-919",
+"card": "kaspa",
+"name": "חנות נוחות SEVEN 7",
+"category": "סופרמרקטים",
+"city": "רשת · 2 ערים",
+"cities": [
+"פתח תקווה",
+"קרית גת"
+],
+"address": "היצירה 2 (פתח תקווה) · אזור תעשיה (קרית גת)",
+"phone": "0525501133",
+"discount": 0.5,
+"discountText": "0.5%",
+"type": "הנחה",
+"offer": "0.5% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-920",
+"card": "kaspa",
+"name": "רחיצת מכוניות SEVEN 7",
+"category": "רכב ותחבורה",
+"city": "אשדוד",
+"cities": [
+"אשדוד"
+],
+"address": "העבודה 37",
+"phone": "0525501133",
+"discount": 0.5,
+"discountText": "0.5%",
+"type": "הנחה",
+"offer": "0.5% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
+},
+{
+"id": "kaspa-921",
+"card": "kaspa",
+"name": "תחנת דלק 7 SEVEN",
+"category": "רכב ותחבורה",
+"city": "רשת · 2 ערים",
+"cities": [
+"אשדוד",
+"פתח תקווה"
+],
+"address": "העבודה 37, אזור תעשיה (אשדוד) · היצירה 12 (פתח תקווה)",
+"phone": "088527151 / 0525501133",
+"discount": 0.5,
+"discountText": "0.5%",
+"type": "הנחה",
+"offer": "0.5% הנחה אוטומטית בחיוב",
+"method": "תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי",
+"source": "https://tomcheitora.org.il/kaspa"
 }
 ]

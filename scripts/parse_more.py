@@ -4,7 +4,7 @@ R = pathlib.Path(__file__).resolve().parent.parent
 RAW, DATA = R / 'raw', R / 'data'
 clean = lambda d: {k: v for k, v in d.items() if v not in ('', None, [])}
 def save(name, rows):
-    json.dump([clean(o) for o in rows], open(DATA / f'{name}.json', 'w'), ensure_ascii=False, indent=0); print(name, len(rows))
+    json.dump([clean(o) for o in rows], open(DATA / f'{name}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(name, len(rows))
 def addr_join(br, multi):
     return ' · '.join(x for x in (f"{a}{f' ({c})' if multi and c else ''}" for a, c in br) if x.strip())
 
@@ -25,9 +25,25 @@ for i, biz in enumerate(json.load(open(RAW / 'kaspa.json'))):
         method='תשלום בכרטיס האשראי כספא. ההנחה יורדת אוטומטית בחיוב החודשי', source='https://tomcheitora.org.il/kaspa'))
 save('kaspa', out)
 
-# Gifta (gift card): accepted as payment
+# Gifta (gift card): accepted as payment.
+# The site's feed is {"stores": [...]} (one row per legal entity, grouped here by trade name);
+# older snapshots were {"chains": [...]}.
+def gifta_chains(d):
+    if 'chains' in d:
+        return d['chains']
+    g = collections.OrderedDict()
+    for s in d.get('stores', []):
+        name = (s.get('commercial_name') or s.get('store_name') or '').strip()
+        if not name: continue
+        c = g.setdefault(name, dict(name=name, category=s.get('category') or '', website=s.get('website') or '', branches=[]))
+        c['category'] = c['category'] or s.get('category') or ''
+        c['website'] = c['website'] or s.get('website') or ''
+        for b in s.get('branches') or []:
+            row = dict(city=(b.get('city') or '').strip(), street=(b.get('street') or '').strip())
+            if row not in c['branches']: c['branches'].append(row)
+    return list(g.values())
 out = []
-for i, c in enumerate(json.load(open(RAW / 'gifta.json'))['chains']):
+for i, c in enumerate(gifta_chains(json.load(open(RAW / 'gifta.json')))):
     br = c.get('branches') or []
     cities = list(dict.fromkeys(b['city'] for b in br if b.get('city')))
     out.append(dict(id=f'gifta-{i}', card='gifta', name=c['name'].strip(), category=c.get('category') or 'כללי',
