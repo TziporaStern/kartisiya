@@ -1,11 +1,15 @@
 // Download the lists that load inside the page (Kaspa, Gifta, Gold Card, Card-Shop) into raw/*.json.
 // Runs a real browser (Playwright). If one source fails or comes back much smaller than before,
 // the previous raw file is kept and the others still update.
-// Usage: node scripts/fetch_browser.js [kaspa gifta goldcard cardshop]
+// Connection failures are retried; a site that answers with a verification page is left alone (not retried or bypassed).
+// Usage: node scripts/fetch_browser.js [--headed] [kaspa gifta goldcard cardshop]
+//   --headed: visible browser window, for a run on a personal computer (see scripts/update_local.py)
 const fs = require("fs");
 const path = require("path");
 const { chromium } = require("playwright");
 
+const HEADED = process.argv.includes("--headed");
+const RETRY_WAITS = [30000, 90000];  // ms before the 2nd and 3rd attempts
 const RAW = path.join(__dirname, "..", "raw");
 const GOLDCARD_URL = "https://goldcard-gift.com/" + encodeURIComponent("רשתות-חדש") + "/";
 
@@ -53,7 +57,7 @@ const items = (page, sel) => page.$$eval(sel, (els) => els.map((e) => {
 // Gold Card: logo boxes with the chain name.
 async function goldcard(page) {
   await page.goto(GOLDCARD_URL, { waitUntil: "networkidle", timeout: 90000 });
-  await page.waitForSelector(".elementor-widget-image-box", { timeout: 60000 });
+  await page.waitForSelector(".elementor-widget-image-box", { timeout: HEADED ? 180000 : 60000 });
   return (await items(page, ".elementor-widget-image-box")).filter((x) => x.t.length);
 }
 
@@ -74,17 +78,45 @@ async function cardshop(page) {
 const SOURCES = { kaspa, gifta, goldcard, cardshop };
 const size = (d) => (Array.isArray(d) ? d.length : (d.stores || d.chains || []).length);
 
+// The site shows a "verifying your request" page instead of its content.
+// That page reloads itself, so a single read can land in the middle of a navigation: look a few times.
+async function isVerification(page) {
+  for (let i = 0; i < 12; i++) {
+    const text = await page.evaluate(() => document.title + " " + (document.body ? document.body.innerText.slice(0, 500) : "")).catch(() => "");
+    if (/מאמתים את הבקשה|just a moment|verifying (you|your)|captcha/i.test(text)) return true;
+    await page.waitForTimeout(1000);
+  }
+  return false;
+}
+
+async function fetchSource(browser, name) {
+  for (let i = 0; ; i++) {
+    const page = await browser.newPage({ locale: "he-IL" });
+    try {
+      return await SOURCES[name](page);
+    } catch (e) {
+      const msg = String(e.message).split("\n")[0];
+      if (await isVerification(page)) throw new Error("the site asks for verification; run scripts/update_local.py from a personal computer");
+      if (i >= RETRY_WAITS.length || !/net::ERR_|NS_ERROR/.test(msg)) throw e;
+      console.log(`${name}: ${msg}; trying again in ${RETRY_WAITS[i] / 1000}s`);
+    } finally {
+      await page.close();
+    }
+    await new Promise((r) => setTimeout(r, RETRY_WAITS[i]));
+  }
+}
+
 (async () => {
-  const names = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(SOURCES);
-  const browser = await chromium.launch();
+  const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+  const names = args.length ? args : Object.keys(SOURCES);
+  const browser = await chromium.launch({ headless: !HEADED });
   let failed = 0;
   for (const name of names) {
     const file = path.join(RAW, `${name}.json`);
     let prev = 0;
     try { prev = size(JSON.parse(fs.readFileSync(file, "utf8"))); } catch {}
-    const page = await browser.newPage({ locale: "he-IL" });
     try {
-      const data = await SOURCES[name](page);
+      const data = await fetchSource(browser, name);
       const n = size(data);
       if (!n || n < prev * 0.5) throw new Error(`only ${n} rows (previously ${prev})`);
       fs.writeFileSync(file, JSON.stringify(data), "utf8");
@@ -92,8 +124,6 @@ const size = (d) => (Array.isArray(d) ? d.length : (d.stores || d.chains || []).
     } catch (e) {
       failed++;
       console.log(`::warning::${name}: not updated, keeping the previous list. ${String(e.message).split("\n")[0]}`);
-    } finally {
-      await page.close();
     }
   }
   await browser.close();

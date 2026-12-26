@@ -1,12 +1,32 @@
-name: עדכון נתונים שבועי
+name: עדכון נתונים לילי
 on:
   schedule:
-    - cron: "17 3 * * 0"
+    # 00:07 every night in Israel. GitHub schedules in UTC, so there is one line per clock
+    # and the "clock" job lets only the matching one through (GitHub may start runs late).
+    - cron: "7 22 * * *"  # winter (UTC+2)
+    - cron: "7 21 * * *"  # summer (UTC+3)
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: update-data
 jobs:
+  clock:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.c.outputs.run }}
+    steps:
+      - id: c
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          case "$SCHEDULE $(TZ=Asia/Jerusalem date +%z)" in
+            " "*|"7 22 * * * +0200"|"7 21 * * * +0300") echo "run=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "run=false" >> "$GITHUB_OUTPUT" ;;
+          esac
   update:
+    needs: clock
+    if: needs.clock.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
