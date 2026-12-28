@@ -1396,6 +1396,23 @@
 "source": "https://kehilotcard.co.il/"
 },
 {
+"id": "kehilot-264",
+"card": "kehilot",
+"name": "הופמאן",
+"category": "תשמישי קדושה",
+"city": "ערד",
+"cities": [
+"ערד"
+],
+"address": "הקנאים 27",
+"discount": 0,
+"type": "הנחה",
+"offer": "עבור מתחם ערד בלבד",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_68e029d27404acc5fa7193ac6fa3e9f1.webp",
+"source": "https://kehilotcard.co.il/"
+},
+{
 "id": "kehilot-236",
 "card": "kehilot",
 "name": "היימישע תקשורת",
@@ -2247,6 +2264,23 @@
 "terms": "כיסוי עור לטלית ולתפילין: 100 ש״ח הנחה. · בקניית טלית גדול: 100 ש״ח הנחה. · בקניית סט מחזורים מעור: 200 ש״ח הנחה.",
 "method": "תשלום בכרטיס קהילות קארד",
 "logo": "https://kehilotcard.co.il/uploads/photos/1724892562668-648739564-1000201723.jpg",
+"source": "https://kehilotcard.co.il/"
+},
+{
+"id": "kehilot-265",
+"card": "kehilot",
+"name": "עידן 2000",
+"category": "כלי כתיבה וצעצועים",
+"city": "ערד",
+"cities": [
+"ערד"
+],
+"address": "הקנאים 27",
+"discount": 0,
+"type": "הנחה",
+"offer": "ההסדר למתחם ערד בלבד",
+"method": "תשלום בכרטיס קהילות קארד",
+"logo": "https://kehilotcard.co.il/uploads/logo_b0fc173e0faeb3eb1038c6532d4689ca.webp",
 "source": "https://kehilotcard.co.il/"
 },
 {
