@@ -523,6 +523,22 @@
 {
 "id": "gifta-29",
 "card": "gifta",
+"name": "בייבילנד",
+"category": "מוצרי תינוקות",
+"city": "בני ברק",
+"cities": [
+"בני ברק"
+],
+"address": "רחוב רבי עקיבא",
+"discount": 0,
+"type": "מכבד",
+"offer": "מכבד את כרטיס המתנה",
+"method": "תשלום בכרטיס המתנה גיפטא",
+"source": "https://gifta.co.il/"
+},
+{
+"id": "gifta-30",
+"card": "gifta",
 "name": "בלינק",
 "category": "אופנת נשים",
 "city": "רשת · 4 ערים",
@@ -540,7 +556,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-30",
+"id": "gifta-31",
 "card": "gifta",
 "name": "בננה",
 "category": "אופנת נשים",
@@ -560,7 +576,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-31",
+"id": "gifta-32",
 "card": "gifta",
 "name": "ברודווי הלבשה חסידית",
 "category": "אופנת גברים",
@@ -580,7 +596,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-32",
+"id": "gifta-33",
 "card": "gifta",
 "name": "סימפוני",
 "category": "טקסטיל ונדוניה",
@@ -596,7 +612,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-33",
+"id": "gifta-34",
 "card": "gifta",
 "name": "בריליאנט מתנות",
 "category": "כלי בית",
@@ -607,7 +623,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-34",
+"id": "gifta-35",
 "card": "gifta",
 "name": "בשמחות",
 "category": "כלי בית",
@@ -618,7 +634,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-35",
+"id": "gifta-36",
 "card": "gifta",
 "name": "ג'ודי הלבשה אישית",
 "category": "הלבשה אישית",
@@ -635,7 +651,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-36",
+"id": "gifta-37",
 "card": "gifta",
 "name": "גולד בייבי",
 "category": "מוצרי תינוקות",
@@ -652,7 +668,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-37",
+"id": "gifta-38",
 "card": "gifta",
 "name": "גולדיס",
 "category": "אוכל",
@@ -669,7 +685,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-38",
+"id": "gifta-39",
 "card": "gifta",
 "name": "גולף",
 "category": "אופנת נשים",
@@ -721,7 +737,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-39",
+"id": "gifta-40",
 "card": "gifta",
 "name": "גולף אנד קו",
 "category": "כלי בית",
@@ -768,7 +784,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-40",
+"id": "gifta-41",
 "card": "gifta",
 "name": "גולף עודפים",
 "category": "לכל המשפחה",
@@ -779,7 +795,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-41",
+"id": "gifta-42",
 "card": "gifta",
 "name": "גולף קידס",
 "category": "אופנת ילדים",
@@ -839,7 +855,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-42",
+"id": "gifta-43",
 "card": "gifta",
 "name": "נעלי גיל",
 "category": "נעליים",
@@ -857,7 +873,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-43",
+"id": "gifta-44",
 "card": "gifta",
 "name": "גלורי",
 "category": "אופנת ילדים",
@@ -875,7 +891,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-44",
+"id": "gifta-45",
 "card": "gifta",
 "name": "ג'לי בינס",
 "category": "אופנת נשים",
@@ -886,7 +902,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-45",
+"id": "gifta-46",
 "card": "gifta",
 "name": "גלינסקי",
 "category": "יודאיקה",
@@ -902,7 +918,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-46",
+"id": "gifta-47",
 "card": "gifta",
 "name": "גרביים עד הבית",
 "category": "אקססוריז",
@@ -925,7 +941,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-47",
+"id": "gifta-48",
 "card": "gifta",
 "name": "אי המטמון",
 "category": "צעצועים",
@@ -941,7 +957,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-48",
+"id": "gifta-49",
 "card": "gifta",
 "name": "דה בסט",
 "category": "אופנת נשים",
@@ -957,7 +973,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-49",
+"id": "gifta-50",
 "card": "gifta",
 "name": "דה גלרי ג'רוזלם",
 "category": "אופנת נשים",
@@ -968,7 +984,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-50",
+"id": "gifta-51",
 "card": "gifta",
 "name": "דוטצי",
 "category": "כללי",
@@ -979,7 +995,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-51",
+"id": "gifta-52",
 "card": "gifta",
 "name": "דיאמונד טיים",
 "category": "תכשיטים",
@@ -997,7 +1013,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-52",
+"id": "gifta-53",
 "card": "gifta",
 "name": "דרך צלחה",
 "category": "נעליים",
@@ -1008,7 +1024,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-53",
+"id": "gifta-54",
 "card": "gifta",
 "name": "האני בי",
 "category": "אופנת ילדים",
@@ -1024,7 +1040,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-54",
+"id": "gifta-55",
 "card": "gifta",
 "name": "הדס מינילאב",
 "category": "אופנת ילדים",
@@ -1048,7 +1064,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-55",
+"id": "gifta-56",
 "card": "gifta",
 "name": "היינה",
 "category": "אקססוריז",
@@ -1065,7 +1081,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-56",
+"id": "gifta-57",
 "card": "gifta",
 "name": "הכי טוב לבית",
 "category": "חשמל ואלקטרוניקה",
@@ -1081,7 +1097,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-57",
+"id": "gifta-58",
 "card": "gifta",
 "name": "הכל בו בלומנטל הרץ",
 "category": "טמבור",
@@ -1097,7 +1113,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-58",
+"id": "gifta-59",
 "card": "gifta",
 "name": "הכל לבית",
 "category": "עיצוב הבית",
@@ -1108,7 +1124,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-59",
+"id": "gifta-60",
 "card": "gifta",
 "name": "הלבשה למשפחה",
 "category": "כללי",
@@ -1119,7 +1135,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-60",
+"id": "gifta-61",
 "card": "gifta",
 "name": "הלבשה פלוס",
 "category": "אופנת גברים",
@@ -1136,7 +1152,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-61",
+"id": "gifta-62",
 "card": "gifta",
 "name": "בציר",
 "category": "אוכל",
@@ -1152,7 +1168,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-62",
+"id": "gifta-63",
 "card": "gifta",
 "name": "הקולינריום",
 "category": "אוכל",
@@ -1169,7 +1185,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-63",
+"id": "gifta-64",
 "card": "gifta",
 "name": "ובר",
 "category": "טמבור",
@@ -1185,7 +1201,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-64",
+"id": "gifta-65",
 "card": "gifta",
 "name": "וופל בר",
 "category": "אוכל",
@@ -1203,7 +1219,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-65",
+"id": "gifta-66",
 "card": "gifta",
 "name": "אורדמן",
 "category": "אופנת נשים",
@@ -1223,7 +1239,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-66",
+"id": "gifta-67",
 "card": "gifta",
 "name": "חיה תכשיטים",
 "category": "תכשיטים",
@@ -1240,7 +1256,19 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-67",
+"id": "gifta-68",
+"card": "gifta",
+"name": "חלום של צעצוע",
+"category": "צעצועים",
+"discount": 0,
+"type": "מכבד",
+"offer": "מכבד את כרטיס המתנה",
+"method": "תשלום בכרטיס המתנה גיפטא",
+"site": "https://toysdream.co.il/",
+"source": "https://gifta.co.il/"
+},
+{
+"id": "gifta-69",
 "card": "gifta",
 "name": "חלום שלי",
 "category": "מתנות",
@@ -1256,7 +1284,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-68",
+"id": "gifta-70",
 "card": "gifta",
 "name": "חן פאשן",
 "category": "אופנת נשים",
@@ -1279,7 +1307,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-69",
+"id": "gifta-71",
 "card": "gifta",
 "name": "חן פלוס",
 "category": "אופנת נשים",
@@ -1295,7 +1323,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-70",
+"id": "gifta-72",
 "card": "gifta",
 "name": "סנטר הלבשה בעלזא",
 "category": "לכל המשפחה",
@@ -1312,7 +1340,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-71",
+"id": "gifta-73",
 "card": "gifta",
 "name": "חשמל גוטליב",
 "category": "חשמל ואלקטרוניקה",
@@ -1328,7 +1356,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-72",
+"id": "gifta-74",
 "card": "gifta",
 "name": "חשמל רוזנברג",
 "category": "חשמל ואלקטרוניקה",
@@ -1344,7 +1372,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-73",
+"id": "gifta-75",
 "card": "gifta",
 "name": "טיימס שעונים",
 "category": "שעונים",
@@ -1355,7 +1383,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-74",
+"id": "gifta-76",
 "card": "gifta",
 "name": "טיפ טופ",
 "category": "אופנת ילדים",
@@ -1374,7 +1402,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-75",
+"id": "gifta-77",
 "card": "gifta",
 "name": "טמבור המרכז אורות",
 "category": "עיצוב הבית",
@@ -1390,7 +1418,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-76",
+"id": "gifta-78",
 "card": "gifta",
 "name": "יהלום",
 "category": "תכשיטים",
@@ -1401,7 +1429,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-77",
+"id": "gifta-79",
 "card": "gifta",
 "name": "ילדים משחקים",
 "category": "צעצועים",
@@ -1412,7 +1440,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-78",
+"id": "gifta-80",
 "card": "gifta",
 "name": "יסכה",
 "category": "אופנת נשים",
@@ -1430,7 +1458,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-79",
+"id": "gifta-81",
 "card": "gifta",
 "name": "ליידיס",
 "category": "הלבשה אישית",
@@ -1446,7 +1474,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-80",
+"id": "gifta-82",
 "card": "gifta",
 "name": "יפה נוף",
 "category": "ספרים",
@@ -1477,7 +1505,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-81",
+"id": "gifta-83",
 "card": "gifta",
 "name": "יצא לאור",
 "category": "עיצוב הבית",
@@ -1488,7 +1516,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-82",
+"id": "gifta-84",
 "card": "gifta",
 "name": "יריד ביתר",
 "category": "חשמל ואלקטרוניקה",
@@ -1505,7 +1533,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-83",
+"id": "gifta-85",
 "card": "gifta",
 "name": "עולם הפלא",
 "category": "חלוקים",
@@ -1521,7 +1549,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-84",
+"id": "gifta-86",
 "card": "gifta",
 "name": "כיתן",
 "category": "טקסטיל ונדוניה",
@@ -1552,7 +1580,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-85",
+"id": "gifta-87",
 "card": "gifta",
 "name": "כלבו בר אילן",
 "category": "כלבו",
@@ -1568,7 +1596,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-86",
+"id": "gifta-88",
 "card": "gifta",
 "name": "כלבו רוטשילד",
 "category": "טמבור",
@@ -1587,7 +1615,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-87",
+"id": "gifta-89",
 "card": "gifta",
 "name": "לאומית",
 "category": "כללי",
@@ -1598,7 +1626,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-88",
+"id": "gifta-90",
 "card": "gifta",
 "name": "לדורות יודאיקה מבית משכן התכלת",
 "category": "יודאיקה",
@@ -1610,7 +1638,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-89",
+"id": "gifta-91",
 "card": "gifta",
 "name": "לה בורסה",
 "category": "תיקים",
@@ -1627,7 +1655,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-90",
+"id": "gifta-92",
 "card": "gifta",
 "name": "לי אנד לה",
 "category": "אופנת נשים",
@@ -1644,7 +1672,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-91",
+"id": "gifta-93",
 "card": "gifta",
 "name": "ליבוביץ",
 "category": "אופנת גברים",
@@ -1669,7 +1697,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-92",
+"id": "gifta-94",
 "card": "gifta",
 "name": "ליבי",
 "category": "כללי",
@@ -1680,7 +1708,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-93",
+"id": "gifta-95",
 "card": "gifta",
 "name": "לידר",
 "category": "אופנת ילדים",
@@ -1725,7 +1753,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-94",
+"id": "gifta-96",
 "card": "gifta",
 "name": "ליזרוביץ",
 "category": "אוכל",
@@ -1741,7 +1769,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-95",
+"id": "gifta-97",
 "card": "gifta",
 "name": "לייקרה",
 "category": "אקססוריז",
@@ -1757,7 +1785,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-96",
+"id": "gifta-98",
 "card": "gifta",
 "name": "ליסה",
 "category": "טקסטיל ונדוניה",
@@ -1773,7 +1801,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-97",
+"id": "gifta-99",
 "card": "gifta",
 "name": "מנטור",
 "category": "אופנת גברים",
@@ -1791,7 +1819,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-98",
+"id": "gifta-100",
 "card": "gifta",
 "name": "מדוגם",
 "category": "אקססוריז",
@@ -1802,7 +1830,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-99",
+"id": "gifta-101",
 "card": "gifta",
 "name": "מוקסין",
 "category": "נעליים",
@@ -1813,7 +1841,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-100",
+"id": "gifta-102",
 "card": "gifta",
 "name": "פקטורי קידס, מרכז התתים, וורו",
 "category": "אופנת גברים",
@@ -1824,7 +1852,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-101",
+"id": "gifta-103",
 "card": "gifta",
 "name": "מורנינג",
 "category": "טקסטיל ונדוניה",
@@ -1835,7 +1863,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-102",
+"id": "gifta-104",
 "card": "gifta",
 "name": "מזל חזוט",
 "category": "אופנת נשים",
@@ -1857,7 +1885,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-103",
+"id": "gifta-105",
 "card": "gifta",
 "name": "מיגייט",
 "category": "נעליים",
@@ -1868,7 +1896,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-104",
+"id": "gifta-106",
 "card": "gifta",
 "name": "מיין שיך",
 "category": "נעליים",
@@ -1889,7 +1917,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-105",
+"id": "gifta-107",
 "card": "gifta",
 "name": "מילא",
 "category": "אופנת נשים",
@@ -1911,7 +1939,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-106",
+"id": "gifta-108",
 "card": "gifta",
 "name": "מילר",
 "category": "יודאיקה",
@@ -1928,7 +1956,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-107",
+"id": "gifta-109",
 "card": "gifta",
 "name": "מימה שמלות אירוח",
 "category": "אופנת נשים",
@@ -1944,7 +1972,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-108",
+"id": "gifta-110",
 "card": "gifta",
 "name": "מיניסט",
 "category": "אופנת ילדים",
@@ -1959,7 +1987,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-109",
+"id": "gifta-111",
 "card": "gifta",
 "name": "מיקסר",
 "category": "חשמל ואלקטרוניקה",
@@ -1970,7 +1998,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-110",
+"id": "gifta-112",
 "card": "gifta",
 "name": "מיקסר מוצרי חשמל- צפת",
 "category": "כללי",
@@ -1981,7 +2009,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-111",
+"id": "gifta-113",
 "card": "gifta",
 "name": "מכף רגל/הד אובר הילס",
 "category": "אופנת נשים",
@@ -1999,7 +2027,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-112",
+"id": "gifta-114",
 "card": "gifta",
 "name": "פמילי פאשן",
 "category": "לכל המשפחה",
@@ -2015,7 +2043,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-113",
+"id": "gifta-115",
 "card": "gifta",
 "name": "מלכות וקסברגר",
 "category": "יודאיקה",
@@ -2032,7 +2060,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-114",
+"id": "gifta-116",
 "card": "gifta",
 "name": "מלנז'",
 "category": "אופנת ילדים",
@@ -2053,7 +2081,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-115",
+"id": "gifta-117",
 "card": "gifta",
 "name": "מעיין שטוב",
 "category": "הלבשה אישית",
@@ -2069,7 +2097,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-116",
+"id": "gifta-118",
 "card": "gifta",
 "name": "מצעי עילית",
 "category": "טקסטיל ונדוניה",
@@ -2085,7 +2113,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-117",
+"id": "gifta-119",
 "card": "gifta",
 "name": "מצעית",
 "category": "טקסטיל ונדוניה",
@@ -2102,7 +2130,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-118",
+"id": "gifta-120",
 "card": "gifta",
 "name": "מקימי",
 "category": "אופנת נשים",
@@ -2125,7 +2153,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-119",
+"id": "gifta-121",
 "card": "gifta",
 "name": "מרכז התתים בני ברק",
 "category": "כללי",
@@ -2136,10 +2164,10 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-120",
+"id": "gifta-122",
 "card": "gifta",
 "name": "מרקיז",
-"category": "אופנת ילדים",
+"category": "תכשיטים",
 "city": "רשת · 3 ערים",
 "cities": [
 "ירושלים",
@@ -2154,7 +2182,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-121",
+"id": "gifta-123",
 "card": "gifta",
 "name": "משכן התכלת",
 "category": "יודאיקה",
@@ -2186,7 +2214,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-122",
+"id": "gifta-124",
 "card": "gifta",
 "name": "אוצרות הלבשה",
 "category": "לכל המשפחה",
@@ -2197,7 +2225,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-123",
+"id": "gifta-125",
 "card": "gifta",
 "name": "מתאים לי",
 "category": "אקססוריז",
@@ -2208,7 +2236,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-124",
+"id": "gifta-126",
 "card": "gifta",
 "name": "מתגים",
 "category": "חשמל ואלקטרוניקה",
@@ -2228,7 +2256,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-125",
+"id": "gifta-127",
 "card": "gifta",
 "name": "נועה קידס אנד הום",
 "category": "אופנת ילדים",
@@ -2246,7 +2274,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-126",
+"id": "gifta-128",
 "card": "gifta",
 "name": "ניו בורן",
 "category": "מוצרי תינוקות",
@@ -2265,7 +2293,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-127",
+"id": "gifta-129",
 "card": "gifta",
 "name": "מקסיגו",
 "category": "אופנת נשים",
@@ -2276,7 +2304,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-128",
+"id": "gifta-130",
 "card": "gifta",
 "name": "ניו שוז",
 "category": "נעליים",
@@ -2292,7 +2320,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-129",
+"id": "gifta-131",
 "card": "gifta",
 "name": "נסגל",
 "category": "תכשיטים",
@@ -2308,7 +2336,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-130",
+"id": "gifta-132",
 "card": "gifta",
 "name": "נעלי מרטי",
 "category": "נעליים",
@@ -2329,7 +2357,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-131",
+"id": "gifta-133",
 "card": "gifta",
 "name": "נעלי קנגרו",
 "category": "נעליים",
@@ -2347,7 +2375,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-132",
+"id": "gifta-134",
 "card": "gifta",
 "name": "סאטן",
 "category": "טקסטיל ונדוניה",
@@ -2358,7 +2386,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-133",
+"id": "gifta-135",
 "card": "gifta",
 "name": "סאנשיין צעצועים",
 "category": "צעצועים",
@@ -2374,7 +2402,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-134",
+"id": "gifta-136",
 "card": "gifta",
 "name": "סבון - גולף",
 "category": "אקססוריז",
@@ -2400,7 +2428,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-135",
+"id": "gifta-137",
 "card": "gifta",
 "name": "סושי אנד בייגל",
 "category": "אוכל",
@@ -2417,7 +2445,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-136",
+"id": "gifta-138",
 "card": "gifta",
 "name": "סושי בר צור הדסה בע\"מ",
 "category": "כללי",
@@ -2428,7 +2456,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-137",
+"id": "gifta-139",
 "card": "gifta",
 "name": "סושי טוקיו",
 "category": "אוכל",
@@ -2445,7 +2473,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-138",
+"id": "gifta-140",
 "card": "gifta",
 "name": "סושי טיים",
 "category": "אוכל",
@@ -2461,7 +2489,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-139",
+"id": "gifta-141",
 "card": "gifta",
 "name": "סטייליש מרכז הנדוניה והטקסטיל",
 "category": "קוסמטיקה",
@@ -2481,7 +2509,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-140",
+"id": "gifta-142",
 "card": "gifta",
 "name": "סטפס",
 "category": "נעליים",
@@ -2498,7 +2526,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-141",
+"id": "gifta-143",
 "card": "gifta",
 "name": "סטראצ'",
 "category": "אקססוריז",
@@ -2509,7 +2537,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-142",
+"id": "gifta-144",
 "card": "gifta",
 "name": "סטרצ'",
 "category": "כללי",
@@ -2520,7 +2548,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-143",
+"id": "gifta-145",
 "card": "gifta",
 "name": "ספיישלי",
 "category": "?",
@@ -2531,7 +2559,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-144",
+"id": "gifta-146",
 "card": "gifta",
 "name": "עלי כותרת",
 "category": "כלי בית",
@@ -2542,7 +2570,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-145",
+"id": "gifta-147",
 "card": "gifta",
 "name": "ענק המשחק",
 "category": "צעצועים",
@@ -2559,7 +2587,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-146",
+"id": "gifta-148",
 "card": "gifta",
 "name": "פאפאיה",
 "category": "נעליים",
@@ -2605,7 +2633,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-147",
+"id": "gifta-149",
 "card": "gifta",
 "name": "פולגת",
 "category": "אופנת גברים",
@@ -2631,7 +2659,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-148",
+"id": "gifta-150",
 "card": "gifta",
 "name": "פורור",
 "category": "אופנת גברים",
@@ -2650,7 +2678,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-149",
+"id": "gifta-151",
 "card": "gifta",
 "name": "פיינשילד",
 "category": "תכשיטים",
@@ -2666,7 +2694,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-150",
+"id": "gifta-152",
 "card": "gifta",
 "name": "פינתה גלידה",
 "category": "אוכל",
@@ -2684,7 +2712,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-151",
+"id": "gifta-153",
 "card": "gifta",
 "name": "פרינסס",
 "category": "קוסמטיקה",
@@ -2700,7 +2728,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-152",
+"id": "gifta-154",
 "card": "gifta",
 "name": "פיצה אורי",
 "category": "אוכל",
@@ -2720,7 +2748,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-153",
+"id": "gifta-155",
 "card": "gifta",
 "name": "פנינת החלוק",
 "category": "חלוקים",
@@ -2736,7 +2764,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-154",
+"id": "gifta-156",
 "card": "gifta",
 "name": "פסגות",
 "category": "כללי",
@@ -2747,7 +2775,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-155",
+"id": "gifta-157",
 "card": "gifta",
 "name": "פסיפלורה",
 "category": "נעליים",
@@ -2763,7 +2791,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-156",
+"id": "gifta-158",
 "card": "gifta",
 "name": "פרסטר",
 "category": "אופנת גברים",
@@ -2786,7 +2814,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-157",
+"id": "gifta-159",
 "card": "gifta",
 "name": "צעדי בריאות",
 "category": "נעליים",
@@ -2803,7 +2831,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-158",
+"id": "gifta-160",
 "card": "gifta",
 "name": "צרכניית הלבשה",
 "category": "כללי",
@@ -2820,7 +2848,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-159",
+"id": "gifta-161",
 "card": "gifta",
 "name": "קאזה בלה",
 "category": "עיצוב הבית",
@@ -2838,7 +2866,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-160",
+"id": "gifta-162",
 "card": "gifta",
 "name": "קבוצת נווה יעקב",
 "category": "כללי",
@@ -2849,7 +2877,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-161",
+"id": "gifta-163",
 "card": "gifta",
 "name": "קומיקס",
 "category": "ספרים",
@@ -2866,7 +2894,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-162",
+"id": "gifta-164",
 "card": "gifta",
 "name": "קידישיק",
 "category": "אופנת ילדים",
@@ -2895,7 +2923,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-163",
+"id": "gifta-165",
 "card": "gifta",
 "name": "קייבי פאשן KB",
 "category": "אופנת ילדים",
@@ -2918,7 +2946,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-164",
+"id": "gifta-166",
 "card": "gifta",
 "name": "קינדרטויס",
 "category": "צעצועים",
@@ -2936,7 +2964,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-165",
+"id": "gifta-167",
 "card": "gifta",
 "name": "קניון רפאלי",
 "category": "חשמל ואלקטרוניקה",
@@ -2955,7 +2983,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-166",
+"id": "gifta-168",
 "card": "gifta",
 "name": "קניתי אצל צביקה",
 "category": "חשמל ואלקטרוניקה",
@@ -2966,7 +2994,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-167",
+"id": "gifta-169",
 "card": "gifta",
 "name": "פיין טופ",
 "category": "חלוקים",
@@ -2983,7 +3011,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-168",
+"id": "gifta-170",
 "card": "gifta",
 "name": "רפאלי אשדוד",
 "category": "כלי בית",
@@ -2999,7 +3027,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-169",
+"id": "gifta-171",
 "card": "gifta",
 "name": "שאנטי",
 "category": "חלוקים",
@@ -3015,7 +3043,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-170",
+"id": "gifta-172",
 "card": "gifta",
 "name": "שהחיינו קולורס",
 "category": "טקסטיל ונדוניה",
@@ -3033,7 +3061,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-171",
+"id": "gifta-173",
 "card": "gifta",
 "name": "שוזים",
 "category": "נעליים",
@@ -3050,7 +3078,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-172",
+"id": "gifta-174",
 "card": "gifta",
 "name": "שמחונים",
 "category": "יודאיקה",
@@ -3068,7 +3096,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-173",
+"id": "gifta-175",
 "card": "gifta",
 "name": "סקול",
 "category": "תלבושת",
@@ -3089,7 +3117,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-174",
+"id": "gifta-176",
 "card": "gifta",
 "name": "שרייבר",
 "category": "לכל המשפחה",
@@ -3105,7 +3133,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-175",
+"id": "gifta-177",
 "card": "gifta",
 "name": "סיליפלוס",
 "category": "כלי בית",
@@ -3122,7 +3150,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-176",
+"id": "gifta-178",
 "card": "gifta",
 "name": "איצקוביץ",
 "category": "תכשיטים",
@@ -3138,7 +3166,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-177",
+"id": "gifta-179",
 "card": "gifta",
 "name": "תכשיק",
 "category": "תכשיטים",
@@ -3158,7 +3186,7 @@
 "source": "https://gifta.co.il/"
 },
 {
-"id": "gifta-178",
+"id": "gifta-180",
 "card": "gifta",
 "name": "צורף",
 "category": "חשמל ואלקטרוניקה",
