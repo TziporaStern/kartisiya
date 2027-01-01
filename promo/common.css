@@ -1,0 +1,7 @@
+:root{--navy:#0f2f6b;--blue:#1c56b8;--gold:#f4b740;--cream:#fff8ea;--ink:#14233f;--green:#0e6b57;--red:#c2410c;--plum:#7a1f3d}
+*{box-sizing:border-box;margin:0}body{font-family:Assistant;color:var(--ink);direction:rtl;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,.d{font-family:"Secular One";font-weight:400;line-height:1.08}
+.tk{position:absolute;border-radius:5.5% / 9%;background:var(--c);color:var(--t,#fff)}
+.tk svg{display:block;width:100%;height:100%}
+.brand{display:flex;align-items:center;gap:.35em;font-family:"Secular One"}.brand svg{width:1.45em;height:1.05em}
+.qr{background:#fff;padding:.5em;border-radius:.7em;line-height:0}.qr svg{width:100%;height:auto}
