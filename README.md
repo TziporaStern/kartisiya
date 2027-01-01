@@ -12,7 +12,8 @@
 | `tools/core.js` | חיפוש משותף למענה במייל ובטלפון |
 | `deploy/` | נוצר בבנייה: `server.gs` ו-`phone.js`, מוכנים להדבקה |
 | `meta/first_seen.json` | מתי כל חנות הופיעה לראשונה, לתגית "חדש" |
-| `docs/` | [מצב הפרויקט](docs/STATUS.md) ו[הפעלת החשבונות](docs/SETUP.md) |
+| `docs/` | [מצב הפרויקט](docs/STATUS.md), [הפעלת החשבונות](docs/SETUP.md), [פרסומות](docs/ADS.md), [אבטחה](docs/SECURITY.md) ו[חיבור למנפיקים](docs/FEED.md) |
+| `ads/` | הפרסומות והמחירון. מנהלים דרך `admin.html` |
 | `data/*.json` | הנתונים, קובץ לכל כרטיס |
 | `scripts/` | המרת רשימות ה-PDF וה-API לנתונים, ובניית האתר |
 | `vendor/` | ספריות האקסל וה-PDF, לגרסת האופליין |

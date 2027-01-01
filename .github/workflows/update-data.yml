@@ -1,52 +1,107 @@
 name: עדכון נתונים לילי
+# 03:00 every night in Israel. The reason for the hourly triggers is in scripts/clock.sh.
 on:
   schedule:
-    # 00:07 every night in Israel. GitHub schedules in UTC, so there is one line per clock
-    # and the "clock" job lets only the matching one through (GitHub may start runs late).
-    - cron: "7 22 * * *"  # winter (UTC+2)
-    - cron: "7 21 * * *"  # summer (UTC+3)
+    - cron: "37 15-23 * * *"
+    - cron: "37 0-3 * * *"
   workflow_dispatch:
-permissions:
-  contents: write
+permissions: {}
 concurrency:
   group: update-data
 jobs:
   clock:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
     outputs:
       run: ${{ steps.c.outputs.run }}
     steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
       - id: c
         env:
-          SCHEDULE: ${{ github.event.schedule }}
+          EVENT: ${{ github.event_name }}
         run: |
-          case "$SCHEDULE $(TZ=Asia/Jerusalem date +%z)" in
-            " "*|"7 22 * * * +0200"|"7 21 * * * +0300") echo "run=true" >> "$GITHUB_OUTPUT" ;;
-            *) echo "run=false" >> "$GITHUB_OUTPUT" ;;
-          esac
-  update:
+          if [ "$EVENT" = workflow_dispatch ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          last=$(python3 -c "import json;print(json.load(open('meta/updates.json')).get('run',''))" 2>/dev/null || true)
+          bash scripts/clock.sh "$last" >> "$GITHUB_OUTPUT"
+
+  # Reads the issuers' sites with a browser and parses outside files. Has no write access and no token on disk.
+  fetch:
     needs: clock
     if: needs.clock.outputs.run == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
       # same interpreter that runs the scripts (plain pip installed into another Python)
       - run: python3 -m pip install pdfplumber==0.11.4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
-      - run: npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: npm install --no-save --ignore-scripts playwright@1.49.1 && npx playwright install --with-deps chromium
       - run: python3 scripts/fetch_sources.py
       - run: python3 scripts/update_data.py
       - run: python3 scripts/track_new.py
       - run: python3 scripts/build.py
+      - run: tar -cf update.tar data meta raw/*.json raw/stale.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: update
+          path: update.tar
+          retention-days: 3
+
+  # Writes to the repository. Takes only data files from the previous job, and runs none of them.
+  save:
+    needs: fetch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+      actions: write  # to start the deployment
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: update
+          path: incoming
       - name: שמירת השינויים
         run: |
+          mkdir clean && tar -xf incoming/update.tar -C clean --no-same-owner
+          test -z "$(find clean -type l)"
+          for f in $(cd clean && find data meta raw -maxdepth 1 -name '*.json' ! -name result.json); do
+            python3 -I -c "import json,sys;json.load(open(sys.argv[1],encoding='utf-8'))" "clean/$f"
+            cp "clean/$f" "$f"
+          done
           git config user.name "kartisiya-bot"
           git config user.email "kartisiya-bot@users.noreply.github.com"
           git add data raw meta
-          if git diff --cached --quiet; then echo "אין שינויים"; else git commit -m "עדכון נתונים אוטומטי" && git push; fi
+          if git diff --cached --quiet; then echo "אין שינויים"; else git commit -m "עדכון נתונים אוטומטי" && git pull --rebase && git push; fi
+      - run: gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+      # a list that could not be read for three days opens an issue, and GitHub sends the owner an email about it
+      - name: התראה על רשימה שלא מתעדכנת
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          stale=$(tr -cd 'a-z\n' < clean/raw/stale.txt | paste -sd ' ')
+          open=$(gh issue list --state open --search '"רשימות שלא מתעדכנות" in:title' --json number -q '.[0].number')
+          if [ -n "$stale" ] && [ -z "$open" ]; then gh issue create --title "רשימות שלא מתעדכנות" --body "לא נקראו שלושה ימים או יותר: $stale. האתר מציג את הגרסה האחרונה שנקראה."; fi
+          if [ -z "$stale" ] && [ -n "$open" ]; then gh issue close "$open" --comment "כל הרשימות מתעדכנות שוב."; fi

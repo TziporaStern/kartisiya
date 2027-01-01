@@ -19,17 +19,20 @@
 4. את ה-Client ID שמים ב-`googleClientId`, וגם במאפייני הסקריפט בשם `GOOGLE_CLIENT_ID`. ה-Client secret לא נדרש.
 
 ## 3. טלפון
-1. ב-https://dash.cloudflare.com ← Workers ← Create Worker. מדביקים את כל [`deploy/phone.js`](../deploy/phone.js) ולוחצים Deploy.
+1. ב-https://dash.cloudflare.com ← Workers ← Create Worker. מדביקים את כל [`deploy/phone.js`](../deploy/phone.js) ולוחצים Deploy. ב-Settings ← Variables and Secrets מוסיפים Secret בשם `KEY` עם רצף אקראי ארוך.
 2. במערכת של ימות המשיח יוצרים שלוחה עם ההגדרות:
    ```
    type=api
-   api_link=https://<כתובת ה-Worker>
+   api_link=https://<כתובת ה-Worker>/?key=<אותו רצף>
    api_hangup_send=no
    ```
 3. מחייגים ובודקים את שלושת התפריטים. זיהוי דיבור (חיפוש לפי שם) דורש יחידות במערכת.
 4. את המספר שמים ב-`infoPhone`.
 
 המענה הטלפוני נבדק מול התחביר המתועד, ועדיין לא בשיחה אמיתית.
+
+## פרסומות
+דף הניהול והמדריך: [docs/ADS.md](ADS.md)
 
 ## דיוור
 בגיליון, בלשונית `mailing`: נושא, תוכן, ובסטטוס `לשליחה`. מריצים `sendMailing` בעורך הסקריפט. המייל יוצא רק למי שאישר, עם המילה "פרסומת" בנושא וקישור הסרה. יש מכסה יומית של גוגל, ואם היא נגמרת מריצים שוב למחרת.

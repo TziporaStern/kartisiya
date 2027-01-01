@@ -1,0 +1,7 @@
+.smart-btn{margin-bottom:12px;border-color:var(--accent);color:var(--accent);white-space:normal;text-align:right}
+.empty-help{display:grid;gap:10px;justify-items:center;margin-top:12px}
+.alert.good{border-color:var(--good)}
+.skip{position:absolute;inset-inline-start:-9999px}.skip:focus{inset-inline-start:12px;top:12px;z-index:99;background:var(--surface);padding:10px 16px;border-radius:8px;border:2px solid var(--accent)}
+.more-cards summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent);padding:6px 0;width:max-content}
+.more-cards[open] summary{margin-bottom:8px}
+.city-row{display:flex;gap:6px}.city-row select{flex:1;min-width:0}.city-row .btn{padding:8px 10px}

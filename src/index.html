@@ -1,8 +1,19 @@
 <title>כרטיסיה</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap">
 <style>
+/*FONTS*/
+@font-face{font-family:"Assistant";font-weight:400;font-display:swap;src:url(fonts/assistant-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Assistant";font-weight:400;font-display:swap;src:url(fonts/assistant-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Assistant";font-weight:600;font-display:swap;src:url(fonts/assistant-hebrew-600-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Assistant";font-weight:600;font-display:swap;src:url(fonts/assistant-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Assistant";font-weight:700;font-display:swap;src:url(fonts/assistant-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Assistant";font-weight:700;font-display:swap;src:url(fonts/assistant-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Assistant";font-weight:800;font-display:swap;src:url(fonts/assistant-hebrew-800-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Assistant";font-weight:800;font-display:swap;src:url(fonts/assistant-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Secular One";font-weight:400;font-display:swap;src:url(fonts/secular-one-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Secular One";font-weight:400;font-display:swap;src:url(fonts/secular-one-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+/*END FONTS*/
+
 /* Layout: sticky search band → "my cards" wallet strip → filters rail + coupon-stub grid. RTL. */
 :root{
   --bg:#f3f6fa; --surface:#ffffff; --surface-2:#e9eef6; --ink:#0f213b; --muted:#5a6a82; --line:#d6deea;
@@ -88,8 +99,6 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backgroun
 .seg{display:flex;background:var(--surface-2);border-radius:9px;padding:3px;gap:3px}
 .seg button{flex:1;border:0;background:transparent;padding:6px 4px;border-radius:7px;font-size:13px;font-weight:600;color:var(--muted)}
 .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
-.ad{border:1px dashed var(--line);border-radius:var(--r);padding:18px;text-align:center;color:var(--muted);font-size:13px;background:repeating-linear-gradient(-45deg,transparent 0 10px,color-mix(in srgb,var(--line) 35%,transparent) 10px 11px)}
-.ad b{display:block;font-family:var(--f-display);font-weight:400;font-size:15px;color:var(--ink)}
 
 /* toolbar */
 .toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -194,7 +203,6 @@ footer .linkbtn:hover{text-decoration:underline}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px 0}
 .tabs button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
 .tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.ad .adlabel{display:inline-block;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-bottom:4px}
 .big-offer .pct,table.list td.num{direction:ltr;unicode-bidi:isolate}
 #pdfStage{position:fixed;left:-20000px;top:0;width:1050px;background:#fff;color:#111;direction:rtl;font-family:var(--f-body);padding:28px}
 #pdfStage h1{font-family:var(--f-display);font-size:28px;color:#1c56b8}
@@ -202,9 +210,12 @@ footer .linkbtn:hover{text-decoration:underline}
 #pdfStage th,#pdfStage td{border:1px solid #c9d3e2;padding:6px 8px;text-align:right;vertical-align:top}
 #pdfStage th{background:#e9eef6}
 /*FEATURES_CSS*/
+/*ADS_CSS*/
+/*SMART_CSS*/
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
+<a class="skip" href="#results">דילוג לתוצאות</a>
 <a class="skip" href="#results">דילוג לתוצאות</a>
 <header class="top">
   <div class="wrap">
@@ -228,6 +239,7 @@ footer .linkbtn:hover{text-decoration:underline}
         <button class="btn" id="btnPrint" type="button">הדפסה</button>
         <button class="btn" id="btnOffline" type="button" title="קובץ אחד שנפתח בכל דפדפן, גם בלי אינטרנט">הורדת האתר לשימוש אופליין</button>
         <button class="btn" id="btnTransfer" type="button">העברת ההגדרות למכשיר אחר</button>
+        <button class="btn" id="btnWipe" type="button">מחיקת המידע שלי מהדפדפן</button>
         <button class="btn" id="btnAdmin" type="button">ניהול נתונים</button>
       </div></details>
     </div>
@@ -256,7 +268,7 @@ footer .linkbtn:hover{text-decoration:underline}
   <aside class="rail" id="rail" aria-label="סינון">
     <h3>סינון</h3>
     <div class="field"><label for="fCat">קטגוריה</label><select id="fCat"></select></div>
-    <div class="field"><label for="fCity">עיר</label><select id="fCity"></select></div>
+    <div class="field"><label for="fCity">עיר</label><div class="city-row"><select id="fCity"></select><button class="btn" type="button" id="nearBtn" title="העיר הקרובה אליי">הקרובה אליי</button></div></div>
     <div class="field"><label for="fCard">כרטיס / מועדון</label><select id="fCard"></select></div>
     <div class="field">
       <span class="flabel">סוג הטבה</span>
@@ -284,7 +296,7 @@ footer .linkbtn:hover{text-decoration:underline}
     <label class="toggle"><input type="checkbox" id="fNew"> חנויות חדשות בלבד</label>
     <label class="toggle"><input type="checkbox" id="fFav"> מועדפים בלבד</label>
     <button class="btn ghost" type="button" id="resetF">ניקוי סינון</button>
-    <div class="ad" aria-label="שטח פרסום"><span class="adlabel">פרסומת</span><b>מקום לפרסום</b>פרסום כאן תומך בהמשך פיתוח האתר</div>
+    <aside data-slot="side" aria-label="פרסומת"></aside>
   </aside>
 
   <main style="min-width:0">
@@ -305,10 +317,11 @@ footer .linkbtn:hover{text-decoration:underline}
         <button type="button" data-v="table" aria-pressed="false">טבלה</button>
       </div>
     </div>
+    <div id="smart" aria-live="polite"></div>
     <div class="chips sups" id="sups" role="group" aria-label="תחומים"></div>
     <div class="active-filters" id="activeF"></div>
     <div id="results"></div>
-    <div class="ad" style="margin-top:18px" aria-label="שטח פרסום"><span class="adlabel">פרסומת</span><b>מקום לפרסום</b>באנר רחב לתמיכה באתר</div>
+    <aside data-slot="wide" aria-label="פרסומת" style="margin-top:18px"></aside>
   </main>
 </div>
 
@@ -403,7 +416,7 @@ const SITE = {
   name: "כרטיסיה",
   builderName: "סטאר-קוד",            // שם המוצג בקרדיט
   builderUrl: "https://github.com/TziporaStern", // קישור לחשבון הגיטהאב
-  builderLogo: "https://github.com/TziporaStern.png?size=96", // קישור ללוגו (ריק = ראשי תיבות)
+  builderLogo: "",                    // קישור ללוגו (ריק = בלי תמונה)
   contactEmail: "",                   // כתובת ליצירת קשר (מוצגת לציבור; ריק = לא מוצגת)
   googleClientId: "",                 // מזהה הכניסה עם גוגל (docs/SETUP.md). ריק = בלי כניסה
   apiUrl: "",                         // כתובת ה-Web App של tools/server.gs. ריק = בלי שרת
@@ -453,6 +466,7 @@ const CARDS = [
 const GROUPS = [["חרדי","כרטיסי הנחה לציבור החרדי"],["מתנה-חרדי","כרטיסי מתנה וקנייה בציבור החרדי"],["מועדון","מועדונים וארגונים"],["אשראי","כרטיסי אשראי"],["מתנה","כרטיסי מתנה וזיכוי"]];
 /* כרטיסים ברשימת "hidden" שב-sources.json לא מוצגים */
 for(let i=CARDS.length;i--;)if((window.KARTISIYA_HIDDEN||[]).includes(CARDS[i].id))CARDS.splice(i,1);
+for(const c of CARDS){const d=(window.KARTISIYA_UPDATED||{})[c.id];if(d)c.updated=d.split("-").reverse().join(".")}
 const cardById = Object.fromEntries(CARDS.map(c=>[c.id,c]));
 const cardByName = n => CARDS.find(c=>c.name===n || c.name.split(" (")[0]===n || c.name.split(" –")[0]===n);
 
@@ -465,7 +479,7 @@ document.querySelectorAll('script[id^="data-"]').forEach(s=>{try{JSON.parse(s.te
 
 /* ===== state ===== */
 const LS = {get(k,d){try{const v=localStorage.getItem("kartisiya:"+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem("kartisiya:"+k,JSON.stringify(v))}catch{}}};
-let EXTRA = LS.get("extra", []);
+let EXTRA = LS.get("extra", []);EXTRA=Array.isArray(EXTRA)?EXTRA.filter(d=>d&&typeof d==="object"&&typeof d.name==="string"&&typeof d.id==="string"):[];
 let DATA = OFFICIAL.concat(EXTRA);
 try{localStorage.removeItem("kartisiya:data")}catch{}
 let mine = new Set(LS.get("mine", []).filter(id=>cardById[id]||String(id).startsWith("c_")));
@@ -482,9 +496,11 @@ const toast = m=>{const t=$("#toast");t.textContent=m;try{t.hidePopover?.();t.sh
 /* ===== wallet ===== */
 function renderWallet(){
   const counts={};DATA.forEach(d=>counts[d.card]=(counts[d.card]||0)+1);
-  $("#groups").innerHTML = GROUPS.map(([g,label])=>`<div><div class="group-label">${label}</div><div class="chips">${
-    CARDS.filter(c=>c.group===g).map(c=>`<button type="button" class="chip" style="--c:${c.color}" data-card="${c.id}" aria-pressed="${mine.has(c.id)}"><span class="dot"></span>${esc(c.name)}${counts[c.id]?`<span class="n">${counts[c.id]}</span>`:""}</button>`).join("")
-  }</div></div>`).join("");
+  const chip=c=>`<button type="button" class="chip" style="--c:${c.color}" data-card="${esc(c.id)}" aria-pressed="${mine.has(c.id)}"><span class="dot"></span>${esc(c.name)}${counts[c.id]?`<span class="n">${counts[c.id]}</span>`:""}</button>`;
+  const main=c=>counts[c.id]||mine.has(c.id)||c.checkUrl;
+  const block=(keep,cls)=>GROUPS.map(([g,label])=>{const l=CARDS.filter(c=>c.group===g&&keep(c));return l.length?`<div><div class="group-label">${label}</div><div class="chips">${l.map(chip).join("")}</div></div>`:""}).join("");
+  const open=$("#groups .more-cards")?.open;
+  $("#groups").innerHTML=block(main)+`<details class="more-cards"${open?" open":""}><summary>כרטיסים נוספים, שהרשימות שלהם עוד לא באתר</summary>${block(c=>!main(c))}</details>`;
 }
 $("#groups").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const id=b.dataset.card;mine.has(id)?mine.delete(id):mine.add(id);LS.set("mine",[...mine]);b.setAttribute("aria-pressed",mine.has(id));if(mine.size&&!F.onlyMine&&mine.size===1){F.onlyMine=true;$("#onlyMine").checked=true;LS.set("onlyMine",true)}render()});
 $("#onlyMine").checked=F.onlyMine;
@@ -501,7 +517,7 @@ function fillFilters(){
   $("#catList").innerHTML=uniq("category").map(v=>`<option value="${esc(v)}">`).join("");
   $("#cityList").innerHTML=uniq("city").map(v=>`<option value="${esc(v)}">`).join("");
 }
-$("#q").addEventListener("input",e=>{F.q=e.target.value.trim();render()});
+let qT=0;$("#q").addEventListener("input",e=>{F.q=e.target.value.trim();clearTimeout(qT);qT=setTimeout(render,90)});
 $("#fCat").addEventListener("change",e=>{F.cat=e.target.value;render()});
 $("#fCity").addEventListener("change",e=>{F.city=e.target.value;render()});
 $("#fCard").addEventListener("change",e=>{F.card=e.target.value;render()});
@@ -539,7 +555,9 @@ function filtered(){
 
 /* ===== render ===== */
 const initials = n=>n.replace(/[()״"']/g,"").trim().split(/\s+/).slice(0,2).map(w=>w[0]).join("");
-const avatar = (d,c)=>d.logo?`<img src="${esc(d.logo)}" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${esc(initials(d.name))}'))">`:esc(initials(d.name));
+const safeUrl=u=>/^https:\/\/[^\s"'<>]+$/i.test(u||"")?u:"";
+const avatar = d=>safeUrl(d.logo)?`<img src="${esc(d.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-i="${esc(initials(d.name))}">`:esc(initials(d.name));
+document.addEventListener("error",e=>{const t=e.target;if(t.tagName==="IMG"&&t.dataset.i!=null)t.replaceWith(t.dataset.i)},true);
 const pctHtml = d=>(+d.discount)>0?(d.discountText&&d.discountText.includes("–")?`<small style="font-size:13px;display:block">עד</small>${+d.discount}<small>%</small>`:`${+d.discount}<small>%</small>`):"✓";
 let SHOWN=60;let lastList=null;
 function render(more){
@@ -554,17 +572,17 @@ function render(more){
   if(F.type)pills.push(["type",F.type]);if(F.min)pills.push(["min","מעל "+F.min+"%"]);if(F.fav)pills.push(["fav","מועדפים"]);F.sups.forEach(x=>pills.push(["sup:"+x,SUP_NAME[x]]));if(F.format)pills.push(["format",F.format==="digital"?"דיגיטלי":"פיזי"]);if(F.isNew)pills.push(["isNew","חדשות"]);if(F.q)pills.push(["q","“"+F.q+"”"]);
   $("#activeF").innerHTML=pills.map(([k,l])=>`<button type="button" class="af" data-k="${k}">${esc(l)}</button>`).join("");
   const R=$("#results");
-  if(!list.length){lastList=list;R.innerHTML=`<div class="empty"><h3>לא נמצאו הטבות</h3>${F.onlyMine&&mine.size?"נסו לבטל את הסינון לפי הכרטיסים שלכם, או ":"נסו "}לשנות את הסינון.<div style="margin-top:12px"><button class="btn" type="button" onclick="resetFilters()">ניקוי סינון</button></div></div>`;return}
+  if(!list.length){lastList=list;R.innerHTML=`<div class="empty"><h3>לא נמצאו הטבות</h3>${F.onlyMine&&mine.size?"נסו לבטל את הסינון לפי הכרטיסים שלכם, או ":"נסו "}לשנות את הסינון.<div style="margin-top:12px"><button class="btn" type="button" data-reset>ניקוי סינון</button></div>${emptyHelp()}</div>`;return}
   if(F.view==="table"){
     R.innerHTML=`<div class="tablewrap"><table class="list"><thead><tr><th>עסק</th><th>כרטיס</th><th>הטבה</th><th>אחוז</th><th>קטגוריה</th><th>עיר</th><th>כתובת</th><th>תנאים</th></tr></thead><tbody>${
-      list.slice(0,SHOWN*2).map(d=>{const c=cardById[d.card]||{};return`<tr data-id="${d.id}"><td><b>${esc(d.name)}</b>${d.demo?' <span class="demo-tag">דוגמה</span>':""}</td><td><span class="cardtag" style="--c:${c.color}">${esc(c.name||d.card)}</span></td><td>${esc(d.offer)}</td><td class="num">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"—")}</td><td>${esc(d.category)}</td><td>${esc(d.city)}</td><td class="addr"><div>${esc(d.address)}</div></td><td>${esc(d.terms)}</td></tr>`}).join("")}</tbody></table></div>`+moreBtn(list.length,SHOWN*2);
+      list.slice(0,SHOWN*2).map(d=>{const c=cardById[d.card]||{};return`<tr data-id="${esc(d.id)}"><td><b>${esc(d.name)}</b>${d.demo?' <span class="demo-tag">דוגמה</span>':""}</td><td><span class="cardtag" style="--c:${c.color}">${esc(c.name||d.card)}</span></td><td>${esc(d.offer)}</td><td class="num">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"—")}</td><td>${esc(d.category)}</td><td>${esc(d.city)}</td><td class="addr"><div>${esc(d.address)}</div></td><td>${esc(d.terms)}</td></tr>`}).join("")}</tbody></table></div>`+moreBtn(list.length,SHOWN*2);
   } else {
     R.innerHTML=`<div class="grid">${groups.slice(0,SHOWN).map(g=>{const all=GROUP[g.k]||g.offers;const d=g.offers.slice().sort((a,b)=>(+b.discount||0)-(+a.discount||0))[0];const c=cardById[d.card]||{color:"#888",name:d.card};
       const cats=[...new Set(all.map(x=>x.subcategory||x.category).filter(x=>x&&!/^(כללי|רשתות מכבדות)$/.test(x)))];
       const cities=[...new Set(all.flatMap(x=>x.cities&&x.cities.length?x.cities:[x.city]).filter(x=>x&&!String(x).startsWith("רשת")))];
       const logoSrc=all.find(x=>x.logo);
       return`
-      <article class="coupon" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)}">
+      <article class="coupon" data-id="${esc(d.id)}" tabindex="0" role="button" aria-label="${esc(d.name)}">
         <div class="c-body">
           <div class="c-head"><div class="avatar" style="--c:${c.color}">${avatar(logoSrc||d)}</div>
             <div class="c-title"><h3>${esc(d.name)}${all.some(isNew)?' <span class="new-tag">חדש</span>':""}</h3><div class="c-meta"><span>${esc(cats[0]||d.category||"")}</span>${cities.length?`<span>· ${cities.length>2?cities.length+" ערים":esc(cities.join(", "))}</span>`:""}</div></div></div>
@@ -572,7 +590,7 @@ function render(more){
         </div>
         <div class="stub"><div class="pct">${(+d.discount)>0?pctHtml(d):"✓"}</div><div class="kind">${(+d.discount)>0?"עד הנחה":"מכבד"}</div></div>
         <button type="button" class="fav" data-fav="${esc(fkey(d))}" aria-pressed="${favs.has(fkey(d))}" aria-label="הוספה למועדפים">${favs.has(fkey(d))?"★":"☆"}</button>
-      </article>`}).join("")}</div>`+moreBtn(groups.length,SHOWN);
+      </article>`}).map((h,i)=>i===AD_AT?h+feedAd():h).join("")}</div>`+moreBtn(groups.length,SHOWN);
   }
 }
 $("#activeF").addEventListener("click",e=>{const b=e.target.closest(".af");if(!b)return;const k=b.dataset.k;
@@ -589,6 +607,7 @@ $("#activeF").addEventListener("click",e=>{const b=e.target.closest(".af");if(!b
 $("#results").addEventListener("click",e=>{
   const f=e.target.closest("[data-fav]");
   if(f){e.stopPropagation();const id=f.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);LS.set("favs",[...favs]);f.setAttribute("aria-pressed",favs.has(id));f.textContent=favs.has(id)?"★":"☆";return}
+  if(e.target.closest("[data-reset]")){resetFilters();return}
   if(e.target.closest("#moreBtn")){SHOWN+=60;render(true);return}
   const it=e.target.closest("[data-id]");if(it)openDetail(it.dataset.id)});
 $("#results").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".coupon")){e.preventDefault();openDetail(e.target.dataset.id)}});
@@ -598,7 +617,7 @@ function openDetail(id){
   const d=DATA.find(x=>x.id===id);if(!d)return;const c=cardById[d.card]||{color:"#888",name:d.card};
   const av=$("#dAv");av.style.setProperty("--c",c.color);av.innerHTML=avatar(d);
   $("#dTitle").textContent=d.name;
-  const link=(u,l)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`:"—";
+  const link=(u,l)=>safeUrl(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`:"—";
   $("#dBody").innerHTML=`
     <div class="big-offer"><div class="pct">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"✓")}</div><div><b>${esc(d.offer||d.type)}</b><div class="c-meta">${esc(d.type||"הנחה")} · <span class="cardtag" style="--c:${c.color}">${esc(c.name)}</span></div></div></div>
     <dl class="kv">
@@ -615,9 +634,9 @@ function openDetail(id){
     ${d.terms?`<div><div class="flabel" style="margin-bottom:6px">תנאים</div><div class="terms-box">${esc(d.terms)}</div></div>`:""}
     ${d.prices?`<div><div class="flabel" style="margin-bottom:6px">מחירים למחזיקי הכרטיס</div><ul class="prices">${d.prices.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
     ${c.issuerNotes?`<div><div class="flabel" style="margin-bottom:6px">הערות מנפיק הכרטיס</div><ul class="prices">${c.issuerNotes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
-    <div class="row"><button class="btn" type="button" data-favd="${esc(fkey(d))}">${favs.has(fkey(d))?"★ במועדפים":"☆ הוספה למועדפים"}</button><button class="btn ghost" type="button" data-report="${d.id}">דיווח על טעות</button>${d.user?`<button class="btn ghost" type="button" data-del="${d.id}">מחיקה</button>`:""}</div>`;
+    <div class="row"><button class="btn" type="button" data-favd="${esc(fkey(d))}">${favs.has(fkey(d))?"★ במועדפים":"☆ הוספה למועדפים"}</button><button class="btn ghost" type="button" data-report="${esc(d.id)}">דיווח על טעות</button>${d.user?`<button class="btn ghost" type="button" data-del="${esc(d.id)}">מחיקה</button>`:""}</div>`;
   const others=(GROUP[gkey(d.name)]||[]).filter(x=>x.id!==d.id);
-  if(others.length){$("#dBody").insertAdjacentHTML("afterbegin",`<div><div class="flabel" style="margin-bottom:6px">הכרטיסים שהחנות מכבדת</div><div class="c-foot">${[d,...others].map(x=>{const cc=cardById[x.card]||{color:"#888",name:x.card};return`<button type="button" class="cardtag" style="--c:${cc.color};cursor:pointer" data-open="${x.id}">${esc(cc.name)} · ${esc(badge(x))}</button>`}).join("")}</div></div>`)}
+  if(others.length){$("#dBody").insertAdjacentHTML("afterbegin",`<div><div class="flabel" style="margin-bottom:6px">הכרטיסים שהחנות מכבדת</div><div class="c-foot">${[d,...others].map(x=>{const cc=cardById[x.card]||{color:"#888",name:x.card};return`<button type="button" class="cardtag" style="--c:${cc.color};cursor:pointer" data-open="${esc(x.id)}">${esc(cc.name)} · ${esc(badge(x))}</button>`}).join("")}</div></div>`)}
   enrichDetail(d);
   if(!$("#dlg").open)$("#dlg").showModal();
 }
@@ -637,15 +656,18 @@ async function saveFile(filename,data){
   if(dlNS){try{await dlNS.save({filename,data});toast("הקובץ נשמר");}catch(err){toast(err?.code==="declined"?"השמירה בוטלה":"לא ניתן לשמור קובץ בתצוגה זו")}return}
   try{const blob=data instanceof Blob?data:new Blob([data]);const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}catch{toast("לא ניתן לשמור קובץ בתצוגה זו")}
 }
+/* הספריות הכבדות נטענות רק כשצריך אותן */
+const LIBS={xlsx:["XLSX","xlsx.mini.min.js"],canvas:["html2canvas","html2canvas.min.js"],pdf:["jspdf","jspdf.umd.min.js"]};
+const needLib=async(...ids)=>{for(const id of ids){const[g,f]=LIBS[id];if(window[g])continue;await new Promise((ok,no)=>{const x=document.createElement("script");x.src="vendor/"+f;x.onload=ok;x.onerror=()=>{x.remove();no(new Error("lib"))};document.head.append(x)})}};
 const stamp=()=>new Date().toISOString().slice(0,10);
 function makeXlsx(rows,sheet){const ws=XLSX.utils.json_to_sheet(rows,{header:COLS.map(c=>c[1])});ws["!cols"]=COLS.map(([k])=>({wch:["terms","offer"].includes(k)?40:["source","regulations","logo","address"].includes(k)?28:14}));const wb=XLSX.utils.book_new();wb.Workbook={Views:[{RTL:true}]};XLSX.utils.book_append_sheet(wb,ws,sheet);return new Blob([XLSX.write(wb,{type:"array",bookType:"xlsx"})],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"})}
-$("#btnXlsx").addEventListener("click",()=>{const l=filtered();if(!l.length)return toast("אין הטבות לייצוא");if(!window.XLSX)return toast("ספריית האקסל לא נטענה");saveFile(`כרטיסיה-הטבות-${stamp()}.xlsx`,makeXlsx(l.map(rowOut),"הטבות"))});
-$("#btnTpl").addEventListener("click",()=>{if(!window.XLSX)return toast("ספריית האקסל לא נטענה");saveFile("כרטיסיה-תבנית.xlsx",makeXlsx([Object.fromEntries(COLS.map(c=>[c[1],""]))],"הטבות"))});
+$("#btnXlsx").addEventListener("click",async()=>{const l=filtered();if(!l.length)return toast("אין הטבות לייצוא");try{await needLib("xlsx")}catch{return toast("ספריית האקסל לא נטענה. בדקו את החיבור ונסו שוב")}saveFile(`כרטיסיה-הטבות-${stamp()}.xlsx`,makeXlsx(l.map(rowOut),"הטבות"))});
+$("#btnTpl").addEventListener("click",async()=>{try{await needLib("xlsx")}catch{return toast("ספריית האקסל לא נטענה. בדקו את החיבור ונסו שוב")}saveFile("כרטיסיה-תבנית.xlsx",makeXlsx([Object.fromEntries(COLS.map(c=>[c[1],""]))],"הטבות"))});
 $("#btnBackup").addEventListener("click",()=>saveFile(`כרטיסיה-גיבוי-${stamp()}.json`,JSON.stringify(DATA,null,1)));
 
 $("#btnPdf").addEventListener("click",async()=>{
   const l=filtered();if(!l.length)return toast("אין הטבות לייצוא");
-  if(!window.html2canvas||!window.jspdf)return toast("ספריית ה-PDF לא נטענה");
+  try{await needLib("canvas","pdf")}catch{return toast("ספריית ה-PDF לא נטענה. בדקו את החיבור ונסו שוב")}if(l.length>2000)toast("רשימה ארוכה, זה ייקח כמה דקות. כדאי לסנן קודם");
   const btn=$("#btnPdf");btn.disabled=true;btn.textContent="מכין PDF…";
   try{
     const st=$("#pdfStage"),per=26,{jsPDF}=window.jspdf,pdf=new jsPDF({orientation:"landscape",unit:"pt",format:"a4"});
@@ -679,7 +701,7 @@ const openAdmin=()=>$("#adm").showModal();
 $("#btnAdmin").addEventListener("click",openAdmin);
 const H2K=Object.fromEntries(COLS.map(([k,h])=>[h,k]));Object.assign(H2K,{"שם":"name","חנות":"name","שם החנות":"name","הנחה":"discount","אחוז":"discount","תיאור":"offer","הטבה":"offer","תקנון":"regulations","קישור":"source","אתר":"source"});
 $("#fileIn").addEventListener("change",async e=>{
-  const file=e.target.files[0];if(!file)return;if(!window.XLSX)return toast("ספריית האקסל לא נטענה");
+  const file=e.target.files[0];if(!file)return;if(file.size>15e6)return toast("הקובץ גדול מדי (עד 15MB)");try{await needLib("xlsx")}catch{return toast("ספריית האקסל לא נטענה. בדקו את החיבור ונסו שוב")}
   try{
     const wb=XLSX.read(await file.arrayBuffer());const rows=XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{defval:""});
     const out=rows.map((r,i)=>{const o={id:"u"+Date.now().toString(36)+i,user:true};for(const[h,v]of Object.entries(r)){const k=H2K[String(h).trim()];if(k)o[k]=String(v).trim()}
@@ -732,10 +754,10 @@ const LEGAL={
   ${HAS_LOGIN?`<h3>כניסה עם גוגל</h3><ul>
    <li>הכניסה היא לבחירתכם. אנחנו מקבלים מגוגל את השם, כתובת הדוא"ל ומזהה החשבון, ושומרים לצידם את ההגדרות שלכם (כרטיסים, עיר, תחומים, תלושים, תוקף, הערות ומועדפים) כדי שיופיעו בכל מכשיר. אין לנו גישה לסיסמה או לתיבת הדואר.</li>
    <li>המידע נשמר בחשבון Google של מפעילי האתר (Google Apps Script ו-Google Sheets), ואינו נמכר או נמסר לאחרים.</li>
-   <li>אפשר למחוק את החשבון וכל המידע שנשמר בו בכל רגע, בכפתור "מחיקת החשבון" שבחלון החשבון.</li></ul>
+   <li>אפשר למחוק את החשבון וכל המידע שנשמר בו בכל רגע, בכפתור "מחיקת החשבון" שבחלון החשבון. חשבון שלא היה בשימוש שנתיים נמחק מעצמו.</li></ul>
   <h3>עדכונים ופרסומות במייל</h3><p>יישלחו רק למי שסימן הסכמה מפורשת. ההסכמה אינה תנאי לשימוש באתר, ואפשר לבטל אותה בחלון החשבון או בקישור ההסרה שבכל מייל.</p>`:""}
-  <h3>פניות</h3><p>${SITE.apiUrl?"תוכן הפנייה, והשם והדוא\"ל אם מסרתם אותם, ישמשו רק לטיפול בפנייה.":"כרגע פניות נשלחות דרך דף פתוח לציבור באתר GitHub. אין לכתוב בהן פרטים אישיים."}</p>
-  <h3>שירותים חיצוניים</h3><p>האתר טוען גופנים (Google Fonts), ספריות קוד (cdnjs) ולוגואים מאתרי המנפיקים, ומתארח ב-GitHub Pages. שרתים אלה מקבלים את כתובת ה-IP של הדפדפן, כמקובל בגלישה. קישורי המפות נפתחים ב-Google Maps או ב-Waze רק בלחיצה.</p>
+  <h3>פניות</h3><p>${SITE.apiUrl?"תוכן הפנייה, והשם והדוא\"ל אם מסרתם אותם, ישמשו רק לטיפול בפנייה, ויימחקו אחרי שנה.":"כרגע פניות נשלחות דרך דף פתוח לציבור באתר GitHub. אין לכתוב בהן פרטים אישיים."}</p>
+  <h3>שירותים חיצוניים</h3><p>האתר מתארח ב-GitHub Pages, וחלק מהלוגואים נטענים מאתרי המנפיקים. שרתים אלה מקבלים את כתובת ה-IP של הדפדפן, כמקובל בגלישה. הגופנים והקוד מוגשים מהאתר עצמו, ואין בו כלי מעקב או עוגיות פרסום. קישורי המפות נפתחים ב-Google Maps או ב-Waze רק בלחיצה.</p>
   <p>לשאלות בנושא פרטיות: ${mail()}.</p>`],
  a11y:["הצהרת נגישות",()=>`
   <p class="upd">עדכון אחרון: ${esc(SITE.legalUpdated)}</p>
@@ -748,12 +770,7 @@ const LEGAL={
    <li>התחשבות בהגדרת "הפחתת תנועה" של מערכת ההפעלה.</li></ul>
   <h3>מגבלות ידועות</h3><p>קובצי ה-PDF המיוצאים הם תמונה של הטבלה ואינם נגישים לקוראי מסך. לגרסה נגישה מומלץ להשתמש בייצוא לאקסל.</p>
   <h3>פנייה בנושא נגישות</h3><p>נתקלתם בקושי? נשמח לשמוע ולתקן.${SITE.a11yCoordinator?` רכז/ת הנגישות: ${esc(SITE.a11yCoordinator)}.`:""} לפנייה: ${mail()}.</p>`],
- ads:["פרסום באתר",()=>`
-  <p>הפרסום באתר מאפשר להמשיך לפתח ולעדכן אותו ללא תשלום מהגולשים.</p><ul>
-   <li>כל מודעה מסומנת בבירור במילה "פרסומת" ומופרדת מתוכן ההטבות.</li>
-   <li>הצגת בית עסק ברשימת ההטבות אינה תלויה בתשלום, והפרסום אינו משפיע על סדר התוצאות.</li>
-   <li>נקבל רק פרסומות ההולמות את אופי האתר והציבור שלו.</li></ul>
-  <p>לפרטים: ${mail()}.</p>`],
+ ads:["פרסום בכרטיסיה",()=>adsPage()],
  contact:["יצירת קשר",()=>`
   <p>מצאתם טעות, הנחה שלא כובדה או בית עסק שנסגר? בעלי עסק או מנפיקי כרטיס המבקשים לעדכן או להסיר מידע?</p>
   <p>כתבו לנו דרך ${mail()} וציינו את שם העסק, הכרטיס ומה צריך לתקן.</p>
@@ -774,7 +791,10 @@ function renderSources(){
   $("#sources").innerHTML=`<b>מקורות הנתונים:</b>${live}${soon}`;
 }
 function refreshAll(){buildGroups();assignSups();renderWallet();fillFilters();renderSources();render()}
+/*ADS_JS*/
+/*CORE_JS*/
 /*FEATURES_JS*/
+/*SMART_JS*/
 refreshAll();
 startFeatures();
 </script>

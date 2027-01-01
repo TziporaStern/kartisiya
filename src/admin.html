@@ -1,0 +1,101 @@
+<title>ניהול פרסומות · כרטיסיה</title>
+<style>
+/*FONTS*/
+:root{--bg:#f3f6fa;--surface:#fff;--surface-2:#e9eef6;--ink:#0f213b;--muted:#54647c;--line:#d0d9e6;--accent:#1c56b8;--good:#1a7f52;--warn:#b4541a;--r:14px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Assistant",Arial,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2{font-family:"Secular One","Assistant",Arial,sans-serif;font-weight:400;margin:0}h1{font-size:26px}h2{font-size:20px}
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}header>div,main{max-width:1240px;margin:auto;padding:14px 18px}
+header>div{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header .sp{flex:1}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px;align-items:start}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:14px;align-content:start}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 15px;font-weight:700}.btn:hover{border-color:var(--accent)}.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}.btn.s{padding:5px 10px;font-size:14px}.btn[disabled]{opacity:.5;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label.f{display:grid;gap:4px;font-weight:700;font-size:14px}.in{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:#f8fafd;font-weight:400;font-size:16px}input[type=color].in{padding:3px;height:42px}
+.hint{color:var(--muted);font-size:14px;margin:0}.ck{display:flex;gap:8px;align-items:center;font-weight:600}.ck input{width:19px;height:19px}
+.ad{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:11px;padding:10px 12px;background:none;width:100%;text-align:right}.ad.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.ad i{flex:none;width:42px;height:42px;border-radius:9px}.ad span.g{flex:1;min-width:0}.ad b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st{font-size:13px;font-weight:700;white-space:nowrap}.st.live{color:var(--good)}.st.future{color:var(--accent)}.st.ended,.st.off{color:var(--warn)}
+.drop{border:2px dashed var(--line);border-radius:11px;padding:18px;text-align:center;background:#f8fafd}.drop.on{border-color:var(--accent);background:#eaf1fd}
+.pv{display:grid;gap:14px;background:var(--bg);border-radius:11px;padding:14px}.pv>div{display:grid;gap:5px}.pv .side{max-width:280px}.pv .feed{max-width:340px}
+.msg{padding:10px 14px;border-radius:10px;background:#eaf1fd;font-weight:600}.msg.bad{background:#fdeee4;color:#8a3b0c}.msg.ok{background:#e5f5ec;color:#115c3a}
+table{border-collapse:collapse;width:100%}td,th{text-align:right;padding:6px;border-bottom:1px solid var(--line)}
+dialog{border:0;border-radius:16px;max-width:600px;width:calc(100% - 28px);padding:22px}dialog::backdrop{background:rgba(10,20,40,.5)}dialog form,dialog>div{display:grid;gap:12px}ol{margin:0;padding-inline-start:22px;display:grid;gap:6px}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+/*ADS_CSS*/
+</style>
+<header><div><h1>ניהול פרסומות</h1><span class="hint" id="dirty"></span><span class="sp"></span><a class="btn" href="./" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">לאתר</a><button class="btn" id="bPkg">הורדת קבצים</button><button class="btn p" id="bPub">פרסום לאתר</button></div></header>
+<main>
+<section class="box"><div class="row"><h2 style="flex:1">המודעות</h2><button class="btn p s" id="bNew">מודעה חדשה</button></div><div id="msg" role="status"></div><div id="list" style="display:grid;gap:8px"></div>
+<p class="hint">מודעת בית (של כרטיסיה) מוצגת רק כשאין באותו מקום מודעה פעילה של מפרסם. כמה מודעות באותו מקום מתחלפות ביניהן.</p>
+<h2>מחירון</h2><div id="prices" style="display:grid;gap:10px"></div></section>
+<section class="box" id="edit"></section>
+</main>
+<dialog id="pub"><form method="dialog" id="pubForm" autocomplete="off"><h2>פרסום לאתר</h2><p class="hint" id="pubSum"></p><label class="f">מפתח גישה של GitHub<input class="in" id="tok" type="password" autocomplete="off" spellcheck="false" dir="ltr"></label><p class="hint">המפתח נשלח רק ל-GitHub, ולא נשמר: הוא נמחק כשסוגרים את הדף. מפתח יוצרים פעם אחת, לפי ההוראות.</p>
+<details><summary><b>איך יוצרים מפתח</b></summary><ol><li>נכנסים אל <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">יצירת מפתח ב-GitHub</a>.</li><li>שם: פרסומות כרטיסיה. תוקף: 90 יום.</li><li>Repository access: Only select repositories, ובוחרים kartisiya.</li><li>Permissions: Contents, ובוחרים Read and write.</li><li>Generate token, מעתיקים, ושומרים במקום בטוח.</li></ol></details>
+<div class="row"><button class="btn p" id="pubGo" value="go">פרסום</button><button class="btn" value="x" formnovalidate>ביטול</button></div><div id="pubMsg" role="status"></div></form></dialog>
+<dialog id="pkg"><div><h2>העלאה בלי מפתח</h2><ol><li>הקבצים ירדו למחשב: <code>ads.json</code>, ותמונות אם הוספתם.</li><li><a href="https://github.com/TziporaStern/kartisiya/upload/main/ads" target="_blank" rel="noopener">פותחים את דף ההעלאה</a>, גוררים אליו את <code>ads.json</code> ולוחצים Commit changes.</li><li>תמונות מעלים באותה דרך <a href="https://github.com/TziporaStern/kartisiya/upload/main/ads/img" target="_blank" rel="noopener">לתיקיית התמונות</a>, לפני הקובץ.</li></ol><p class="hint">האתר מתעדכן כדקה אחרי ההעלאה.</p><form method="dialog"><button class="btn p">סגירה</button></form></div></dialog>
+<script>
+/*ADS_JS*/
+"use strict";
+const REPO="TziporaStern/kartisiya",$=s=>document.querySelector(s),today=()=>{const t=new Date();return new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+let D={prices:{},ads:[]},base="",sel=0,files={},token="";
+const ST={live:"פעילה",future:"מתוזמנת",ended:"הסתיימה",off:"כבויה"},out=()=>JSON.stringify(D,null,1)+"\n";
+const say=(el,t,c)=>{el.innerHTML=t?`<div class="msg ${c||""}">${adEsc(t)}</div>`:""};
+const isDirty=()=>out()!==base||Object.keys(files).length>0;
+addEventListener("beforeunload",e=>{if(isDirty())e.preventDefault()});
+function problems(a){const p=[];if(a.kind==="image"){if(!files[a.img]&&!adImg(a.img))p.push("חסרה תמונה");if(!a.alt)p.push("חסר תיאור לתמונה, לכבדי ראייה")}else if(!a.title)p.push("חסרה כותרת");if(!a.slots.length)p.push("לא נבחר מקום");if(a.link&&!adLink(a.link))p.push("הקישור צריך להתחיל ב-https://, או tel: או mailto:");if(a.start&&a.end&&a.start>a.end)p.push("תאריך הסיום לפני ההתחלה");return p}
+function list(){$("#dirty").textContent=isDirty()?"יש שינויים שלא פורסמו":"";$("#list").innerHTML=D.ads.map((a,i)=>{const s=adState(a,today());return `<button class="ad ${i===sel?"sel":""}" data-i="${i}"><i style="background:${adColor(a.bg,"#123a7d")}"></i><span class="g"><b>${adEsc(a.title||"ללא שם")}</b><span class="hint">${(a.slots||[]).map(x=>AD_SLOTS[x]?.split(",")[0]).join(", ")||"בלי מקום"}${a.end?" · עד "+a.end.split("-").reverse().join("."):""}${a.house?" · מודעת בית":""}</span></span><span class="st ${s}">${ST[s]}</span></button>`}).join("")||`<p class="hint">אין מודעות. לחצו על "מודעה חדשה".</p>`}
+function prices(){const p=D.prices;$("#prices").innerHTML=`<label class="f">מחיר השקה, באחוזים מהמחיר המלא (25 = רבע מחיר, 0 = בלי מבצע)<input class="in" type="number" min="0" max="100" data-p="launch" value="${+p.launch||0}"></label><table><tr><th>מקום</th><th>מחיר מלא לחודש, ₪</th><th>בהשקה</th></tr>${Object.entries(AD_SLOTS).map(([k,n])=>`<tr><td>${n}</td><td><input class="in" type="number" min="0" data-p="${k}" value="${+p[k]||0}" aria-label="מחיר ${n}"></td><td data-c="${k}"></td></tr>`).join("")}</table><p class="hint">מחיר 0 לא מוצג לגולשים. כדי להציג "רבע מחיר" צריך מחיר מלא אמיתי, שתגבו אחרי ההשקה.</p>`;calc()}
+const calc=()=>document.querySelectorAll("[data-c]").forEach(t=>{const v=+D.prices[t.dataset.c]||0,l=+D.prices.launch||0;t.textContent=v&&l?Math.round(v*l/100)+" ₪":"—"});
+$("#prices").addEventListener("input",e=>{D.prices[e.target.dataset.p]=Math.max(0,+e.target.value||0);calc();list()});
+$("#list").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b){sel=+b.dataset.i;list();edit()}});
+$("#bNew").onclick=()=>{D.ads.unshift({id:"ad-"+Date.now().toString(36),on:true,slots:["wide"],kind:"card",art:"shop",title:"",text:"",cta:"לאתר",link:"",bg:"#123a7d",fg:"#ffffff",accent:"#f4b740",start:today(),end:"",weight:1});sel=0;list();edit();$("[data-k=title]").focus()};
+const THEMES=[["#123a7d","#ffffff","#f4b740"],["#f4b740","#14233f","#123a7d"],["#0e6b57","#ffffff","#ffd873"],["#7a1f3d","#ffffff","#ffd0a8"],["#ffffff","#14233f","#1c56b8"],["#2b2b33","#ffffff","#8fd3ff"]];
+function edit(){const a=D.ads[sel],E=$("#edit");if(!a){E.innerHTML=`<p class="hint">בחרו מודעה מהרשימה.</p>`;return}
+  const f=(k,l,t="text",x="")=>`<label class="f">${l}<input class="in" type="${t}" data-k="${k}" value="${adEsc(a[k])}" ${x}></label>`,img=a.kind==="image";
+  E.innerHTML=`<div class="row"><h2 style="flex:1">עריכה</h2><label class="ck"><input type="checkbox" data-k="on" ${a.on?"checked":""}>פעילה</label></div>
+  <div class="row" role="group" aria-label="סוג">${[["card","מודעה מעוצבת כאן"],["image","תמונה מוכנה"]].map(([v,t])=>`<button class="btn s ${a.kind===v?"p":""}" data-kind="${v}">${t}</button>`).join("")}</div>
+  ${f("title",img?"שם המודעה (לניהול)":"כותרת","text",'maxlength="70"')}
+  ${img?`<div class="drop" id="drop"><p style="margin:0 0 8px"><b>גררו לכאן תמונה</b>, או</p><input type="file" id="file" accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml"><p class="hint" style="margin-top:8px">מידות מומלצות: באנר רחב 1400×280, ריבוע 600×500, בתוצאות 700×340. תמונה גדולה מוקטנת אוטומטית.</p></div>${f("alt","תיאור התמונה (לכבדי ראייה)","text",'maxlength="160"')}`:`${f("text","טקסט","text",'maxlength="120"')}<div class="two">${f("cta","כפתור","text",'maxlength="28"')}<label class="f">איור<select class="in" data-k="art">${Object.entries(AD_ART_NAMES).map(([k,n])=>`<option value="${k}" ${a.art===k?"selected":""}>${n}</option>`).join("")}</select></label></div>
+  <div><div class="f" style="font-weight:700;font-size:14px;margin-bottom:5px">צבעים</div><div class="row">${THEMES.map((t,i)=>`<button class="btn s" data-theme="${i}" aria-label="ערכת צבעים ${i+1}" style="background:${t[0]};color:${t[1]};border-color:${t[2]};border-width:3px">אב</button>`).join("")}<input class="in" style="width:52px" type="color" data-k="bg" value="${adColor(a.bg,"#123a7d")}" aria-label="רקע"><input class="in" style="width:52px" type="color" data-k="fg" value="${adColor(a.fg,"#ffffff")}" aria-label="טקסט"><input class="in" style="width:52px" type="color" data-k="accent" value="${adColor(a.accent,"#f4b740")}" aria-label="הדגשה"></div></div>`}
+  ${f("link","קישור בלחיצה","text",'dir="ltr" placeholder="https://"')}
+  <div><div style="font-weight:700;font-size:14px">היכן להציג</div><div class="row" style="gap:16px">${Object.entries(AD_SLOTS).map(([k,n])=>`<label class="ck"><input type="checkbox" data-slot="${k}" ${a.slots.includes(k)?"checked":""}>${n}</label>`).join("")}</div></div>
+  <div class="two">${f("start","מתאריך","date")}${f("end","עד תאריך (כולל)","date")}</div>
+  <div class="two">${f("weight","משקל בהחלפה (1 עד 10)","number",'min="1" max="10"')}<label class="ck"><input type="checkbox" data-k="house" ${a.house?"checked":""}>מודעת בית, רק כשהמקום פנוי</label></div>
+  <p class="hint">לפני פרסום: בלי תמונות של נשים, טקסט נקי, וקישור שבדקתם.</p>
+  <div id="probs"></div><h2>כך זה ייראה</h2><div class="pv" id="pv"></div>
+  <div class="row"><button class="btn s" id="dup">שכפול</button><button class="btn s" id="del">מחיקה</button></div>`;preview();
+  const d=$("#drop");if(d){$("#file").onchange=e=>addImage(e.target.files[0]);d.ondragover=e=>{e.preventDefault();d.classList.add("on")};d.ondragleave=()=>d.classList.remove("on");d.ondrop=e=>{e.preventDefault();d.classList.remove("on");addImage(e.dataTransfer.files[0])}}}
+function preview(){const a=D.ads[sel];const p=problems(a);say($("#probs"),p.join(". "),"bad");const s=a.slots.length?a.slots:["wide"];$("#pv").innerHTML=s.map(k=>`<div class="${k}"><span class="hint">${AD_SLOTS[k]}</span>${adHtml(a,k,files[a.img]?.url)||`<span class="hint">אין עדיין תמונה</span>`}</div>`).join("")}
+$("#edit").addEventListener("click",e=>{if(e.target.closest("#pv")){e.preventDefault();return}const a=D.ads[sel],t=e.target.closest("button");if(!t)return;
+  if(t.dataset.kind){a.kind=t.dataset.kind;list();edit()}else if(t.dataset.theme){[a.bg,a.fg,a.accent]=THEMES[t.dataset.theme];list();edit()}
+  else if(t.id==="dup"){D.ads.splice(sel,0,{...structuredClone(a),id:"ad-"+Date.now().toString(36),on:false,title:a.title+" (עותק)"});list();edit()}
+  else if(t.id==="del"){if(!t.dataset.sure){t.dataset.sure=1;t.textContent="ללחוץ שוב למחיקה";return}D.ads.splice(sel,1);sel=0;list();edit()}});
+$("#edit").addEventListener("input",e=>{const a=D.ads[sel],t=e.target;if(t.dataset.slot){a.slots=t.checked?[...a.slots,t.dataset.slot]:a.slots.filter(x=>x!==t.dataset.slot)}else if(t.dataset.k){const k=t.dataset.k;a[k]=t.type==="checkbox"?t.checked:k==="weight"?Math.min(10,Math.max(1,+t.value||1)):t.value.trim()}else return;list();preview()});
+async function addImage(f){if(!f)return;const a=D.ads[sel],ok={"image/png":"png","image/jpeg":"jpg","image/webp":"webp","image/gif":"gif","image/svg+xml":"svg"}[f.type];if(!ok)return say($("#probs"),"אפשר להעלות PNG, JPG, WebP, GIF או SVG","bad");
+  let blob=f,ext=ok;
+  if(ok==="svg"){const t=await f.text();if(/<script|\son\w+\s*=|javascript:|<foreignObject|<!ENTITY/i.test(t))return say($("#probs"),"קובץ ה-SVG מכיל קוד, ולכן לא נטען. שמרו אותו מחדש או העלו PNG","bad")}
+  else if(ok!=="gif"){try{const b=await createImageBitmap(f),k=Math.min(1,1400/b.width,1400/b.height);if(k<1||f.size>25e4){const c=document.createElement("canvas");c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext("2d").drawImage(b,0,0,c.width,c.height);const w=await new Promise(r=>c.toBlob(r,"image/webp",.86));if(w&&w.type==="image/webp"&&w.size<f.size){blob=w;ext="webp"}}}catch{return say($("#probs"),"התמונה לא נקראה. נסו קובץ אחר","bad")}}
+  if(blob.size>8e5)return say($("#probs"),"התמונה כבדה מדי. עד 800KB","bad");
+  if(a.img&&files[a.img]){URL.revokeObjectURL(files[a.img].url);delete files[a.img]}a.img=`ads/img/${a.id}-${Date.now().toString(36)}.${ext}`;files[a.img]={blob,url:URL.createObjectURL(blob)};list();preview()}
+const bad=()=>D.ads.filter(a=>a.on&&problems(a).length);
+const b64=async b=>{const u=new Uint8Array(await b.arrayBuffer());let s="";for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return btoa(s)};
+function guard(){const b=bad();if(b.length){sel=D.ads.indexOf(b[0]);list();edit();say($("#msg"),`אי אפשר לפרסם: במודעה "${b[0].title||"ללא שם"}" ${problems(b[0]).join(", ")}`,"bad");return false}say($("#msg"),"");return true}
+$("#bPkg").onclick=()=>{if(!guard())return;const dl=(n,b)=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)};dl("ads.json",new Blob([out()],{type:"application/json"}));Object.entries(files).forEach(([p,f],i)=>setTimeout(()=>dl(p.split("/").pop(),f.blob),400*(i+1)));$("#pkg").showModal()};
+$("#bPub").onclick=()=>{if(!guard())return;if(!isDirty())return say($("#msg"),"אין שינויים לפרסום");$("#tok").value=token;say($("#pubMsg"),"");$("#pubSum").textContent=`${D.ads.filter(a=>adState(a,today())==="live").length} מודעות פעילות, ${Object.keys(files).length} תמונות חדשות.`;$("#pub").showModal()};
+async function gh(path,opt={}){const r=await fetch(`https://api.github.com/repos/${REPO}/${path}`,{...opt,cache:"no-store",referrerPolicy:"no-referrer",headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json"}});if(!r.ok)throw new Error({401:"המפתח אינו תקין או שפג תוקפו",403:"למפתח אין הרשאת כתיבה למאגר",404:"למפתח אין גישה למאגר kartisiya",409:"מישהו עדכן בינתיים. נסו שוב"}[r.status]||"GitHub ענה בשגיאה "+r.status);return r.json()}
+/* כל השינויים נכנסים יחד בעדכון אחד: או שהכול עולה, או שדבר לא עולה */
+async function publish(){const head=(await gh("git/ref/heads/main")).object.sha,tree=(await gh("git/commits/"+head)).tree.sha;
+  const cur=await gh("contents/ads/ads.json?ref="+head),live=new TextDecoder().decode(Uint8Array.from(atob(cur.content.replace(/\s/g,"")),c=>c.charCodeAt(0)));
+  if(live!==base)throw new Error("הפרסומות באתר השתנו מאז שפתחתם את הדף. הורידו את הקבצים לגיבוי, רעננו ונסו שוב");
+  const blob=async(content)=>(await gh("git/blobs",{method:"POST",body:JSON.stringify({content,encoding:"base64"})})).sha,used=new Set(D.ads.map(a=>a.img)),items=[{path:"ads/ads.json",mode:"100644",type:"blob",sha:await blob(await b64(new Blob([out()])))}];
+  for(const[p,f]of Object.entries(files))if(used.has(p))items.push({path:p,mode:"100644",type:"blob",sha:await blob(await b64(f.blob))});
+  const who={name:"kartisiya-ads",email:"kartisiya-bot@users.noreply.github.com"};
+  const t=await gh("git/trees",{method:"POST",body:JSON.stringify({base_tree:tree,tree:items})}),c=await gh("git/commits",{method:"POST",body:JSON.stringify({message:"עדכון פרסומות",tree:t.sha,parents:[head],author:who,committer:who})});
+  await gh("git/refs/heads/main",{method:"PATCH",body:JSON.stringify({sha:c.sha,force:false})})}
+$("#pubForm").addEventListener("submit",async e=>{if(e.submitter?.value!=="go")return;e.preventDefault();token=$("#tok").value.trim();if(!token)return say($("#pubMsg"),"צריך להדביק מפתח","bad");const b=$("#pubGo");b.disabled=true;say($("#pubMsg"),"מפרסם…");
+  try{await publish();base=out();for(const f of Object.values(files))f.done=1;say($("#pubMsg"),"פורסם. האתר יתעדכן בעוד כדקה.","ok");files={};list()}catch(x){say($("#pubMsg"),x instanceof TypeError?"אין חיבור ל-GitHub. בדקו את האינטרנט או את הסינון":x.message,"bad")}b.disabled=false});
+addEventListener("pagehide",()=>{token="";$("#tok").value=""});
+(async()=>{try{const r=await fetch("ads/ads.json?"+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();D=JSON.parse(t);D.prices=D.prices||{};D.ads=(D.ads||[]).map(a=>({...a,slots:Array.isArray(a.slots)?a.slots:[]}));base=t}catch{say($("#msg"),"רשימת הפרסומות לא נטענה. רעננו את הדף לפני עריכה","bad");$("#bPub").disabled=true}list();prices();edit()})();
+</script>

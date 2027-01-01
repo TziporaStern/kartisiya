@@ -1,0 +1,71 @@
+{
+ "prices": {
+  "note": "מחירים לחודש בשקלים, לפני ההנחה. 0 = המחיר לא מוצג.",
+  "launch": 25,
+  "side": 0,
+  "wide": 0,
+  "feed": 0
+ },
+ "ads": [
+  {
+   "id": "launch-wide",
+   "on": true,
+   "slots": [
+    "wide"
+   ],
+   "kind": "card",
+   "art": "launch",
+   "title": "העסק שלך, מול מי שכבר מחפש היכן לקנות",
+   "text": "מקום פרסום בכרטיסיה במחיר השקה: רבע מהמחיר המלא",
+   "cta": "לפרטים ולשריון מקום",
+   "link": "#ads",
+   "bg": "#123a7d",
+   "fg": "#ffffff",
+   "accent": "#f4b740",
+   "start": "",
+   "end": "",
+   "weight": 1,
+   "house": true
+  },
+  {
+   "id": "launch-side",
+   "on": true,
+   "slots": [
+    "side"
+   ],
+   "kind": "card",
+   "art": "quarter",
+   "title": "רבע מחיר",
+   "text": "מבצע השקה למפרסמים הראשונים בכרטיסיה",
+   "cta": "אני רוצה לפרסם",
+   "link": "#ads",
+   "bg": "#f4b740",
+   "fg": "#14233f",
+   "accent": "#123a7d",
+   "start": "",
+   "end": "",
+   "weight": 1,
+   "house": true
+  },
+  {
+   "id": "launch-feed",
+   "on": true,
+   "slots": [
+    "feed"
+   ],
+   "kind": "card",
+   "art": "shop",
+   "title": "כאן יכולה להופיע החנות שלך",
+   "text": "בין תוצאות החיפוש, במחיר השקה",
+   "cta": "לפרטים",
+   "link": "#ads",
+   "bg": "#0e6b57",
+   "fg": "#ffffff",
+   "accent": "#ffd873",
+   "start": "",
+   "end": "",
+   "weight": 1,
+   "house": true
+  }
+ ]
+}

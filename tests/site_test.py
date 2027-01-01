@@ -6,11 +6,16 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=ROOT / "dist")); threading.Thread(target=srv.serve_forever, daemon=True).start()
 URL = f"http://127.0.0.1:{srv.server_port}/"; html = (ROOT / "dist/index.html").read_text(encoding="utf-8")
-live = html.replace('googleClientId: ""', 'googleClientId: "cid"').replace('apiUrl: ""', 'apiUrl: "https://api.test/exec"'); assert live != html
+import base64, hashlib
+def relaxed(h):  # the login test page: same policy, plus the services that are still not configured
+    h = re.sub(r"script-src ", "script-src https://accounts.google.com/gsi/client ", h, count=1).replace("connect-src 'self'", "connect-src 'self' https://api.test", 1)
+    hs = " ".join("'sha256-" + base64.b64encode(hashlib.sha256(t.encode()).digest()).decode() + "'" for t in re.findall(r"<script>(.*?)</script>", h, re.S))
+    return h.replace("script-src ", "script-src " + hs + " ", 1)
+live = relaxed(html.replace('googleClientId: ""', 'googleClientId: "cid"').replace('apiUrl: ""', 'apiUrl: "https://api.test/exec"')); assert live != html
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path="/usr/bin/google-chrome"); errs = []
+    b = p.chromium.launch(executable_path="/usr/bin/google-chrome"); errs = []; outside = set()
     def page(w=1280, h=860, login=False, calls=None, remote=None):
-        c = b.new_context(viewport={"width": w, "height": h}, locale="he-IL", service_workers="block"); g = c.new_page(); g.on("pageerror", lambda e: errs.append(str(e)))
+        c = b.new_context(viewport={"width": w, "height": h}, locale="he-IL", service_workers="block"); g = c.new_page(); g.on("pageerror", lambda e: errs.append(str(e))); g.on("console", lambda m: errs.append(m.text) if "Content Security Policy" in m.text and "goldcard" not in m.text else None)
         def route(r):
             u = r.request.url
             if u.startswith("https://api.test"):
@@ -18,7 +23,7 @@ with sync_playwright() as p:
             if "gsi/client" in u: return r.fulfill(content_type="text/javascript", body="window.google={accounts:{id:{initialize:o=>window.gcb=o.callback,renderButton:(e)=>{e.innerHTML='<button type=button id=fakeG>G</button>';e.firstChild.onclick=()=>gcb({credential:'tok'})}}}}")
             if login and u.split("#")[0] == URL: return r.fulfill(content_type="text/html", body=live)
             if u.startswith(URL) : return r.continue_()
-            if "cdnjs" in u: return r.fulfill(content_type="text/javascript", path=ROOT / "vendor" / ("xlsx.mini.min.js" if "xlsx" in u else "html2canvas.min.js" if "html2" in u else "jspdf.umd.min.js"))
+            outside.add(re.sub(r"^https?://([^/]+).*", r"\1", u))
             return r.abort()
         c.route("**/*", route); return g
     shot = lambda g, n: SHOTS and g.screenshot(path=SHOTS / f"{n}.png")
@@ -47,7 +52,18 @@ with sync_playwright() as p:
     g.click(".notice [data-msg=card]"); assert g.is_visible("#m_cname") and "GitHub" in g.inner_text("#m_public"); shot(g, "9-request"); g.fill("#m_cname", "בדיקה"); g.evaluate("window.open=u=>window.opened=u"); g.click("#m_send"); assert "issues/new" in g.evaluate("opened"); g.click("#msg [data-close]")
     g.click("[data-cardinfo=nedarim]"); assert "הקופה או הארגון" in g.inner_text("#infoBody"); g.click("#info [data-close]")
     g.click(".menu summary"); shot(g, "10-menu"); g.click("#btnNews"); assert g.is_visible("#info"); g.click("#info [data-close]")
-    with g.expect_download(): g.click(".menu summary"); g.click("#btnXlsx")
+    with g.expect_download() as dl: g.click(".menu summary"); g.click("#btnXlsx")
+    assert pathlib.Path(dl.value.path()).read_bytes()[:2] == b"PK"
+    with g.expect_download(timeout=90000) as dl: g.evaluate("F.city='צפת';render()"); g.click(".menu summary"); g.click("#btnPdf")
+    assert pathlib.Path(dl.value.path()).read_bytes()[:5] == b"%PDF-"; g.evaluate("resetFilters()")
+    # smart search, suggestions, ads
+    g.evaluate("scrollTo(0,0)"); g.fill("#q", "משקפיים בירושלים עם קהילות"); g.wait_for_selector("#smart button"); shot(g, "14-smart"); g.press("#q", "Enter"); assert g.evaluate("[F.city,F.card,[...F.sups].join()].join('|')") == "ירושלים|kehilot|optic" and cnt(g) > 0; g.evaluate("resetFilters()")
+    g.fill("#q", "מילאנו אופטיקק"); g.wait_for_selector("[data-try]"); shot(g, "15-try"); g.click("[data-try] >> nth=0"); assert cnt(g) > 0; g.click("#activeF .af >> nth=0") if g.locator("#activeF .af").count() else None; g.evaluate("resetFilters()")
+    assert g.locator("[data-slot] .ad-box").count() == 2 and g.locator("#results .ad-feed").count() == 1; g.locator("[data-slot=side]").scroll_into_view_if_needed(); shot(g, "16-ads"); g.locator("[data-slot=wide]").scroll_into_view_if_needed(); shot(g, "17-ad-wide"); g.click("[data-slot=wide] .ad-box"); assert "רבע" in g.inner_text("#legalBody"); shot(g, "18-ad-page"); g.click("#legalBody [data-msg=ads]"); assert g.input_value("#m_type") == "ads"; g.click("#msg [data-close]")
+    # an injected script must not run
+    g.evaluate("()=>{const s=document.createElement('script');s.textContent='window.hacked=1';document.body.append(s);const d=document.createElement('div');d.innerHTML='<img src=x onerror=window.hacked=1>';document.body.append(d)}"); g.wait_for_timeout(300); assert not g.evaluate("window.hacked"); errs.clear()
+    # location stays in the browser
+    g.context.grant_permissions(["geolocation"]); g.context.set_geolocation({"latitude": 32.96, "longitude": 35.49}); g.click("#nearBtn"); g.wait_for_timeout(800); assert g.evaluate("F.city") == "צפת"; g.evaluate("resetFilters()")
     g.click("footer [data-legal=privacy]"); assert "GitHub" in g.inner_text("#legalBody") and "כניסה עם גוגל" not in g.inner_text("#legalBody"); g.click("#legal [data-close]")
     code = g.evaluate("btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(snapshot()))))")
     # shared link and transfer on a new device
@@ -56,8 +72,23 @@ with sync_playwright() as p:
     # old favorites by id are converted; hostile data from the server is inert
     o = page(); o.add_init_script("if(!localStorage['kartisiya:favs'])localStorage['kartisiya:favs']='[\"kaspa-0\",\"gone-1\"]'"); o.goto(URL); assert o.evaluate("favs.size") == 1
     calls = []; l = page(login=True, calls=calls, remote={"mine": ["avrech"], "profile": {"city": "<img src=x onerror=window.bad=1>", "sups": ["zz"]}, "vouchers": [{"id": "1", "name": "<img src=x onerror=window.bad=1>", "exp": "x"}], "notes": None})
-    l.goto(URL); assert l.is_visible("#btnAccount") and not l.is_checked("#cMail"); shot(l, "13-login"); l.click("#cMail"); l.click("#fakeG"); l.wait_for_function("document.querySelector('#btnAccount').textContent==='החשבון שלי'"); assert calls[0]["action"] == "login" and calls[0]["marketing"] is True and calls[0]["consentText"]
+    l.goto(URL); assert l.is_visible("#btnAccount") and not l.is_checked("#cMail"); shot(l, "13-login"); l.click("#cMail"); l.click("#fakeG"); l.wait_for_timeout(800); assert l.inner_text("#btnAccount") == "החשבון שלי"; assert calls[0]["action"] == "login" and calls[0]["marketing"] is True and calls[0]["consentText"]
     l.evaluate("document.querySelector('#quiz').close()"); l.click("#btnVouchers"); l.wait_for_timeout(300); assert not l.evaluate("window.bad"); l.fill("#v_name", "א"); l.click("#vForm [type=submit]"); l.wait_for_timeout(1800); assert calls[-1]["action"] == "save" and len(calls[-1]["prefs"]["vouchers"]) == 2; l.click("#vouch [data-close]")
     l.click("footer [data-msg=general]"); l.fill("#m_text", "שלום"); l.click("#m_send"); l.wait_for_timeout(300); assert calls[-1]["action"] == "message" and l.is_hidden("#msg"); l.click("#btnAccount"); l.click("#aDel"); l.click("#aDel"); l.wait_for_timeout(300); assert calls[-1]["action"] == "delete" and ls(l, "acc") is None
     f = page(); f.goto(URL + "kartisiya-offline.html"); assert f.is_hidden("#quiz") and cnt(f) == total
+    # ad management
+    a = page(1300, 1000); a.goto(URL + "admin.html"); a.wait_for_selector(".ad"); shot(a, "19-admin"); a.click("#bNew"); a.fill("[data-k=title]", "<b>בדיקה</b>"); a.fill("[data-k=link]", "javascript:alert(1)"); a.click("#bPub"); assert "https://" in a.inner_text("#msg") and a.is_hidden("#pub"); a.fill("[data-k=link]", "https://example.com/"); assert a.locator("#pv a[rel*=sponsored]").count() == 1 and a.locator("#pv b b").count() == 0
+    a.click("[data-kind=image]"); png = pathlib.Path(ROOT / "assets/icon-512.png").read_bytes(); a.set_input_files("#file", {"name": "x.svg", "mimeType": "image/svg+xml", "buffer": b"<svg xmlns='http://www.w3.org/2000/svg' onload='alert(1)'/>"}); a.wait_for_selector("#probs .bad"); a.set_input_files("#file", {"name": "x.png", "mimeType": "image/png", "buffer": png}); a.wait_for_selector("#pv img"); a.fill("[data-k=alt]", "תיאור"); a.fill("[data-p=side]", "400"); assert a.inner_text("[data-c=side]") == "100 ₪"
+    gh = []; base = (ROOT / "ads/ads.json").read_bytes()
+    def github(r):
+        u = r.request.url; gh.append((r.request.method, u, r.request.post_data)); assert r.request.headers["authorization"] == "Bearer tok"
+        h = {"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*"}
+        if "contents/" in u: return r.fulfill(json={"content": base64.b64encode(base).decode()}, headers=h)
+        return r.fulfill(json={"sha": "s%d" % len(gh), "object": {"sha": "head"}, "tree": {"sha": "tree"}}, headers=h)
+    a.route("https://api.github.com/**", lambda r: r.fulfill(status=204, headers={"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*"}) if r.request.method == "OPTIONS" else github(r))
+    a.click("#bPub"); a.fill("#tok", "tok"); a.click("#pubGo"); a.wait_for_selector("#pubMsg .ok"); tree = json.loads(next(d for m, u, d in gh if u.endswith("git/trees"))); assert [t["path"] for t in tree["tree"]][0] == "ads/ads.json" and len(tree["tree"]) == 2; assert json.loads(next(d for m, u, d in gh if u.endswith("git/commits") and m == "POST"))["author"]["name"] == "kartisiya-ads"
+    assert not any("tok" in str(v) for v in a.evaluate("Object.values(localStorage).concat(Object.values(sessionStorage))")); shot(a, "20-admin-edit")
+    a.click("#pub button[value=x]") if a.is_visible("#pub") else None
+    w = page(); w.goto(URL); w.click("#quizSkipAll"); w.click(".menu summary"); w.click("#btnWipe"); w.click("#wipeGo"); w.wait_for_selector("#quiz[open]")
+    print("outside hosts:", outside)
     assert not errs, errs; b.close(); print("site: OK,", total, "stores")

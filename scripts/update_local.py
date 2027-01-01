@@ -23,8 +23,8 @@ run("git", "fetch", "origin", "main")
 run("git", "switch", "--no-track", "-c", branch, "origin/main")
 if subprocess.run(["node", "scripts/fetch_browser.js", "--headed", *names], cwd=ROOT).returncode:
     sys.exit("אף רשימה לא התעדכנה. אפשר לנסות שוב מאוחר יותר.")
-run(sys.executable, "-X", "utf8", "scripts/parse_more.py")
-run("git", "add", "data", "raw")
+run(sys.executable, "-X", "utf8", "scripts/update_data.py")
+run("git", "add", "data", "raw", "meta")
 if not out("git", "diff", "--cached", "--name-only"):
     sys.exit("אין שינויים ברשימות.")
 run("git", "commit", "-m", "עדכון נתונים מהמחשב: " + ", ".join(names))

@@ -39,24 +39,28 @@ export function phoneAnswer(db, p) {
   const r = searchStores(db, q), names = cardNames(db);
   if (!r.length) return end("לא נמצאו חנויות", "אפשר לחייג שוב ולנסות חיפוש אחר");
   // כל עמוד נשמר במשתנה משלו, כי ימות שולחים שוב את כל ההקשות הקודמות
-  let page = 0; while (p["p" + page]) { if (p["p" + page] === "2") return restart; if (p["p" + page] !== "1") return end("תודה ולהתראות"); page++; }
+  let page = 0, step = 0; for (; p["p" + step]; step++) { const k = p["p" + step]; if (k === "2") return restart; if (k === "1") page++; else if (k !== "3") return end("תודה ולהתראות"); if (step > 200) return end("תודה ולהתראות"); }
   const from = page * PER_PAGE, part = r.slice(from, from + PER_PAGE);
   if (!part.length) return end("אין תוצאות נוספות", "תודה ולהתראות");
   const lines = part.map((x) => `${x.name} ${x.offers.map((o) => names[o.card] + " " + o.text.slice(0, 120)).join(" וגם ")}`);
   const more = from + PER_PAGE < r.length;
-  return read([...(page ? [] : [title, `נמצאו ${r.length} חנויות`]), ...lines, "יש לוודא את ההנחה מול בית העסק", ...(more ? ["להמשך הקישו 1"] : []), "לחיפוש חדש הקישו 2"], "p" + page, 1, 10, more ? "1.2" : "2");
+  return read([...(page ? [] : [title, `נמצאו ${r.length} חנויות`]), ...lines, "יש לוודא את ההנחה מול בית העסק", ...(more ? ["להמשך הקישו 1"] : []), "לחיפוש חדש הקישו 2", "לשמיעה חוזרת הקישו 3"], "p" + step, 1, 10, more ? "1.2.3" : "2.3");
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request, env = {}) {
+    if (!["GET", "POST"].includes(request.method) || +(request.headers.get("content-length") || 0) > 20000) return new Response("", { status: 405 });
     const url = new URL(request.url), body = request.method === "POST" ? new URLSearchParams(await request.text()) : null, p = {};
     for (const src of [url.searchParams, body]) if (src) for (const [k, v] of src) p[k] = v; // ערך חוזר: האחרון קובע
+    // KEY: סוד שנקבע ב-Cloudflare ומופיע גם בכתובת שבשלוחה, כדי שרק המערכת הטלפונית תקבל תשובות
+    if (env.KEY && p.key !== env.KEY) return new Response("", { status: 403 });
+    for (const k of Object.keys(p)) p[k] = String(p[k]).slice(0, 200);
     let out;
     try {
       if (p.hangup === "yes") out = "";
       else out = phoneAnswer(await (await fetch(DATA_URL, { cf: { cacheTtl: 900, cacheEverything: true } })).json(), p);
     } catch (e) { console.error(e); out = `id_list_message=${say("המידע לא זמין כרגע נסו שוב בעוד כמה דקות")}.g-hangup`; }
-    return new Response(out, { headers: { "content-type": "text/plain; charset=utf-8" } });
+    return new Response(out, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff", "x-robots-tag": "noindex" } });
   },
 };
 

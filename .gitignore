@@ -2,3 +2,7 @@ dist/
 raw/yachdav/
 raw/kehilot/
 __pycache__/
+raw/feeds/
+raw/result.json
+raw/stale.txt
+*.part

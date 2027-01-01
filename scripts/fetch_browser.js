@@ -111,6 +111,7 @@ async function fetchSource(browser, name) {
   const names = args.length ? args : Object.keys(SOURCES);
   const browser = await chromium.launch({ headless: !HEADED });
   let failed = 0;
+  const result = {};
   for (const name of names) {
     const file = path.join(RAW, `${name}.json`);
     let prev = 0;
@@ -120,12 +121,18 @@ async function fetchSource(browser, name) {
       const n = size(data);
       if (!n || n < prev * 0.5) throw new Error(`only ${n} rows (previously ${prev})`);
       fs.writeFileSync(file, JSON.stringify(data), "utf8");
+      result[name] = "ok";
       console.log(`${name}: ${n} (previously ${prev})`);
     } catch (e) {
       failed++;
+      result[name] = "error";
       console.log(`::warning::${name}: not updated, keeping the previous list. ${String(e.message).split("\n")[0]}`);
     }
   }
   await browser.close();
+  const rf = path.join(RAW, "result.json");
+  let all = {};
+  try { all = JSON.parse(fs.readFileSync(rf, "utf8")); } catch {}
+  fs.writeFileSync(rf, JSON.stringify(Object.assign(all, result)), "utf8");
   if (failed === names.length) process.exit(1);
 })();

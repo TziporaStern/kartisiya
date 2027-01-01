@@ -5,7 +5,7 @@
  * מאפייני סקריפט: GOOGLE_CLIENT_ID (חובה לכניסה), OWNER_EMAIL (לאן מגיעות פניות), INFO_ALIAS (כתובת המענה האוטומטי, רשות).
  */
 var SITE_URL = "https://tziporastern.github.io/kartisiya/";
-var USERS = ["sub", "email", "name", "marketing", "consentAt", "consentText", "changedAt", "prefs", "createdAt", "unsub"];
+var USERS = ["sub", "email", "name", "marketing", "consentAt", "consentText", "changedAt", "prefs", "createdAt", "unsub", "epoch", "seenAt"];
 
 function prop(k) { return PropertiesService.getScriptProperties().getProperty(k) || ""; }
 function setProp(k, v) { PropertiesService.getScriptProperties().setProperty(k, v); }
@@ -18,10 +18,12 @@ function setup() {
     var ss = SpreadsheetApp.create("כרטיסיה - משתמשים ופניות");
     ss.getSheets()[0].setName("users").appendRow(USERS);
     ss.insertSheet("messages").appendRow(["date", "type", "name", "email", "text", "status"]);
+    ss.insertSheet("adclicks").appendRow(["date", "ad", "clicks"]);
     ss.insertSheet("mailing").appendRow(["נושא", "תוכן", "סטטוס (לכתוב: לשליחה)", "נשלחו עד שורה"]);
     setProp("SHEET_ID", ss.getId());
   }
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger("cleanup").timeBased().everyDays(1).atHour(3).create();
   if (prop("INFO_ALIAS")) ScriptApp.newTrigger("answerMails").timeBased().everyMinutes(5).create();
   console.log("מוכן. הגיליון: https://docs.google.com/spreadsheets/d/" + prop("SHEET_ID"));
 }
@@ -34,8 +36,8 @@ function doPost(e) {
   var out;
   try {
     if (!e.postData || e.postData.contents.length > 60000) throw new Error("size");
-    var d = JSON.parse(e.postData.contents), f = { login: login, load: load, save: save, consent: consent, "delete": remove, message: message }[d.action];
-    if (!f) throw new Error("action");
+    var d = JSON.parse(e.postData.contents), f = { login: login, load: load, save: save, consent: consent, "delete": remove, logoutAll: logoutAll, message: message, adclick: adclick }[d.action];
+    if (!Object.prototype.hasOwnProperty.call({ login: 1, load: 1, save: 1, consent: 1, "delete": 1, logoutAll: 1, message: 1, adclick: 1 }, d.action)) throw new Error("action");
     out = f(d); out.ok = true;
   } catch (err) {
     var known = ["session", "busy", "size", "action", "token", "empty"];
@@ -47,17 +49,25 @@ function doPost(e) {
 
 /* ---------- חשבונות ---------- */
 function sign(text) { return Utilities.base64EncodeWebSafe(Utilities.computeHmacSha256Signature(text, prop("SECRET"))); }
-function makeSession(sub) { var b = sub + "." + (Date.now() + 180 * 864e5); return b + "." + sign(b); }
-function subOf(session) {
-  var p = String(session || "").split(".");
-  if (p.length !== 3 || sign(p[0] + "." + p[1]) !== p[2] || +p[1] < Date.now()) throw new Error("session");
-  return p[0];
+/** השוואה בזמן קבוע */
+function same(a, b) { if (a.length !== b.length) return false; for (var x = 0, i = 0; i < a.length; i++) x |= a.charCodeAt(i) ^ b.charCodeAt(i); return x === 0; }
+/** session: מזהה.תפוגה.דור.חתימה. "יציאה מכל המכשירים" מעלה את הדור, וכל החיבורים הישנים מפסיקים לעבוד */
+function makeSession(sub, epoch) { var b = sub + "." + (Date.now() + 90 * 864e5) + "." + (+epoch || 0); return b + "." + sign(b); }
+function readSession(session) {
+  var p = cut(session, 400).split(".");
+  if (p.length !== 4 || !prop("SECRET") || !same(sign(p[0] + "." + p[1] + "." + p[2]), p[3]) || +p[1] < Date.now()) throw new Error("session");
+  return { sub: p[0], epoch: +p[2] };
 }
+/** מונה בזיכרון זמני, להגבלת קצב */
+function limit(key, max, seconds) { var c = CacheService.getScriptCache(), n = +c.get(key) || 0; if (n >= max) throw new Error("busy"); c.put(key, String(n + 1), seconds); }
 function checkToken(credential) {
   var r = UrlFetchApp.fetch("https://oauth2.googleapis.com/tokeninfo?id_token=" + encodeURIComponent(cut(credential, 4000)), { muteHttpExceptions: true });
   if (r.getResponseCode() !== 200) throw new Error("token");
   var t = JSON.parse(r.getContentText());
   if (!prop("GOOGLE_CLIENT_ID") || t.aud !== prop("GOOGLE_CLIENT_ID") || ["accounts.google.com", "https://accounts.google.com"].indexOf(t.iss) < 0 || +t.exp * 1000 < Date.now() || String(t.email_verified) !== "true") throw new Error("token");
+  // אסימון של גוגל תקף לכניסה אחת
+  var c = CacheService.getScriptCache(), k = "t" + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, String(credential)));
+  if (c.get(k)) throw new Error("token"); c.put(k, "1", 3700);
   return t;
 }
 function locked(f) { var l = LockService.getScriptLock(); if (!l.tryLock(15000)) throw new Error("busy"); try { return f(); } finally { l.releaseLock(); } }
@@ -71,20 +81,24 @@ function prefsOf(u) { try { return u.prefs ? JSON.parse(u.prefs) : null; } catch
 function setConsent(u, yes, text) { u.marketing = !!yes; u.consentAt = new Date().toISOString(); u.consentText = yes ? cut(text, 300) : "בוטל"; }
 
 function login(d) {
+  limit("l" + Math.floor(Date.now() / 6e4), 30, 120);
   var t = checkToken(d.credential);
   return locked(function () {
-    var u = findUser(t.sub) || { sub: t.sub, createdAt: new Date().toISOString(), marketing: false, changedAt: 0, prefs: "", unsub: Utilities.getUuid() };
-    u.email = t.email; u.name = cut(t.name || t.email, 80);
+    var u = findUser(t.sub) || { sub: t.sub, createdAt: new Date().toISOString(), marketing: false, changedAt: 0, prefs: "", unsub: Utilities.getUuid(), epoch: 0 };
+    u.email = t.email; u.name = cut(t.name || t.email, 80); u.seenAt = new Date().toISOString().slice(0, 10);
     if (d.marketing) setConsent(u, true, d.consentText); // כניסה חוזרת בלי סימון אינה מבטלת הסכמה קיימת
     writeUser(u);
-    return { name: u.name, email: u.email, session: makeSession(t.sub), marketing: u.marketing === true, prefs: prefsOf(u), changedAt: +u.changedAt || 0 };
+    return { name: u.name, email: u.email, session: makeSession(t.sub, u.epoch), marketing: u.marketing === true, prefs: prefsOf(u), changedAt: +u.changedAt || 0 };
   });
 }
-function user(d) { var u = findUser(subOf(d.session)); if (!u) throw new Error("session"); return u; }
+function user(d) { var s = readSession(d.session), u = findUser(s.sub); if (!u || (+u.epoch || 0) !== s.epoch) throw new Error("session"); return u; }
+function logoutAll(d) { return locked(function () { var u = user(d); u.epoch = (+u.epoch || 0) + 1; writeUser(u); return {}; }); }
 function load(d) { var u = user(d); return { marketing: u.marketing === true, prefs: prefsOf(u), changedAt: +u.changedAt || 0 }; }
 function save(d) {
-  var p = JSON.stringify(d.prefs || {}); if (p.length > 45000) throw new Error("size");
-  return locked(function () { var u = user(d); u.prefs = p; u.changedAt = Math.min(+d.changedAt || 0, Date.now()); writeUser(u); return {}; });
+  if (!d.prefs || typeof d.prefs !== "object" || Array.isArray(d.prefs)) throw new Error("size");
+  limit("s" + readSession(d.session).sub, 60, 600);
+  var p = JSON.stringify(d.prefs); if (p.length > 45000) throw new Error("size");
+  return locked(function () { var u = user(d); u.prefs = p; u.changedAt = Math.min(+d.changedAt || 0, Date.now()); u.seenAt = new Date().toISOString().slice(0, 10); writeUser(u); return {}; });
 }
 function consent(d) { return locked(function () { var u = user(d); setConsent(u, d.marketing, d.consentText); writeUser(u); return {}; }); }
 function remove(d) { return locked(function () { var u = user(d); sheet("users").deleteRow(u.row); return {}; }); }
@@ -102,6 +116,28 @@ function message(d) {
     if (mail) o.replyTo = mail; MailApp.sendEmail(o);
   } catch (err) { console.error("הפנייה נשמרה בגיליון, אבל ההתראה במייל נכשלה: " + err); }
   return {};
+}
+
+/** סופר לחיצות על מודעה, לפי יום בלבד. לא נשמר מי לחץ. */
+function adclick(d) {
+  var id = String(d.ad || ""); if (!/^[a-z0-9-]{1,40}$/.test(id)) throw new Error("action");
+  limit("a" + Math.floor(Date.now() / 6e4), 60, 120);
+  locked(function () {
+    var s = sheet("adclicks"), v = s.getDataRange().getValues(), day = Utilities.formatDate(new Date(), "Asia/Jerusalem", "'יום 'yyyy-MM-dd");
+    for (var i = v.length - 1; i > 0; i--) if (v[i][0] === day && v[i][1] === id) { s.getRange(i + 1, 3).setValue(+v[i][2] + 1); return; }
+    s.appendRow([day, id, 1]);
+  });
+  return {};
+}
+
+/* ---------- ניקוי יומי: לא שומרים מידע שאין בו צורך ---------- */
+function cleanup() {
+  locked(function () {
+    var year = Date.now() - 365 * 864e5, s = sheet("messages"), v = s.getDataRange().getValues();
+    for (var i = v.length - 1; i > 0; i--) if (new Date(v[i][0]).getTime() < year) s.deleteRow(i + 1);
+    var u = sheet("users"), w = u.getDataRange().getValues(), at = USERS.indexOf("seenAt"), old = Date.now() - 730 * 864e5;
+    for (var j = w.length - 1; j > 0; j--) if (w[j][at] && new Date(w[j][at]).getTime() < old) u.deleteRow(j + 1);
+  });
 }
 
 /* ---------- דיוור: רק למי שאישר ---------- */
@@ -151,8 +187,8 @@ function answerMails() {
         var c = CacheService.getScriptCache(), k = "r" + Utilities.base64EncodeWebSafe(from), n = +c.get(k) || 0;
         if (n >= 15 || MailApp.getRemainingDailyQuota() < 15) return; c.put(k, String(n + 1), 21600);
         db = db || JSON.parse(UrlFetchApp.fetch(SITE_URL + "search.json").getContentText());
-        var a = mailAnswer(db, m.getSubject(), m.getPlainBody());
-        MailApp.sendEmail({ to: from, name: "כרטיסיה", subject: "Re: " + (m.getSubject() || "כרטיסיה"), body: a });
+        var a = mailAnswer(db, m.getSubject(), m.getPlainBody()), html = '<div dir="rtl" style="font:16px/1.6 Arial,sans-serif;text-align:right;white-space:pre-line">' + a.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/^• (.+)$/gm, "<b>$1</b>").replace(SITE_URL, '<a href="' + SITE_URL + '">' + SITE_URL + "</a>") + "</div>";
+        MailApp.sendEmail({ to: from, name: "כרטיסיה", subject: "Re: " + cut(m.getSubject() || "כרטיסיה", 150).replace(/^(Re:\s*)+/i, "").replace(/[\r\n]/g, " "), body: a, htmlBody: html });
         th.addLabel(label);
       });
     });
