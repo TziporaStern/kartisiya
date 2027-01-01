@@ -24,7 +24,8 @@ GENERIC = re.compile(r"^(כללי|רשתות מכבדות|אחר|שונות|)$")
 
 
 def key(name):
-    return re.sub(r"[\"'״׳`\-–—.,()|/&+!\s]", "", str(name or "").lower())
+    k = re.sub(r"[\"'״׳`\-–—.,()|/&+!\s]", "", str(name or "").lower())
+    return re.sub(r"^(\d+)(\D.*)$", r"\2\1", k)  # "13 אבניו" and "אבניו 13" are one store
 
 
 def match(text):

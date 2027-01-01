@@ -483,10 +483,10 @@ let EXTRA = LS.get("extra", []);EXTRA=Array.isArray(EXTRA)?EXTRA.filter(d=>d&&ty
 let DATA = OFFICIAL.concat(EXTRA);
 try{localStorage.removeItem("kartisiya:data")}catch{}
 let mine = new Set(LS.get("mine", []).filter(id=>cardById[id]||String(id).startsWith("c_")));
-const gkey=n=>String(n||"").toLowerCase().replace(/["'״׳`\-–—.,()|/&+!]/g,"").replace(/\s+/g,"");
+const gkey=n=>String(n||"").toLowerCase().replace(/["'״׳`\-–—.,()|/&+!]/g,"").replace(/\s+/g,"").replace(/^(\d+)(\D.*)$/,"$2$1"); // "13 אבניו" ו"אבניו 13" הן חנות אחת
 // מועדפים נשמרים לפי שם החנות: המזהים ברשימות משתנים בכל עדכון לילי
 const fkey=d=>"n:"+gkey(d.name);
-let favs = new Set(LS.get("favs", []).map(f=>{if(String(f).startsWith("n:"))return f;const d=DATA.find(x=>x.id===f);return d?fkey(d):null}).filter(Boolean));
+let favs = new Set(LS.get("favs", []).map(f=>{if(String(f).startsWith("n:"))return "n:"+gkey(f.slice(2));const d=DATA.find(x=>x.id===f);return d?fkey(d):null}).filter(Boolean));
 const F = {q:"",cat:"",city:"",card:"",type:"",min:0,fav:false,sups:new Set(),format:"",isNew:false,loose:true,onlyMine:LS.get("onlyMine",false),sort:"disc",view:LS.get("view","grid")};
 const $ = s=>document.querySelector(s);
 const esc = s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

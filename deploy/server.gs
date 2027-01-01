@@ -243,7 +243,7 @@ function searchStores(db, q) {
     if (q.sups && q.sups.length && !r[5].some(function (s) { return q.sups.indexOf(s) >= 0; })) return;
     var n = squash(r[0]);
     if (words.length && !words.every(function (w) { return n.indexOf(w) >= 0; })) return;
-    var g = by[n]; if (!g) { g = by[n] = { name: r[0], cities: [], offers: [], best: 0, address: "", phone: "" }; out.push(g); }
+    var k = n.replace(/^(\d+)(\D.*)$/, "$2$1"), g = by[k]; if (!g) { g = by[k] = { name: r[0], cities: [], offers: [], best: 0, address: "", phone: "" }; out.push(g); }
     r[2].forEach(function (c) { if (g.cities.indexOf(c) < 0) g.cities.push(c); });
     if (!g.offers.some(function (o) { return o.card === r[1] && o.text === r[4]; })) g.offers.push({ card: r[1], text: r[4], disc: r[3] });
     g.best = Math.max(g.best, r[3]); g.address = g.address || r[6]; g.phone = g.phone || r[7];

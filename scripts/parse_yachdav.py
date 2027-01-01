@@ -29,8 +29,10 @@ for key, (region, city0) in REG.items():
     if not f.exists():
         continue
     for r in json.load(open(f)):
+        # the national page holds four tables side by side, and a row cut across them mixes different stores
+        if len(r) > 12:
+            continue
         c = r[1:]
-        c = [x for x in c]
         while c and c[-1] == '' and len(c) > 8:
             c.pop()
         if len(c) < 8:
