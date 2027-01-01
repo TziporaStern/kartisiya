@@ -1,0 +1,40 @@
+<dialog id="quiz" aria-labelledby="quizTitle"><div class="dlg-head"><h2 id="quizTitle"></h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div><div class="dlg-body"><div class="q-steps" id="quizSteps" aria-hidden="true"></div><div id="quizBody" style="display:grid;gap:14px"></div><div class="q-nav"><button class="btn" type="button" id="quizBack">חזרה</button><div class="sp"></div><button class="btn ghost" type="button" id="quizSkip">דילוג על השאלה</button><button class="btn primary" type="button" id="quizNext">המשך</button></div><button class="linkbtn" type="button" id="quizSkipAll" style="border:0;background:none;color:var(--muted);justify-self:center">דילוג על הכול וכניסה לאתר</button></div></dialog>
+
+<dialog id="vouch" aria-labelledby="vTitle"><div class="dlg-head"><h2 id="vTitle">התלושים והכרטיסים שלי</h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div><div class="dlg-body">
+  <p class="hint">רשמו כרטיסים פיזיים ותלושים דיגיטליים, כולל יתרה ותוקף, ונזכיר כאן לפני שהם פגים. אל תרשמו מספר כרטיס מלא, קוד תלוש או סיסמה.</p>
+  <div id="vList" style="display:grid;gap:8px"></div>
+  <form class="admin-sec" id="vForm"><h3>הוספת תלוש או כרטיס</h3><div class="form-grid">
+    <div class="field"><label for="v_name">שם</label><input class="in" type="text" id="v_name" maxlength="80" list="v_cards" required placeholder="לדוגמה: תלוש לחג"><datalist id="v_cards"></datalist></div>
+    <div class="field"><label for="v_format">צורה</label><select id="v_format"><option value="physical">כרטיס או תלוש פיזי</option><option value="digital">תלוש דיגיטלי</option></select></div>
+    <div class="field"><label for="v_exp">בתוקף עד</label><input class="in" type="date" id="v_exp"></div>
+    <div class="field"><label for="v_bal">יתרה (₪)</label><input class="in" type="number" id="v_bal" min="0" max="100000" step="0.01"></div>
+    <div class="field full"><label for="v_note">הערה</label><input class="in" type="text" id="v_note" maxlength="200" placeholder="היכן הוא שמור, אילו חנויות, מי נתן"></div>
+  </div><div class="row"><button class="btn primary" type="submit">הוספה</button><button class="btn" type="button" id="vIcs">תזכורות תוקף ליומן</button></div></form>
+</div></dialog>
+
+<dialog id="rec" aria-labelledby="recTitle"><div class="dlg-head"><h2 id="recTitle">איזה כרטיס מתאים לי?</h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div><div class="dlg-body">
+  <div class="field"><label for="recCity">עיר</label><select id="recCity"></select></div>
+  <div><div class="flabel" style="margin-bottom:6px">תחומים</div><div class="pick-grid" id="recSups"></div></div>
+  <div id="recOut" style="display:grid;gap:10px"></div>
+  <p class="hint">הסדר נקבע לפי מספר החנויות וגובה ההנחה ברשימות שבאתר. אין בו תשלום או העדפה, והוא אינו המלצה. חלק מהכרטיסים ניתנים רק דרך קהילה או ארגון.</p>
+</div></dialog>
+
+<dialog id="msg" aria-labelledby="msgTitle"><div class="dlg-head"><h2 id="msgTitle">כתבו לנו</h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div><div class="dlg-body"><form id="msgForm" style="display:grid;gap:12px">
+  <div class="field"><label for="m_type">נושא</label><select id="m_type"><option value="general">הודעה או רעיון לשיפור</option><option value="card">בקשה להוספת כרטיס או תלוש</option><option value="error">טעות, הנחה שלא כובדה או הסרת עסק</option><option value="issuer">מנפיק כרטיס או בעל עסק</option><option value="ads">פרסום באתר</option></select></div>
+  <p class="hint" id="m_cardhint">זה אתר ראשוני, ויש עוד הרבה כרטיסים שעוד לא נכנסו. כל פרט עוזר, גם אם אין לכם את הכול.</p>
+  <div id="m_card" class="form-grid">
+    <div class="field"><label for="m_cname">שם הכרטיס או התלוש</label><input class="in" id="m_cname" type="text" maxlength="100"></div>
+    <div class="field"><label for="m_cformat">צורה</label><select id="m_cformat"><option>לא ידוע</option><option>פיזי</option><option>דיגיטלי</option><option>גם וגם</option></select></div>
+    <div class="field"><label for="m_curl">קישור לאתר הכרטיס</label><input class="in" id="m_curl" type="text" inputmode="url" maxlength="400" placeholder="https://"></div>
+    <div class="field"><label for="m_clist">קישור לרשימת החנויות או ההנחות</label><input class="in" id="m_clist" type="text" inputmode="url" maxlength="400" placeholder="https://"></div>
+  </div>
+  <div class="field"><label for="m_text">ההודעה</label><textarea id="m_text" rows="4" maxlength="3000"></textarea></div>
+  <div class="form-grid" id="m_who"><div class="field"><label for="m_name">שם (לא חובה)</label><input class="in" id="m_name" type="text" maxlength="80" autocomplete="name"></div><div class="field"><label for="m_mail">דוא"ל לתשובה (לא חובה)</label><input class="in" id="m_mail" type="email" maxlength="200" autocomplete="email" dir="ltr"></div></div>
+  <label class="hp" aria-hidden="true">אתר<input id="m_hp" type="text" tabindex="-1" autocomplete="off"></label>
+  <p class="hint" id="m_public"></p>
+  <div class="row"><button class="btn primary" type="submit" id="m_send">שליחה</button><button class="btn" type="button" id="m_copy">העתקת ההודעה</button></div>
+</form></div></dialog>
+
+<dialog id="acct" aria-labelledby="acctTitle"><div class="dlg-head"><h2 id="acctTitle">החשבון שלי</h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div><div class="dlg-body" id="acctBody"></div></dialog>
+
+<dialog id="info" aria-labelledby="infoTitle"><div class="dlg-head"><h2 id="infoTitle"></h2><button class="x" type="button" data-close aria-label="סגירה">×</button></div><div class="dlg-body" id="infoBody"></div></dialog>

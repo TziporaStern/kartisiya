@@ -42,10 +42,11 @@ jobs:
       - run: npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - run: python3 scripts/fetch_sources.py
       - run: python3 scripts/update_data.py
+      - run: python3 scripts/track_new.py
       - run: python3 scripts/build.py
       - name: שמירת השינויים
         run: |
           git config user.name "kartisiya-bot"
           git config user.email "kartisiya-bot@users.noreply.github.com"
-          git add data raw
+          git add data raw meta
           if git diff --cached --quiet; then echo "אין שינויים"; else git commit -m "עדכון נתונים אוטומטי" && git push; fi

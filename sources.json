@@ -1,5 +1,10 @@
 {
-  "kehilot": {"url": "https://kehilotcard.co.il/api/public/benefits"},
+  "launched": false,
+  "hidden": [],
+  "note": "launched: false = גרסת הרצה, עם פס הודעה ובלי מנועי חיפוש. לשנות ל-true ביום ההשקה. hidden: מזהי כרטיסים שלא יוצגו בשום ערוץ (אתר, אופליין, מייל, טלפון), למשל [\"yachdav\"].",
+  "kehilot": {
+    "url": "https://kehilotcard.co.il/api/public/benefits"
+  },
   "yachdav": {
     "note": "קישורי הספחים מתוך המייל האוטומטי של יחדיו. אם הם מתחלפים, מעדכנים כאן.",
     "files": {

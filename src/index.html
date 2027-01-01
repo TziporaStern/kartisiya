@@ -201,6 +201,7 @@ footer .linkbtn:hover{text-decoration:underline}
 #pdfStage table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
 #pdfStage th,#pdfStage td{border:1px solid #c9d3e2;padding:6px 8px;text-align:right;vertical-align:top}
 #pdfStage th{background:#e9eef6}
+/*FEATURES_CSS*/
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -216,10 +217,19 @@ footer .linkbtn:hover{text-decoration:underline}
       <input id="q" type="search" placeholder="חיפוש עסק, עיר, מוצר או כרטיס…" autocomplete="off">
     </label>
     <div class="top-actions">
-      <button class="btn" id="btnXlsx" type="button">ייצוא לאקסל</button>
-      <button class="btn" id="btnPdf" type="button">ייצוא ל-PDF</button>
-      <button class="btn" id="btnOffline" type="button" title="קובץ אחד שנפתח בכל דפדפן, גם בלי אינטרנט">הורדת האתר לשימוש אופליין</button>
-      <button class="btn primary" id="btnAdmin" type="button">ניהול נתונים</button>
+      <button class="btn primary" id="btnQuiz" type="button">שאלון התאמה</button>
+      <button class="btn" id="btnAccount" type="button" hidden>כניסה</button>
+      <button class="btn" type="button" data-msg="general">כתבו לנו</button>
+      <details class="menu"><summary class="btn">עוד</summary><div class="menu-box">
+        <button class="btn" id="btnNews" type="button">מה חדש</button>
+        <button class="btn" id="btnShare" type="button">שיתוף החיפוש</button>
+        <button class="btn" id="btnXlsx" type="button">ייצוא לאקסל</button>
+        <button class="btn" id="btnPdf" type="button">ייצוא ל-PDF</button>
+        <button class="btn" id="btnPrint" type="button">הדפסה</button>
+        <button class="btn" id="btnOffline" type="button" title="קובץ אחד שנפתח בכל דפדפן, גם בלי אינטרנט">הורדת האתר לשימוש אופליין</button>
+        <button class="btn" id="btnTransfer" type="button">העברת ההגדרות למכשיר אחר</button>
+        <button class="btn" id="btnAdmin" type="button">ניהול נתונים</button>
+      </div></details>
     </div>
   </div>
 </header>
@@ -232,7 +242,13 @@ footer .linkbtn:hover{text-decoration:underline}
     </div>
     <label class="toggle"><input type="checkbox" id="onlyMine"> רק הטבות לכרטיסים שסימנתי</label>
   </div>
+  <div id="alerts"></div>
   <div class="groups" id="groups"></div>
+  <div class="wallet-tools">
+    <button class="btn" type="button" id="btnVouchers">התלושים ותוקף הכרטיסים שלי</button>
+    <button class="btn" type="button" id="btnRecommend">איזה כרטיס מתאים לי?</button>
+  </div>
+  <div class="notice"><div class="sp"><b>חסר כרטיס?</b> זה אתר ראשוני, ויש עוד הרבה כרטיסים ותלושים שעוד לא הגענו אליהם. נשמח שתשלחו לנו פרטים.</div><button class="btn primary" type="button" data-msg="card">בקשה להוספת כרטיס</button></div>
   <div class="sources" id="sources"></div>
 </section>
 
@@ -256,6 +272,16 @@ footer .linkbtn:hover{text-decoration:underline}
       <label for="fMin">הנחה מינימלית</label>
       <div class="range-row"><input type="range" id="fMin" min="0" max="50" step="5" value="0"><output id="fMinOut">0%</output></div>
     </div>
+    <div class="field">
+      <span class="flabel">צורת הכרטיס</span>
+      <div class="seg" id="fFormat" role="group" aria-label="צורת הכרטיס">
+        <button type="button" data-v="" aria-pressed="true">הכל</button>
+        <button type="button" data-v="physical" aria-pressed="false">פיזי</button>
+        <button type="button" data-v="digital" aria-pressed="false">דיגיטלי</button>
+      </div>
+    </div>
+    <label class="toggle"><input type="checkbox" id="fLoose" checked> לכלול רשתות שלא פורסמו להן ערים</label>
+    <label class="toggle"><input type="checkbox" id="fNew"> חנויות חדשות בלבד</label>
     <label class="toggle"><input type="checkbox" id="fFav"> מועדפים בלבד</label>
     <button class="btn ghost" type="button" id="resetF">ניקוי סינון</button>
     <div class="ad" aria-label="שטח פרסום"><span class="adlabel">פרסומת</span><b>מקום לפרסום</b>פרסום כאן תומך בהמשך פיתוח האתר</div>
@@ -266,6 +292,7 @@ footer .linkbtn:hover{text-decoration:underline}
       <button class="btn filters-btn" type="button" id="toggleRail">סינון</button>
       <div class="count"><span id="cnt">0</span> חנויות</div>
       <div class="sp"></div>
+      <button class="btn" type="button" id="btnCopyLink">העתקת קישור</button>
       <label class="flabel" for="sort">מיון</label>
       <select id="sort">
         <option value="disc">הנחה גבוהה תחילה</option>
@@ -278,6 +305,7 @@ footer .linkbtn:hover{text-decoration:underline}
         <button type="button" data-v="table" aria-pressed="false">טבלה</button>
       </div>
     </div>
+    <div class="chips sups" id="sups" role="group" aria-label="תחומים"></div>
     <div class="active-filters" id="activeF"></div>
     <div id="results"></div>
     <div class="ad" style="margin-top:18px" aria-label="שטח פרסום"><span class="adlabel">פרסומת</span><b>מקום לפרסום</b>באנר רחב לתמיכה באתר</div>
@@ -287,14 +315,16 @@ footer .linkbtn:hover{text-decoration:underline}
 <footer><div class="wrap">
   <div>
     <h4>כרטיסיה</h4>
-    <p style="margin:0">ריכוז ההנחות של כרטיסי ההטבות ומועדוני הצרכנות, במקום אחד. המידע מתפרסם באישור מנפיקי הכרטיסים. יש לוודא את התנאים המעודכנים מול בית העסק או מנפיק הכרטיס לפני רכישה.</p>
+    <p style="margin:0">ריכוז ההנחות של כרטיסי ההטבות ומועדוני הצרכנות, במקום אחד. המידע מבוסס על הרשימות שמפרסמים מנפיקי הכרטיסים. יש לוודא את התנאים המעודכנים מול בית העסק או מנפיק הכרטיס לפני רכישה.</p>
     <a class="credit" id="credit" href="#" target="_blank" rel="noopener"><img id="creditImg" alt="" width="30" height="30"><span><small>נבנה ומתוחזק על ידי</small><b id="creditName"></b></span></a>
   </div>
   <div>
     <h4>יצירת קשר</h4>
     <ul>
-      <li class="copy-row">דוא"ל: <code id="contactEmail"></code><button class="btn mini" type="button" data-copy="contactEmail">העתקה</button></li>
-      <li><button class="linkbtn" type="button" data-legal="contact">דיווח על טעות או הסרת עסק</button></li>
+      <li class="copy-row" id="mailRow">דוא"ל: <code id="contactEmail"></code><button class="btn mini" type="button" data-copy="contactEmail">העתקה</button></li>
+      <li><button class="linkbtn" type="button" data-msg="general">שליחת הודעה</button></li>
+      <li><button class="linkbtn" type="button" data-msg="card">בקשה להוספת כרטיס</button></li>
+      <li><button class="linkbtn" type="button" data-msg="error">דיווח על טעות או הסרת עסק</button></li>
       <li><button class="linkbtn" type="button" data-legal="ads">פרסום באתר</button></li>
     </ul>
   </div>
@@ -305,6 +335,7 @@ footer .linkbtn:hover{text-decoration:underline}
       <li><button class="linkbtn" type="button" data-legal="privacy">מדיניות פרטיות</button></li>
       <li><button class="linkbtn" type="button" data-legal="a11y">הצהרת נגישות</button></li>
       <li><button class="linkbtn" type="button" id="themeBtn">החלפת מצב תצוגה</button></li>
+      <li><button class="linkbtn" type="button" id="zoomBtn">הגדלת הטקסט</button></li>
     </ul>
   </div>
   <div style="grid-column:1/-1;font-size:12.5px" id="copyright"></div>
@@ -360,8 +391,9 @@ footer .linkbtn:hover{text-decoration:underline}
   </div>
 </dialog>
 
+<!--FEATURES_HTML-->
 <div id="pdfStage" aria-hidden="true"></div>
-<div class="toast" id="toast" role="status"></div>
+<div class="toast" id="toast" role="status" popover="manual"></div>
 
 <!--DATA-->
 <!--LIBS-->
@@ -372,9 +404,15 @@ const SITE = {
   builderName: "סטאר-קוד",            // שם המוצג בקרדיט
   builderUrl: "https://github.com/TziporaStern", // קישור לחשבון הגיטהאב
   builderLogo: "https://github.com/TziporaStern.png?size=96", // קישור ללוגו (ריק = ראשי תיבות)
-  contactEmail: "",                   // כתובת ליצירת קשר
+  contactEmail: "",                   // כתובת ליצירת קשר (מוצגת לציבור; ריק = לא מוצגת)
+  googleClientId: "",                 // מזהה הכניסה עם גוגל (docs/SETUP.md). ריק = בלי כניסה
+  apiUrl: "",                         // כתובת ה-Web App של tools/server.gs. ריק = בלי שרת
+  infoEmail: "",                      // מענה אוטומטי במייל (tools/server.gs). ריק = לא מוצג
+  infoPhone: "",                      // מענה טלפוני (tools/phone.js). ריק = לא מוצג
+  repoUrl: "https://github.com/TziporaStern/kartisiya",
+  siteUrl: "https://tziporastern.github.io/kartisiya/",
   a11yCoordinator: "",                // שם רכז/ת הנגישות
-  legalUpdated: "כסלו תשפ\"ז",
+  legalUpdated: "טבת תשפ\"ז",
 };
 document.documentElement.lang="he";document.documentElement.dir="rtl";
 
@@ -382,15 +420,15 @@ document.documentElement.lang="he";document.documentElement.dir="rtl";
 const CARDS = [
   // כרטיסי הנחה לציבור החרדי
   {id:"yachdav", name:"יחדיו", group:"חרדי", color:"#1c56b8", url:"", contact:"info@yachdov.co.il", updated:"כסלו תשפ\"ז", sourceNote:"ספחי ההנחות הרשמיים של אגודת החסד יחדיו, לפי אזורים", issuerNotes:["ההנחות ניתנות רק בהצגת הכרטיס החדש של יחדיו, שהונפק באלול תשפ\"ה.","ההצטרפות לכרטיס היא דרך קהילות וקופות ולא לבודדים. לפרטים פנו לנציג הקהילה."]},
+  {id:"nedarim", name:"נדרים קארד", group:"מתנה-חרדי", color:"#6d3fc4", url:"https://www.matara.pro/NedarimCard.html", contact:"office@nedar.im", sourceNote:"נדרים פלוס", issuerNotes:["ארגונים וקופות טוענים בכרטיס סיוע למשפחות. החנויות שבהן הוא מתקבל תלויות בהחלטת הקופה או הארגון, והכרטיס יכול להיות מוגבל לחנויות מסוימות.","לפני קנייה יש לברר היכן הכרטיס שלכם מתקבל: בטלפון 03-3088822, בעמדות נדרים פלוס או באתר שלהם."], checkUrl:"https://nedar.im/F2200"},
   {id:"kehilot", name:"קהילות קארד", group:"חרדי", color:"#0e8a7a", url:"https://kehilotcard.co.il/", updated:"כסלו תשפ\"ז", sourceNote:"רשימת העסקים באתר קהילות קארד", issuerNotes:["הכרטיס מונפק דרך ארגונים וקהילות. להצטרפות פנו לארגון שלכם.","ברוב בתי העסק התשלום מתבצע בכסף שנטען בכרטיס."]},
-  {id:"nedarim", name:"נדרים קארד", group:"מתנה-חרדי", color:"#6d3fc4", url:"https://www.matara.pro/NedarimCard.html", contact:"office@nedar.im", sourceNote:"נדרים פלוס"},
-  {id:"kaspa", name:"כספא", group:"חרדי", color:"#c2410c", url:"https://tomcheitora.org.il/kaspa", updated:"כסלו תשפ\"ז", sourceNote:"כרטיס אשראי של ישראכרט, בשיתוף עמותת תומכי תורה", issuerNotes:["כרטיס אשראי של ישראכרט בשיתוף עמותת תומכי תורה.","משלמים בקופה את הסכום המלא, וההנחה יורדת אוטומטית בחיוב החודשי.","ההנחה ניתנת גם על מבצעים קיימים ברשת."]},
-  {id:"gifta", name:"גיפטא", group:"מתנה-חרדי", color:"#be185d", url:"https://gifta.co.il/", contact:"info@gifta.co.il", updated:"כסלו תשפ\"ז", sourceNote:"רשימת הרשתות המכבדות באתר גיפטא", issuerNotes:["כרטיס מתנה נטען. הרשתות מכבדות אותו כאמצעי תשלום."]},
+  {id:"kaspa", name:"כספא-תומכי תורה", formats:["physical"], group:"חרדי", color:"#c2410c", url:"https://tomcheitora.org.il/kaspa", updated:"כסלו תשפ\"ז", sourceNote:"כרטיס אשראי של ישראכרט, בשיתוף עמותת תומכי תורה", issuerNotes:["כרטיס אשראי של ישראכרט בשיתוף עמותת תומכי תורה.","משלמים בקופה את הסכום המלא, וההנחה יורדת אוטומטית בחיוב החודשי.","ההנחה ניתנת גם על מבצעים קיימים ברשת."]},
+  {id:"gifta", name:"גיפטא", formats:["physical","digital"], group:"מתנה-חרדי", color:"#be185d", url:"https://gifta.co.il/", contact:"info@gifta.co.il", updated:"כסלו תשפ\"ז", sourceNote:"רשימת הרשתות המכבדות באתר גיפטא", issuerNotes:["כרטיס מתנה נטען. הרשתות מכבדות אותו כאמצעי תשלום."]},
   {id:"goldcard", name:"גולד קארד", group:"מתנה-חרדי", color:"#b8860b", url:"https://goldcard-gift.com/", updated:"כסלו תשפ\"ז", sourceNote:"רשימת הרשתות המכבדות באתר גולד קארד", issuerNotes:["כרטיס מתנה דיגיטלי. ניתן להשתמש במלוא שוויו, כולל במבצעים."]},
   {id:"cardshop", name:"כארד-שופ", group:"מתנה-חרדי", color:"#0369a1", url:"https://card-shop.co.il/", updated:"כסלו תשפ\"ז", sourceNote:"רשימת העסקים באתר כארד-שופ", issuerNotes:["כרטיס קנייה נטען שמונפק דרך ארגונים ועמותות."]},
   {id:"chaluka", name:"חלוקא דרבנן (קופת העיר)", group:"חרדי", color:"#7c2d12", url:""},
   {id:"tovauvracha", name:"קרן טובה וברכה", group:"חרדי", color:"#166534", url:""},
-  {id:"avrech", name:"אברך (כולל מורשה ודעת)", group:"חרדי", color:"#0f5132", url:"", contact:"avrech.card@gmail.com", updated:"אלול תשפ\"ו", sourceNote:"רשימת ההנחות הרשמית של כרטיס אברך, שמנפיק כולל מורשה ודעת", issuerNotes:["אין אחריות של מנפיק הכרטיס על טיב המוצרים והשירות.","במוצרי מאכל ישנם הכשרים שונים ואין אחריות על כך.","במקומות שמימוש ההנחה הוא באמצעות כרטיס אברך, יש להציג את הכרטיס במעמד התשלום בצירוף תעודה מזהה.","נתקלתם בחנות שלא מכבדת את ההנחה? עדכנו את מנפיק הכרטיס."]},
+  {id:"avrech", name:"אברך (כולל מורשה ודעת)", formats:["physical"], group:"חרדי", color:"#0f5132", url:"", contact:"avrech.card@gmail.com", updated:"אלול תשפ\"ו", sourceNote:"רשימת ההנחות הרשמית של כרטיס אברך, שמנפיק כולל מורשה ודעת", issuerNotes:["אין אחריות של מנפיק הכרטיס על טיב המוצרים והשירות.","במוצרי מאכל ישנם הכשרים שונים ואין אחריות על כך.","במקומות שמימוש ההנחה הוא באמצעות כרטיס אברך, יש להציג את הכרטיס במעמד התשלום בצירוף תעודה מזהה.","נתקלתם בחנות שלא מכבדת את ההנחה? עדכנו את מנפיק הכרטיס."]},
   // מועדונים כלליים
   {id:"temura", name:"תמורה – ארגון המורים", group:"מועדון", color:"#7c3aed", url:""},
   {id:"histmorim", name:"הסתדרות המורים", group:"מועדון", color:"#9333ea", url:""},
@@ -413,25 +451,33 @@ const CARDS = [
   {id:"tavhazahav", name:"תו הזהב", group:"מתנה", color:"#ca8a04", url:""},
 ];
 const GROUPS = [["חרדי","כרטיסי הנחה לציבור החרדי"],["מתנה-חרדי","כרטיסי מתנה וקנייה בציבור החרדי"],["מועדון","מועדונים וארגונים"],["אשראי","כרטיסי אשראי"],["מתנה","כרטיסי מתנה וזיכוי"]];
+/* כרטיסים ברשימת "hidden" שב-sources.json לא מוצגים */
+for(let i=CARDS.length;i--;)if((window.KARTISIYA_HIDDEN||[]).includes(CARDS[i].id))CARDS.splice(i,1);
 const cardById = Object.fromEntries(CARDS.map(c=>[c.id,c]));
 const cardByName = n => CARDS.find(c=>c.name===n || c.name.split(" (")[0]===n || c.name.split(" –")[0]===n);
 
 /* ===== נתונים רשמיים מוטמעים ===== */
+const CITY_ALIAS={"ביתר":"ביתר עילית","פתח תקוה":"פתח תקווה","תל אביב":"תל אביב-יפו","קריית ספר":"מודיעין עילית","מודיעין":"מודיעין-מכבים-רעות","הרצלייה":"הרצליה","נהרייה":"נהריה","יוקנעם":"יקנעם עילית","לוד - אחיסמך":"לוד","אחיסמך/לוד":"לוד","נצרת עילית":"נוף הגליל","שהם":"שוהם","מעלות":"מעלות-תרשיחא","מעלות תרשיחא":"מעלות-תרשיחא","בית שמש רמה ד":"בית שמש","ביג סטפ קרית גת":"קריית גת","צומת בילו, קרית עקרון":"קריית עקרון","ניתן למימוש באתר":"קנייה באתר","אתר":"קנייה באתר"};
+const cityName=c=>{c=String(c||"").trim();return (CITY_ALIAS[c]||c).replace(/^קרית /,"קריית ")};
+function normCity(d){if(d.city&&!d.city.startsWith("רשת"))d.city=cityName(d.city);if(d.cities)d.cities=[...new Set(d.cities.map(cityName).filter(Boolean))];return d}
 const OFFICIAL = [];
-document.querySelectorAll('script[id^="data-"]').forEach(s=>{try{JSON.parse(s.textContent).forEach(o=>OFFICIAL.push(o))}catch{}});
+document.querySelectorAll('script[id^="data-"]').forEach(s=>{try{JSON.parse(s.textContent).forEach(o=>OFFICIAL.push(normCity(o)))}catch{}});
 
 /* ===== state ===== */
 const LS = {get(k,d){try{const v=localStorage.getItem("kartisiya:"+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem("kartisiya:"+k,JSON.stringify(v))}catch{}}};
 let EXTRA = LS.get("extra", []);
 let DATA = OFFICIAL.concat(EXTRA);
 try{localStorage.removeItem("kartisiya:data")}catch{}
-let mine = new Set(LS.get("mine", []));
-let favs = new Set(LS.get("favs", []));
-const F = {q:"",cat:"",city:"",card:"",type:"",min:0,fav:false,onlyMine:LS.get("onlyMine",false),sort:"disc",view:LS.get("view","grid")};
+let mine = new Set(LS.get("mine", []).filter(id=>cardById[id]||String(id).startsWith("c_")));
+const gkey=n=>String(n||"").toLowerCase().replace(/["'״׳`\-–—.,()|/&+!]/g,"").replace(/\s+/g,"");
+// מועדפים נשמרים לפי שם החנות: המזהים ברשימות משתנים בכל עדכון לילי
+const fkey=d=>"n:"+gkey(d.name);
+let favs = new Set(LS.get("favs", []).map(f=>{if(String(f).startsWith("n:"))return f;const d=DATA.find(x=>x.id===f);return d?fkey(d):null}).filter(Boolean));
+const F = {q:"",cat:"",city:"",card:"",type:"",min:0,fav:false,sups:new Set(),format:"",isNew:false,loose:true,onlyMine:LS.get("onlyMine",false),sort:"disc",view:LS.get("view","grid")};
 const $ = s=>document.querySelector(s);
 const esc = s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const saveData = ()=>{EXTRA=DATA.filter(d=>d.user);LS.set("extra",EXTRA)};
-const toast = m=>{const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),2600)};
+const toast = m=>{const t=$("#toast");t.textContent=m;try{t.hidePopover?.();t.showPopover?.()}catch{}t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),2600)};
 
 /* ===== wallet ===== */
 function renderWallet(){
@@ -463,26 +509,28 @@ $("#fMin").addEventListener("input",e=>{F.min=+e.target.value;$("#fMinOut").text
 $("#fFav").addEventListener("change",e=>{F.fav=e.target.checked;render()});
 $("#sort").addEventListener("change",e=>{F.sort=e.target.value;render()});
 function seg(el,key,persist){el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F[key]=b.dataset.v;el.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(persist)LS.set(key,F[key]);render()})}
-seg($("#fType"),"type");seg($("#view"),"view",true);
+seg($("#fType"),"type");seg($("#fFormat"),"format");seg($("#view"),"view",true);
 $("#view").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===F.view));
 $("#resetF").addEventListener("click",resetFilters);
-function resetFilters(){Object.assign(F,{q:"",cat:"",city:"",card:"",type:"",min:0,fav:false});$("#q").value="";$("#fCat").value="";$("#fCity").value="";$("#fCard").value="";$("#fMin").value=0;$("#fMinOut").textContent="0%";$("#fFav").checked=false;$("#fType").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===""));render()}
+function resetFilters(){Object.assign(F,{q:"",cat:"",city:"",card:"",type:"",min:0,fav:false,format:"",isNew:false,loose:true});F.sups.clear();$("#fNew").checked=false;$("#fLoose").checked=true;$("#fFormat").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===""));$("#q").value="";$("#fCat").value="";$("#fCity").value="";$("#fCard").value="";$("#fMin").value=0;$("#fMinOut").textContent="0%";$("#fFav").checked=false;$("#fType").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===""));render()}
 $("#toggleRail").addEventListener("click",()=>$("#rail").classList.toggle("open"));
 
-const gkey=n=>String(n||"").toLowerCase().replace(/["'״׳`\-–—.,()|/&+!]/g,"").replace(/\s+/g,"");
 let GROUP={};function buildGroups(){GROUP={};DATA.forEach(d=>{(GROUP[gkey(d.name)]||(GROUP[gkey(d.name)]=[])).push(d)})}
 const badge=d=>d.type==="מכבד"?"מכבד":(d.discountText||((+d.discount)>0?(+d.discount)+"%":"הטבה"));
 function filtered(){
-  const q=F.q.toLowerCase();
+  const q=F.q.toLowerCase().replace(/["'״׳`]/g,"").replace(/(\d)(?=[א-ת])|([א-ת])(?=\d)/g,"$& "),qk=gkey(F.q);
   let r=DATA.filter(d=>{
     if(F.onlyMine&&mine.size&&!mine.has(d.card))return false;
     if(F.cat&&d.category!==F.cat)return false;
-    if(F.city&&d.city!==F.city&&!(d.cities||[]).includes(F.city))return false;
+    if(F.city&&d.city!==F.city&&!(d.cities||[]).includes(F.city)&&!(F.loose&&!d.city&&!(d.cities||[]).length))return false;
+    if(F.sups.size&&!(d.sups||[]).some(x=>F.sups.has(x)))return false;
+    if(F.format&&!formatOk(d.card,F.format))return false;
+    if(F.isNew&&!isNew(d))return false;
     if(F.card&&d.card!==F.card)return false;
     if(F.type&&d.type!==F.type)return false;
     if(F.min&&(+d.discount||0)<F.min)return false;
-    if(F.fav&&!favs.has(d.id))return false;
-    if(q){const hay=[d.name,d.category,d.subcategory,d.city,(d.cities||[]).join(" "),d.region,d.address,d.offer,d.terms,cardById[d.card]?.name].join(" ").toLowerCase();if(!q.split(/\s+/).every(w=>hay.includes(w)))return false}
+    if(F.fav&&!favs.has(fkey(d)))return false;
+    if(q){const hay=[d.name,d.category,d.subcategory,d.city,(d.cities||[]).join(" "),d.region,d.address,d.offer,d.terms,cardById[d.card]?.name].join(" ").toLowerCase().replace(/["'״׳`]/g,"");if(!q.split(/\s+/).every(w=>hay.includes(w))&&!(qk&&gkey(d.name).includes(qk)))return false}
     return true});
   const cn=d=>cardById[d.card]?.name||"";
   const s={disc:(a,b)=>(+b.discount||0)-(+a.discount||0),name:(a,b)=>a.name.localeCompare(b.name,"he"),city:(a,b)=>(a.city||"").localeCompare(b.city||"","he"),card:(a,b)=>cn(a).localeCompare(cn(b),"he")}[F.sort];
@@ -493,23 +541,25 @@ function filtered(){
 const initials = n=>n.replace(/[()״"']/g,"").trim().split(/\s+/).slice(0,2).map(w=>w[0]).join("");
 const avatar = (d,c)=>d.logo?`<img src="${esc(d.logo)}" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${esc(initials(d.name))}'))">`:esc(initials(d.name));
 const pctHtml = d=>(+d.discount)>0?(d.discountText&&d.discountText.includes("–")?`<small style="font-size:13px;display:block">עד</small>${+d.discount}<small>%</small>`:`${+d.discount}<small>%</small>`):"✓";
-function render(){
-  const list=filtered();
+let SHOWN=60;let lastList=null;
+function render(more){
+  if(more!==true)SHOWN=60;
+  const list=filtered();renderSups();syncHash();
   const groups=[];const seenG={};list.forEach(d=>{const k=gkey(d.name);if(!seenG[k]){seenG[k]={k,offers:[]};groups.push(seenG[k])}seenG[k].offers.push(d)});
   $("#cnt").textContent=groups.length;
   // active filter pills
   const pills=[];
   if(F.onlyMine&&mine.size)pills.push(["onlyMine","הכרטיסים שלי ("+mine.size+")"]);
   if(F.cat)pills.push(["cat",F.cat]);if(F.city)pills.push(["city",F.city]);if(F.card)pills.push(["card",cardById[F.card]?.name]);
-  if(F.type)pills.push(["type",F.type]);if(F.min)pills.push(["min","מעל "+F.min+"%"]);if(F.fav)pills.push(["fav","מועדפים"]);if(F.q)pills.push(["q","“"+F.q+"”"]);
+  if(F.type)pills.push(["type",F.type]);if(F.min)pills.push(["min","מעל "+F.min+"%"]);if(F.fav)pills.push(["fav","מועדפים"]);F.sups.forEach(x=>pills.push(["sup:"+x,SUP_NAME[x]]));if(F.format)pills.push(["format",F.format==="digital"?"דיגיטלי":"פיזי"]);if(F.isNew)pills.push(["isNew","חדשות"]);if(F.q)pills.push(["q","“"+F.q+"”"]);
   $("#activeF").innerHTML=pills.map(([k,l])=>`<button type="button" class="af" data-k="${k}">${esc(l)}</button>`).join("");
   const R=$("#results");
-  if(!list.length){R.innerHTML=`<div class="empty"><h3>לא נמצאו הטבות</h3>${F.onlyMine&&mine.size?"נסו לבטל את הסינון לפי הכרטיסים שלכם, או ":"נסו "}לשנות את הסינון.<div style="margin-top:12px"><button class="btn" type="button" onclick="resetFilters()">ניקוי סינון</button></div></div>`;return}
+  if(!list.length){lastList=list;R.innerHTML=`<div class="empty"><h3>לא נמצאו הטבות</h3>${F.onlyMine&&mine.size?"נסו לבטל את הסינון לפי הכרטיסים שלכם, או ":"נסו "}לשנות את הסינון.<div style="margin-top:12px"><button class="btn" type="button" onclick="resetFilters()">ניקוי סינון</button></div></div>`;return}
   if(F.view==="table"){
     R.innerHTML=`<div class="tablewrap"><table class="list"><thead><tr><th>עסק</th><th>כרטיס</th><th>הטבה</th><th>אחוז</th><th>קטגוריה</th><th>עיר</th><th>כתובת</th><th>תנאים</th></tr></thead><tbody>${
-      list.map(d=>{const c=cardById[d.card]||{};return`<tr data-id="${d.id}"><td><b>${esc(d.name)}</b>${d.demo?' <span class="demo-tag">דוגמה</span>':""}</td><td><span class="cardtag" style="--c:${c.color}">${esc(c.name||d.card)}</span></td><td>${esc(d.offer)}</td><td class="num">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"—")}</td><td>${esc(d.category)}</td><td>${esc(d.city)}</td><td class="addr"><div>${esc(d.address)}</div></td><td>${esc(d.terms)}</td></tr>`}).join("")}</tbody></table></div>`;
+      list.slice(0,SHOWN*2).map(d=>{const c=cardById[d.card]||{};return`<tr data-id="${d.id}"><td><b>${esc(d.name)}</b>${d.demo?' <span class="demo-tag">דוגמה</span>':""}</td><td><span class="cardtag" style="--c:${c.color}">${esc(c.name||d.card)}</span></td><td>${esc(d.offer)}</td><td class="num">${esc(d.discountText)||((+d.discount)>0?+d.discount+"%":"—")}</td><td>${esc(d.category)}</td><td>${esc(d.city)}</td><td class="addr"><div>${esc(d.address)}</div></td><td>${esc(d.terms)}</td></tr>`}).join("")}</tbody></table></div>`+moreBtn(list.length,SHOWN*2);
   } else {
-    R.innerHTML=`<div class="grid">${groups.map(g=>{const all=GROUP[g.k]||g.offers;const d=g.offers.slice().sort((a,b)=>(+b.discount||0)-(+a.discount||0))[0];const c=cardById[d.card]||{color:"#888",name:d.card};
+    R.innerHTML=`<div class="grid">${groups.slice(0,SHOWN).map(g=>{const all=GROUP[g.k]||g.offers;const d=g.offers.slice().sort((a,b)=>(+b.discount||0)-(+a.discount||0))[0];const c=cardById[d.card]||{color:"#888",name:d.card};
       const cats=[...new Set(all.map(x=>x.subcategory||x.category).filter(x=>x&&!/^(כללי|רשתות מכבדות)$/.test(x)))];
       const cities=[...new Set(all.flatMap(x=>x.cities&&x.cities.length?x.cities:[x.city]).filter(x=>x&&!String(x).startsWith("רשת")))];
       const logoSrc=all.find(x=>x.logo);
@@ -517,16 +567,19 @@ function render(){
       <article class="coupon" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)}">
         <div class="c-body">
           <div class="c-head"><div class="avatar" style="--c:${c.color}">${avatar(logoSrc||d)}</div>
-            <div class="c-title"><h3>${esc(d.name)}</h3><div class="c-meta"><span>${esc(cats[0]||d.category||"")}</span>${cities.length?`<span>· ${cities.length>2?cities.length+" ערים":esc(cities.join(", "))}</span>`:""}</div></div></div>
+            <div class="c-title"><h3>${esc(d.name)}${all.some(isNew)?' <span class="new-tag">חדש</span>':""}</h3><div class="c-meta"><span>${esc(cats[0]||d.category||"")}</span>${cities.length?`<span>· ${cities.length>2?cities.length+" ערים":esc(cities.join(", "))}</span>`:""}</div></div></div>
           <div class="c-foot">${all.map(x=>{const cc=cardById[x.card]||{color:"#888",name:x.card};return`<span class="cardtag" style="--c:${cc.color}" title="${esc(x.offer||"")}">${esc(cc.name.split(" (")[0])} · ${esc(badge(x))}</span>`}).filter((v,i,a)=>a.indexOf(v)===i).join("")}</div>
         </div>
         <div class="stub"><div class="pct">${(+d.discount)>0?pctHtml(d):"✓"}</div><div class="kind">${(+d.discount)>0?"עד הנחה":"מכבד"}</div></div>
-        <button type="button" class="fav" data-fav="${d.id}" aria-pressed="${favs.has(d.id)}" aria-label="הוספה למועדפים">${favs.has(d.id)?"★":"☆"}</button>
-      </article>`}).join("")}</div>`;
+        <button type="button" class="fav" data-fav="${esc(fkey(d))}" aria-pressed="${favs.has(fkey(d))}" aria-label="הוספה למועדפים">${favs.has(fkey(d))?"★":"☆"}</button>
+      </article>`}).join("")}</div>`+moreBtn(groups.length,SHOWN);
   }
 }
 $("#activeF").addEventListener("click",e=>{const b=e.target.closest(".af");if(!b)return;const k=b.dataset.k;
-  if(k==="onlyMine"){F.onlyMine=false;$("#onlyMine").checked=false;LS.set("onlyMine",false)}
+  if(k.startsWith("sup:")){F.sups.delete(k.slice(4))}
+  else if(k==="isNew"){F.isNew=false;$("#fNew").checked=false}
+  else if(k==="format"){F.format="";$("#fFormat").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===""))}
+  else if(k==="onlyMine"){F.onlyMine=false;$("#onlyMine").checked=false;LS.set("onlyMine",false)}
   else if(k==="min"){F.min=0;$("#fMin").value=0;$("#fMinOut").textContent="0%"}
   else if(k==="fav"){F.fav=false;$("#fFav").checked=false}
   else if(k==="q"){F.q="";$("#q").value=""}
@@ -536,6 +589,7 @@ $("#activeF").addEventListener("click",e=>{const b=e.target.closest(".af");if(!b
 $("#results").addEventListener("click",e=>{
   const f=e.target.closest("[data-fav]");
   if(f){e.stopPropagation();const id=f.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);LS.set("favs",[...favs]);f.setAttribute("aria-pressed",favs.has(id));f.textContent=favs.has(id)?"★":"☆";return}
+  if(e.target.closest("#moreBtn")){SHOWN+=60;render(true);return}
   const it=e.target.closest("[data-id]");if(it)openDetail(it.dataset.id)});
 $("#results").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".coupon")){e.preventDefault();openDetail(e.target.dataset.id)}});
 
@@ -551,8 +605,8 @@ function openDetail(id){
       <dt>תחום</dt><dd>${esc(d.subcategory||d.category)||"—"}</dd>
       <dt>עיר</dt><dd>${d.cities&&d.cities.length>1?esc(d.cities.join(", ")):(esc(d.city)||"—")}</dd>
       ${d.region?`<dt>אזור</dt><dd>${esc(d.region)}</dd>`:""}
-      <dt>${d.cities&&d.cities.length>1?"סניפים":"כתובת"}</dt><dd>${esc(d.address)||"—"}</dd>
-      <dt>טלפון</dt><dd style="user-select:all">${esc(d.phone)||"—"}</dd>
+      <dt>${d.cities&&d.cities.length>1?"סניפים":"כתובת"}</dt><dd>${branchHtml(d)}</dd>
+      <dt>טלפון</dt><dd>${phoneHtml(d.phone)}</dd>
       ${d.email?`<dt>דוא"ל</dt><dd style="user-select:all;direction:ltr;text-align:right">${esc(d.email)}</dd>`:""}
       <dt>אופן מימוש</dt><dd>${esc(d.method)||"הצגת הכרטיס בקופה"}</dd>
       <dt>תקנון</dt><dd>${link(d.regulations,"לתקנון המלא")}</dd>
@@ -561,15 +615,16 @@ function openDetail(id){
     ${d.terms?`<div><div class="flabel" style="margin-bottom:6px">תנאים</div><div class="terms-box">${esc(d.terms)}</div></div>`:""}
     ${d.prices?`<div><div class="flabel" style="margin-bottom:6px">מחירים למחזיקי הכרטיס</div><ul class="prices">${d.prices.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
     ${c.issuerNotes?`<div><div class="flabel" style="margin-bottom:6px">הערות מנפיק הכרטיס</div><ul class="prices">${c.issuerNotes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
-    <div class="row"><button class="btn" type="button" data-favd="${d.id}">${favs.has(d.id)?"★ במועדפים":"☆ הוספה למועדפים"}</button><button class="btn ghost" type="button" data-report="${d.id}">דיווח על טעות</button>${d.user?`<button class="btn ghost" type="button" data-del="${d.id}">מחיקה</button>`:""}</div>`;
+    <div class="row"><button class="btn" type="button" data-favd="${esc(fkey(d))}">${favs.has(fkey(d))?"★ במועדפים":"☆ הוספה למועדפים"}</button><button class="btn ghost" type="button" data-report="${d.id}">דיווח על טעות</button>${d.user?`<button class="btn ghost" type="button" data-del="${d.id}">מחיקה</button>`:""}</div>`;
   const others=(GROUP[gkey(d.name)]||[]).filter(x=>x.id!==d.id);
   if(others.length){$("#dBody").insertAdjacentHTML("afterbegin",`<div><div class="flabel" style="margin-bottom:6px">הכרטיסים שהחנות מכבדת</div><div class="c-foot">${[d,...others].map(x=>{const cc=cardById[x.card]||{color:"#888",name:x.card};return`<button type="button" class="cardtag" style="--c:${cc.color};cursor:pointer" data-open="${x.id}">${esc(cc.name)} · ${esc(badge(x))}</button>`}).join("")}</div></div>`)}
-  $("#dlg").showModal();
+  enrichDetail(d);
+  if(!$("#dlg").open)$("#dlg").showModal();
 }
 $("#dBody").addEventListener("click",e=>{
   const f=e.target.closest("[data-favd]");if(f){const id=f.dataset.favd;favs.has(id)?favs.delete(id):favs.add(id);LS.set("favs",[...favs]);f.textContent=favs.has(id)?"★ במועדפים":"☆ הוספה למועדפים";render();return}
   const op=e.target.closest("[data-open]");if(op){openDetail(op.dataset.open);return}
-  const rp=e.target.closest("[data-report]");if(rp){$("#dlg").close();openLegal("contact");return}
+  const rp=e.target.closest("[data-report]");if(rp){const d=DATA.find(x=>x.id===rp.dataset.report);$("#dlg").close();openMsg("error",d);return}
   const del=e.target.closest("[data-del]");if(del){if(del.dataset.confirm){DATA=DATA.filter(x=>x.id!==del.dataset.del);saveData();$("#dlg").close();refreshAll();toast("ההטבה נמחקה")}else{del.dataset.confirm=1;del.textContent="ללחוץ שוב לאישור המחיקה"}}});
 document.querySelectorAll("dialog").forEach(dl=>dl.addEventListener("click",e=>{if(e.target===dl||e.target.closest("[data-close]"))dl.close()}));
 
@@ -648,35 +703,40 @@ $("#themeBtn").addEventListener("click",()=>{const r=document.documentElement,cu
 function renderSite(){
   const cr=$("#credit");$("#creditName").textContent=SITE.builderName||"";cr.href=SITE.builderUrl||"#";cr.hidden=!SITE.builderName;
   const img=$("#creditImg");img.onerror=()=>{img.hidden=true};if(SITE.builderLogo){img.src=SITE.builderLogo;img.hidden=false}else img.hidden=true;
-  $("#contactEmail").textContent=SITE.contactEmail||"תתעדכן בקרוב";
+  $("#contactEmail").textContent=SITE.contactEmail||"";
   $("#copyright").textContent=`© ${new Date().getFullYear()} ${SITE.name}${SITE.builderName?" · "+SITE.builderName:""}. שמות הכרטיסים ובתי העסק שייכים לבעליהם.`;
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=$("#"+b.dataset.copy).textContent;
   (navigator.clipboard?.writeText(t)||Promise.reject()).then(()=>toast("הועתק")).catch(()=>{const r=document.createRange();r.selectNodeContents($("#"+b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);toast("הכתובת סומנה, אפשר להעתיק")})});
-const mail=()=>SITE.contactEmail?`<code style="user-select:all;direction:ltr">${esc(SITE.contactEmail)}</code>`:"כתובת הדוא\"ל המופיעה בתחתית האתר";
+const mail=()=>SITE.contactEmail?`<code style="user-select:all;direction:ltr">${esc(SITE.contactEmail)}</code>`:`<button class="linkbtn" type="button" data-msg="general" style="border:0;background:none;padding:0;color:var(--accent)">טופס הפנייה באתר</button>`;
 const LEGAL={
  terms:["תנאי שימוש",()=>`
   <p class="upd">עדכון אחרון: ${esc(SITE.legalUpdated)}</p>
   <h3>כללי</h3><p>האתר "${esc(SITE.name)}" מרכז מידע על הנחות והטבות שמעניקים בתי עסק למחזיקי כרטיסי הטבות, מועדונים וכרטיסי מתנה. השימוש באתר חינם ומהווה הסכמה לתנאים אלה.</p>
   <h3>מקור המידע ואחריות</h3><ul>
-   <li>המידע מבוסס על רשימות שפרסמו מנפיקי הכרטיסים ומתפרסם באישורם. האתר אינו מנפיק כרטיסים ואינו צד לעסקה בינך לבין בית העסק.</li>
+   <li>המידע מבוסס על רשימות שפרסמו מנפיקי הכרטיסים. האתר אינו מנפיק כרטיסים ואינו צד לעסקה בינך לבין בית העסק.</li>
    <li>ההנחות, התנאים והמחירים נקבעים על ידי בתי העסק ומנפיקי הכרטיסים ועשויים להשתנות בכל עת וללא הודעה. יש לוודא את התנאים מול בית העסק לפני הרכישה.</li>
    <li>המידע מוגש כפי שהוא (AS IS). לא תחול על מפעילי האתר אחריות לכל נזק, הפסד או הוצאה שנגרמו מהסתמכות על המידע, לרבות טעות, השמטה, אי כיבוד הנחה או שינוי בתנאים.</li>
    <li>אין באתר המלצה על בית עסק, מוצר או שירות, ואין אחריות על טיב המוצרים, השירות או הכשרות.</li></ul>
   <h3>קניין רוחני</h3><p>שמות הכרטיסים, בתי העסק וסימני המסחר שייכים לבעליהם ומוצגים לצורך זיהוי בלבד. עיצוב האתר וקוד האתר שייכים למפעילי האתר. אין להעתיק את מאגר המידע, כולו או חלקו, לשימוש מסחרי ללא אישור בכתב.</p>
   <h3>שימוש מותר</h3><p>אין לבצע באתר שימוש מסחרי, איסוף אוטומטי של נתונים או פעולה הפוגעת בפעילות האתר. ייצוא לאקסל ול-PDF מיועד לשימוש אישי.</p>
   <h3>פרסומות</h3><p>תכנים שיווקיים באתר מסומנים במילה "פרסומת". מפעילי האתר אינם אחראים לתוכן המודעות או למוצרים המפורסמים בהן.</p>
-  <h3>תיקונים והסרה</h3><p>בית עסק או מנפיק כרטיס המבקשים לתקן פרט או להסיר מידע יכולים לפנות אלינו ב${mail()}. נטפל בבקשה בהקדם.</p>
+  <h3>תיקונים והסרה</h3><p>בית עסק או מנפיק כרטיס המבקשים לתקן פרט או להסיר מידע יכולים לפנות אלינו דרך ${mail()}. נטפל בבקשה בהקדם.</p>
   <h3>דין וסמכות שיפוט</h3><p>על השימוש באתר יחולו דיני מדינת ישראל.</p>`],
  privacy:["מדיניות פרטיות",()=>`
   <p class="upd">עדכון אחרון: ${esc(SITE.legalUpdated)}</p>
-  <ul>
-   <li>האתר אינו מבקש הרשמה ואינו אוסף שם, טלפון, כתובת או פרטי תשלום.</li>
-   <li>הכרטיסים שסימנתם, המועדפים, הסינון ומצב התצוגה נשמרים רק בדפדפן שלכם (אחסון מקומי). הם אינם נשלחים אלינו ואינם מועברים לאחרים. אפשר למחוק אותם בכל עת דרך ניקוי נתוני האתר בדפדפן.</li>
-   <li>קבצים שאתם טוענים בעמוד "ניהול נתונים" נקראים בדפדפן בלבד ואינם נשלחים לשרת.</li>
-   <li>האתר טוען גופנים וספריות קוד משרתי צד שלישי (Google Fonts ו-cdnjs). שרתים אלה עשויים לקבל את כתובת ה-IP של הדפדפן, כמקובל בגלישה.</li>
-   <li>אם נוסיף בעתיד פרסומות, מדידת תנועה או טופס פנייה, נעדכן מדיניות זו לפני ההפעלה ונפרט איזה מידע נאסף ולאיזו מטרה.</li>
-   <li>פנייה בדוא"ל אלינו תשמש רק למענה עליה. לשאלות בנושא פרטיות: ${mail()}.</li></ul>`],
+  <h3>גלישה בלי חשבון</h3><ul>
+   <li>אפשר להשתמש בכל האתר בלי להירשם. הכרטיסים שסימנתם, התשובות לשאלון, התלושים, התוקף, ההערות והמועדפים נשמרים בדפדפן שלכם בלבד.</li>
+   <li>אין לרשום באתר מספר כרטיס מלא, קוד תלוש או סיסמה. אין בהם צורך.</li>
+   <li>קבצים שאתם טוענים בעמוד "ניהול נתונים" נקראים בדפדפן בלבד.</li></ul>
+  ${HAS_LOGIN?`<h3>כניסה עם גוגל</h3><ul>
+   <li>הכניסה היא לבחירתכם. אנחנו מקבלים מגוגל את השם, כתובת הדוא"ל ומזהה החשבון, ושומרים לצידם את ההגדרות שלכם (כרטיסים, עיר, תחומים, תלושים, תוקף, הערות ומועדפים) כדי שיופיעו בכל מכשיר. אין לנו גישה לסיסמה או לתיבת הדואר.</li>
+   <li>המידע נשמר בחשבון Google של מפעילי האתר (Google Apps Script ו-Google Sheets), ואינו נמכר או נמסר לאחרים.</li>
+   <li>אפשר למחוק את החשבון וכל המידע שנשמר בו בכל רגע, בכפתור "מחיקת החשבון" שבחלון החשבון.</li></ul>
+  <h3>עדכונים ופרסומות במייל</h3><p>יישלחו רק למי שסימן הסכמה מפורשת. ההסכמה אינה תנאי לשימוש באתר, ואפשר לבטל אותה בחלון החשבון או בקישור ההסרה שבכל מייל.</p>`:""}
+  <h3>פניות</h3><p>${SITE.apiUrl?"תוכן הפנייה, והשם והדוא\"ל אם מסרתם אותם, ישמשו רק לטיפול בפנייה.":"כרגע פניות נשלחות דרך דף פתוח לציבור באתר GitHub. אין לכתוב בהן פרטים אישיים."}</p>
+  <h3>שירותים חיצוניים</h3><p>האתר טוען גופנים (Google Fonts), ספריות קוד (cdnjs) ולוגואים מאתרי המנפיקים, ומתארח ב-GitHub Pages. שרתים אלה מקבלים את כתובת ה-IP של הדפדפן, כמקובל בגלישה. קישורי המפות נפתחים ב-Google Maps או ב-Waze רק בלחיצה.</p>
+  <p>לשאלות בנושא פרטיות: ${mail()}.</p>`],
  a11y:["הצהרת נגישות",()=>`
   <p class="upd">עדכון אחרון: ${esc(SITE.legalUpdated)}</p>
   <p>אנו פועלים להנגיש את האתר לכלל הציבור, לרבות אנשים עם מוגבלות, ברוח תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, ותקן ישראלי 5568 (המבוסס על הנחיות WCAG 2.0 ברמה AA).</p>
@@ -687,7 +747,7 @@ const LEGAL={
    <li>תוויות לשדות ולכפתורים עבור קוראי מסך.</li>
    <li>התחשבות בהגדרת "הפחתת תנועה" של מערכת ההפעלה.</li></ul>
   <h3>מגבלות ידועות</h3><p>קובצי ה-PDF המיוצאים הם תמונה של הטבלה ואינם נגישים לקוראי מסך. לגרסה נגישה מומלץ להשתמש בייצוא לאקסל.</p>
-  <h3>פנייה בנושא נגישות</h3><p>נתקלתם בקושי? נשמח לשמוע ולתקן.${SITE.a11yCoordinator?` רכז/ת הנגישות: ${esc(SITE.a11yCoordinator)}.`:""} דוא"ל: ${mail()}.</p>`],
+  <h3>פנייה בנושא נגישות</h3><p>נתקלתם בקושי? נשמח לשמוע ולתקן.${SITE.a11yCoordinator?` רכז/ת הנגישות: ${esc(SITE.a11yCoordinator)}.`:""} לפנייה: ${mail()}.</p>`],
  ads:["פרסום באתר",()=>`
   <p>הפרסום באתר מאפשר להמשיך לפתח ולעדכן אותו ללא תשלום מהגולשים.</p><ul>
    <li>כל מודעה מסומנת בבירור במילה "פרסומת" ומופרדת מתוכן ההטבות.</li>
@@ -696,7 +756,7 @@ const LEGAL={
   <p>לפרטים: ${mail()}.</p>`],
  contact:["יצירת קשר",()=>`
   <p>מצאתם טעות, הנחה שלא כובדה או בית עסק שנסגר? בעלי עסק או מנפיקי כרטיס המבקשים לעדכן או להסיר מידע?</p>
-  <p>כתבו לנו ל${mail()} וציינו את שם העסק, הכרטיס ומה צריך לתקן.</p>
+  <p>כתבו לנו דרך ${mail()} וציינו את שם העסק, הכרטיס ומה צריך לתקן.</p>
   <p>על אי כיבוד הנחה כדאי לעדכן גם את מנפיק הכרטיס.${cardById.avrech?.contact?` כרטיס אברך: <code style="user-select:all;direction:ltr">${esc(cardById.avrech.contact)}</code>.`:""}</p>`]
 };
 function openLegal(k){
@@ -705,14 +765,16 @@ function openLegal(k){
   if(!$("#legal").open)$("#legal").showModal();
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-legal],[data-tab]");if(b)openLegal(b.dataset.legal||b.dataset.tab)});
-renderSite();
+renderSite();$("#mailRow").hidden=!SITE.contactEmail;
 
 function renderSources(){
   const by={};OFFICIAL.forEach(d=>by[d.card]=(by[d.card]||0)+1);
   const live=Object.keys(by).map(id=>`<span class="src-pill"><i></i>${esc(cardById[id]?.name||id)} · ${by[id]} הטבות${cardById[id]?.updated?` · עודכן ${esc(cardById[id].updated)}`:""}</span>`).join("");
-  const soon=["nedarim","chaluka","tovauvracha","dreamcard"].filter(id=>!by[id]).map(id=>`<span class="src-pill soon"><i></i>${esc(cardById[id].name)} · בקרוב</span>`).join("");
+  const soon=["nedarim","chaluka","tovauvracha","dreamcard"].filter(id=>!by[id]&&cardById[id]).map(id=>id==="nedarim"?`<button type="button" class="src-pill soon" data-cardinfo="nedarim"><i></i>${esc(cardById[id].name)} · תלוי בקופה או בארגון, יש לברר</button>`:`<span class="src-pill soon"><i></i>${esc(cardById[id].name)} · בקרוב</span>`).join("");
   $("#sources").innerHTML=`<b>מקורות הנתונים:</b>${live}${soon}`;
 }
-function refreshAll(){buildGroups();renderWallet();fillFilters();renderSources();render()}
+function refreshAll(){buildGroups();assignSups();renderWallet();fillFilters();renderSources();render()}
+/*FEATURES_JS*/
 refreshAll();
+startFeatures();
 </script>
